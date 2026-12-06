@@ -1,0 +1,4 @@
+/* Manuscript: shows line breaks and layout markers, narrower page. */
+body.theme-manuscript { --paper: #f4ecd8; --measure: 34rem; --leading: 1.9; --size: 1.1rem; }
+.theme-manuscript p { text-align: left; } .theme-manuscript .pb { background: #efe2c0; }
+.theme-manuscript br.lb { display: inline; } .theme-manuscript .lb::before { content: ""; }

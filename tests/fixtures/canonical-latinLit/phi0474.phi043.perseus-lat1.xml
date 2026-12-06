@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader xml:lang="eng">
+      <fileDesc>
+         <titleStmt>
+            <title n="rep.">De Republica</title>
+            <title type="sub">Machine readable text</title>
+            <author n="Cic.">M. Tullius Cicero</author>
+            <editor role="editor">C. F. W. Mueller</editor>
+            <sponsor>Perseus Project, Tufts University</sponsor>
+            <principal>Gregory Crane</principal>
+            <respStmt>
+               <resp>Prepared under the supervision of</resp>
+               <name>Bridget Almas</name>
+               <name>Lisa Cerrato</name>
+               <name>David Mimno</name>
+               <name>Rashmi Singhal</name>
+            </respStmt>
+            <funder n="org:NEH">The National Endowment for the Humanities</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Trustees of Tufts University</publisher>
+            <pubPlace>Medford, MA</pubPlace>
+            <authority>Perseus Project</authority>
+            <date type="release" cert="unknown">2009-10-07</date>
+         </publicationStmt>
+         <sourceDesc xmlns="http://www.tei-c.org/ns/1.0">
+            <biblStruct>
+               <monogr>
+                  <author>M. Tullius Cicero</author>
+                  <title>Librorum de Re Publica Sex</title>
+                  <editor role="editor">C. F. W. Mueller</editor>
+                  <imprint>
+                     <pubPlace>Leipzig</pubPlace>
+                     <publisher>Teubner</publisher>
+                     <date>1889</date>
+                  </imprint>
+               </monogr>
+               <series>	    
+	  </series>
+            </biblStruct>
+            <list>
+               <item>OCR cleanup</item>
+            </list>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+               <p>This pointer pattern extracts section</p>
+            </cRefPattern>
+            <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts book</p>
+            </cRefPattern>
+         </refsDecl>
+         <refsDecl n="TEI.2">
+            <refState unit="book"/>
+            <refState unit="section"/>
+         </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="lat">Latin
+	</language>
+            <language ident="grc">Greek
+      </language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2016-11-20" who="Thibault Clérice">CapiTainS and Epidoc</change>
+      </revisionDesc>
+   </teiHeader>
+   <text xml:lang="lat">
+      <body>
+         <div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi0474.phi043.perseus-lat1">
+            <pb n="p.272"/>
+            <div type="textpart" n="1" subtype="book">
+               <head>Liber Primus</head>
+               <milestone unit="chapter" n="1"/>
+               <div type="textpart" n="1" subtype="section">
+                  <p>
+                     <gap reason="omitted" extent="34 pages"/> 
+                     <hi rend="italic">im</hi>petu liberavissent, nec C. Duelius, A. Atilius, L. Metellus terrore Karthaginis, non 
+duo Scipiones oriens incendium belli Punici secundi 
+sanguine suo restinxissent, nec id excitatum maioribus copiis aut Q. Maximus enervavisset aut M. Marcellus contudisset aut a portis huius urbis avolsum 
+P. Africanus compulisset intra hostium moenia. M. vero 
+Catoni, homini ignoto et novo, quo omnes, qui 
+isdem rebus studemus, quasi exemplari ad industriam 
+virtutemque ducimur, certe licuit Tusculi se in otio 
+delectare salubri et propinquo loco. Sed homo demens, ut isti putant, cum cogeret eum necessitas nulla, 
+in his undis et tempestatibus ad summam senectutem 
+maluit iactari quam in illa tranquillitate atque otio 
+iucundissime vivere. Omitto innumerabilis viros, quorum singuli saluti huic civitati fuerunt, et quia <pb n="p.273"/> 
+sunt <hi rend="italic">haud</hi> procul ab aetatis huius memoria, commemorare eos desino, ne quis se aut suorum aliquem 
+praetermissum queratur. Unum hoc definio, tantam 
+esse necessitatem virtutis generi hominum a natura 
+tantumque amorem ad communem salutem defendendam datum, ut ea vis omnia blandimenta voluptatis 
+otiique vicerit. 
+</p>
+                  <milestone unit="chapter" n="2"/>
+               </div>
+               <div type="textpart" n="2" subtype="section">
+                  <p>
+Nec vero habere virtutem satis est quasi artem 
+aliquam, nisi utare; etsi ars quidem, cum ea 
+non utare, scientia tamen ipsa teneri potest, virtus in 
+usu sui tota posita est; usus autem eius est maximus civitatis gubernatio et earum ipsarum rerum, 
+quas isti in angulis personant, reapse, non oratione 
+perfectio. Nihil enim dicitur a philosophis, quod quidem recte honesteque dicatur, quod <hi rend="italic">non</hi> ab iis partum 
+confirmatumque sit, a quibus civitatibus iura discripta 
+sunt. Unde enim pietas aut a quibus religio? 
+unde ius aut gentium aut hoc ipsum civile quod dicitur? unde iustitia, fides, aequitas? unde pudor, continentia, fuga turpitudinis, adpetentia laudis et honestatis? unde in laboribus et periculis fortitudo? 
+Nempe ab iis, qui haec disciplinis informata alia moribus confirmarunt, sanxerunt autem alia legibus. </p>
+               </div>
+               <div type="textpart" n="3" subtype="section">
+                  <p> Quin 
+etiam Xenocraten ferunt, nobilem in primis philosophum, cum quaereretur ex eo, quid adsequerentur eius discipuli, respondisse, ut id sua sponte 
+facerent, quod cogerentur facere legibus. Ergo ille 
+civis, qui id cogit omnis imperio legumque poena, 
+quod vix paucis persuadere oratione philosophi possunt, etiam iis, qui illa disputant, ipsis est praeferendus doctoribus. Quae est enim istorum oratio tam 
+exquisita, quae sit anteponenda bene constitutae civitati publico iure et moribus? Equidem quem 
+ad modum 'urbes magnas atque imperiosas', ut 
+appellat Ennius, viculis et castellis praeferendas puto, 
+sic eos, qui his urbibus consilio atque auctoritate 
+praesunt, iis, qui omnis negotii publici expertes sint, <pb n="p.274"/> 
+longe duco sapientia ipsa esse anteponendos. Et quoniam maxime rapimur ad opes augendas generis humani studemusque nostris consiliis et laboribus tutiorem et opulentiorem vitam hominum reddere et ad 
+hanc voluptatem ipsius naturae stimulis incitamur, teneamus eum cursum, qui semper fuit optimi 
+cuiusque, neque ea signa audiamus, quae receptui canunt, ut eos etiam revocent, qui iam processerint. 
+</p>
+               </div>
+               <div type="textpart" n="4" subtype="section">
+                  <p>
+                     <milestone unit="chapter" n="3"/>His rationibus tam certis tamque inlustribus opponuntur ab iis, qui contra disputant, primum labores, qui sint re publica defendenda sustinendi, leve 
+sane inpedimentum vigilanti et industrio, neque solum in tantis rebus, sed etiam in mediocribus 
+vel studiis vel officiis vel vero etiam negotiis contemnendum. Adiunguntur pericula vitae, turpisque ab 
+his formido mortis fortibus viris opponitur, quibus magis id miserum videri solet, natura se consumi et senectute, quam sibi dari tempus, ut possint eam vitam, quae 
+tamen esset reddenda naturae, pro patria potissimum 
+reddere. Illo vero se loco copiosos et disertos 
+putant, cum calamitates clarissimorum virorum 
+iniuriasque iis ab ingratis inpositas civibus colligunt. 
+</p>
+               </div>
+               </div>
+            <div type="textpart" n="1fr" subtype="book">
+               <head>Libri I de Re Publica
+Fragmenta Incertae Sedis</head>
+               <div type="textpart" n="1" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Plin. Nat. praef. 7</bibl>
+                        <quote>
+                           <quote rend="blockquote">
+                              <l>nec docti/ssimis.</l>
+                              <l>†Manium Persium haec le/gere nolo, Iu/nium Congu/m volo.</l>
+                           </quote>
+                        </quote>
+                     </cit>
+                  </p>
+               </div>
+               <div type="textpart" n="2" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. p. 426M</bibl>
+                        <quote>Sic, 
+quoniam plura beneficia continet patria et est antiquior parens quam is, qui creavit, maior ei profecto 
+quam parenti debetur gratia. <pb n="p.305"/> 
+                        </quote>
+                     </cit>
+                  </p>
+               </div>
+               <div type="textpart" n="3" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. p. 526M</bibl>
+                        <quote>Nec 
+tantum Karthago habuisset opum sescentos fere annos sine consiliis et disciplina. 
+</quote>
+                     </cit>
+                  </p>
+               </div>
+               <div type="textpart" n="4" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. p. 276M</bibl>
+                        <quote>Cognoscere mehercule, inquit, consuetudinem istam et 
+studium sermonis. 
+</quote>
+                     </cit>
+                  </p>
+               </div>
+               </div>
+            <pb n="p.306"/>
+            <div type="textpart" n="2" subtype="book">
+               <head>Liber Secundus</head>
+               <milestone unit="chapter" n="1"/>
+               <div type="textpart" n="1" subtype="section">
+                  <p>
+                     <hi rend="italic">Cum omnes flagrarent cupi</hi>ditate audiendi, ingressus est sic loqui Scipio: Catonis hoc senis est, 
+quem, ut scitis, unice dilexi maximeque sum admiratus cuique vel patris utriusque iudicio vel etiam meo 
+studio me totum ab adulescentia dedidi; cuius me 
+numquam satiare potuit oratio; tantus erat in homine 
+usus rei publicae, quam et domi et militiae cum optime, tum etiam diutissime gesserat, et modus in dicendo et gravitate mixtus lepos et summum 
+vel discendi studium vel docendi et orationi vita admodum congruens. </p>
+               </div>
+               <div type="textpart" n="2" subtype="section">
+                  <p> Is dicere solebat ob hanc causam 
+praestare nostrae civitatis statum ceteris civitatibus, 
+quod in illis singuli fuissent fere, qui suam quisque 
+rem publicam constituissent legibus atque institutis 
+suis, ut Cretum Minos, Lacedaemoniorum Lycurgus, Atheniensium, quae persaepe commutata esset, 
+tum Theseus, tum Draco, tum Solo, tum Clisthenes, 
+tum multi alii, postremo exsanguem iam et iacentem 
+doctus vir Phalereus sustentasset Demetrius, nostra 
+autem res publica non unius esset ingenio, sed multorum, nec una hominis vita, sed aliquot constituta 
+saeculis et aetatibus. Nam neque ullum ingenium tantum extitisse dicebat, ut, quem res nulla <pb n="p.307"/> 
+fugeret, quisquam aliquando fuisset, neque cuncta ingenia conlata in unum tantum posse uno tempore 
+providere, ut omnia complecterentur sine rerum usu 
+ac vetustate. </p>
+               </div>
+               <div type="textpart" n="3" subtype="section">
+                  <p> Quam ob rem, ut ille solebat, ita nunc 
+mea repetet oratio populi originem; libenter enim 
+etiam verbo utor Catonis. Facilius autem, quod est 
+propositum, consequar, si nostram rem publicam vobis et nascentem et crescentem et adultam et 
+iam firmam atque robustam ostendero, quam si mihi 
+aliquam, ut apud Platonem Socrates, ipse finxero. 
+</p>
+                  <milestone unit="chapter" n="2"/>
+               </div>
+               <div type="textpart" n="4" subtype="section">
+                  <p>
+Hoc cum omnes adprobavissent, Quod habemus, 
+inquit, institutae rei publicae tam clarum ac tam 
+omnibus notum exordium quam huius urbis condendae 
+principium profectum a Romulo? qui patre Marte natus (concedamus enim famae hominum, praesertim non inveteratae solum, sed etiam sapienter a 
+maioribus proditae, bene meriti de rebus communibus 
+ut genere etiam putarentur, non solum ingenio esse 
+divino)—is igitur, ut natus sit, cum Remo fratre 
+dicitur ab Amulio, rege Albano, ob labefactandi regni 
+timorem ad Tiberim exponi iussus esse; quo in loco 
+cum esset silvestris beluae sustentatus uberibus pastoresque eum sustulissent et in agresti cultu 
+laboreque aluissent, perhibetur, ut adoleverit, et corporis viribus et animi ferocitate tantum ceteris praestitisse, ut omnes, qui tum eos agros, ubi hodie est 
+haec urbs, incolebant, aequo animo illi libenterque 
+parerent. Quorum copiis cum se ducem praebuisset, 
+ut iam a fabulis ad facta veniamus, oppressisse Longam Albam, validam urbem et potentem temporibus illis, Amuliumque regem interemisse fertur. 
+</p>
+                  <milestone unit="chapter" n="3"/>
+               </div>
+               </div>
+            <pb n="p.332"/>
+            <div type="textpart" n="3" subtype="book">
+               <head>Liber Tertius</head>
+               <div type="textpart" n="1" subtype="section">
+                  <p>
+                     <gap reason="omitted" extent="4 pages+"/>
+                     <milestone unit="chapter" n="2"/>
+                  </p>
+               </div>
+               <div type="textpart" n="3" subtype="section">
+                  <p>
+                     <gap reason="omitted"/> et vehiculis tarditati, eademque cum accepisset homines inconditis vocibus inchoatum quiddam et confusum sonantes, incidit has et distinxit in 
+partis et ut signa quaedam sic verba rebus inpressit 
+hominesque antea dissociatos iucundissimo inter se 
+sermonis vinclo conligavit. A simili etiam mente 
+vocis, qui videbantur infiniti, soni paucis notis inventis sunt omnes signati et expressi, quibus et 
+conloquia cum absentibus et indicia voluntatum et 
+monumenta rerum praeteritarum tenerentur. Accessit 
+eo numerus, res cum ad vitam necessaria, tum una 
+inmutabilis et aeterna; quae prima inpulit etiam, ut 
+suspiceremus in caelum nec frustra siderum motus intueremur dinumerationibusque noctium ac die<hi rend="italic">rum</hi> 
+                     <gap reason="omitted"/> 
+                  </p>
+                  <gap reason="omitted" extent="8 pages~"/>
+                  <milestone unit="chapter" n="3"/>
+               </div>
+               <div type="textpart" n="4" subtype="section">
+                  <p>
+                     <gap reason="omitted"/> quorum animi altius se extulerunt et 
+aliquid dignum dono, ut ante dixi, deorum aut efficere <pb n="p.333"/> 
+aut excogitare potuerunt. Quare sint nobis isti, qui 
+de ratione vivendi disserunt, magni homines, ut sunt, 
+sint eruditi, sint veritatis et virtutis magistri, dum 
+modo sit haec quaedam, sive a viris in rerum publicarum varietate versatis inventa sive etiam in istorum otio ac litteris tractata res, sicut est, minime 
+quidem contemnenda, ratio civilis et disciplina 
+populorum, quae perficit in bonis ingeniis, id quod 
+iam persaepe perfecit, ut incredibilis quaedam et divina virtus exsisteret. </p>
+               </div>
+               <div type="textpart" n="5" subtype="section">
+                  <p> Quodsi quis ad ea instrumenta 
+animi, quae natura quaeque civilibus institutis habuit, 
+adiungendam sibi etiam doctrinam et uberiorem rerum 
+cognitionem putavit, ut ii ipsi, qui in horum librorum 
+disputatione versantur, nemo est, quin eos anteferre omnibus debeat. Quid enim potest esse praeclarius, quam cum rerum magnarum tractatio atque 
+usus cum illarum artium studiis et cognitione coniungitur? aut quid P. Scipione, quid C. Laelio, quid 
+L. Philo perfectius cogitari potest? qui, ne quid praetermitterent, quod ad summam laudem clarorum virorum pertineret, ad domesticum maiorumque morem 
+etiam hanc a Socrate adventiciam doctrinam 
+adhibuerunt. </p>
+               </div>
+               </div>
+            <div type="textpart" n="3fr" subtype="book">
+               <head>Libri III de Re Publica Fragmenta Incertae Sedis</head>
+               <div type="textpart" n="1" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. 301M</bibl>
+                        <quote>Est 
+igitur quiddam turbulentum in hominibus singulis, 
+quod vel exultat voluptate vel molestia frangitur. 
+</quote>
+                     </cit>
+                  </p>
+               </div>
+               <div type="textpart" n="2" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. 364M</bibl>
+                        <quote>Sed ut ipsi †seu animum periclitentur sum vident, quid 
+se putent esse facturos. 
+</quote>
+                     </cit>
+                  </p>
+               </div>
+               <div type="textpart" n="3" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Non. 431M</bibl>
+                        <quote>Poeni primi mercaturis et mercibus suis avaritiam et 
+magnificentiam et inexplebiles cupiditates omnium rerum inportaverunt in Graeciam.</quote>
+                     </cit>
+
+                  </p>
+               </div>
+               <div type="textpart" n="4" subtype="section">
+                  <p>
+                     <cit>
+                        <bibl>Sch. Iuvenal. Sat. 10.362</bibl>
+                        <quote>Sardanapallus ille vitiis multo 
+quam nomine ipso deformior. 
+</quote>
+                     </cit>
+                  </p>
+               </div>
+               </div>
+            </div>
+      </body>
+   </text>
+</TEI>

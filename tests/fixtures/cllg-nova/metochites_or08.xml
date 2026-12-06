@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Πρεσβευτικός</title>
+            <author>
+               <persName>Theodorus Metochites</persName>
+            </author><editor>Ioannis Polemis</editor><editor>Eleni Kaltsogianni</editor>
+            <respStmt>
+               <orgName>Corpus Liberatum Linguae Graecae</orgName>
+               <resp>
+                  Conversion to XML-TEI of the text layer of a printed critical edition (apparatus criticus, introduction and indices not encoded)
+                  <name resp="#cllg-transformation">Thibault Clérice</name>
+               </resp>
+            </respStmt>
+            <principal>
+               <name>Thibault Clérice</name>
+               <orgName>Inria</orgName>
+            </principal>
+            <funder>
+               <orgName>Agence Nationale de la Recherche</orgName>
+               <orgName>Programme Inria Quadrant</orgName>
+               <note>Ce travail a bénéficié d'une aide de l'État gérée par l'Agence Nationale de la Recherche au titre de France 2030 portant la référence «ANR-24-RRII-0002».</note>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <p>
+               This file has been released by the Corpus Liberatum Linguae Graecae (dir. Thibault Clérice)
+               which added citeStructure information, bibliographical metadata and the edition and physical citation systems.
+            </p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>
+               <author>Theodorus Metochites</author>
+               <title level="m">Theodori Metochitae Orationes</title>
+               <editor role="editor">Ioannis Polemis</editor>
+               <editor role="editor">Eleni Kaltsogianni</editor>
+               <publisher>De Gruyter</publisher>
+               <pubPlace>Berlin/Boston</pubPlace>
+               <date when="2019">2019</date>
+               <series>
+                  <title>Bibliotheca scriptorum Graecorum et Romanorum Teubneriana</title>
+               </series>
+               <idno type="TLG">3191.008</idno>
+               <biblScope unit="page">291-328</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+        <refsDecl n="default">
+          <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='section']" use="@n" unit="section">
+            <citeStructure match=".//dap:self-closing(milestone[@unit='line'])" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+        <refsDecl n="physical">
+          <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='TB'])" use="@n" unit="page">
+            <citeStructure match=".//dap:self-closing(lb)" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Texte du document en grec ancien</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Thibault Clérice" when="2026-11-04">Text layer of the PDF extracted, apparatus criticus dropped, pb/lb (lb recounted per page), word breaks joined, sections as div, line milestones counted per section, manuscript folios (V) as pb.</change>
+      <change who="Thibault Clérice" when="2026-11-05">Leiden sigla encoded: lost / omitted / surplus / deleted text, lacunae, uncertain letters and cruces as supplied, surplus, del, gap, unclear and sic; the signs are removed from the text.</change>
+      <change who="Thibault Clérice" when="2026-11-05">Citations, references and notes found in the running text marked with cllg-light-tagging (bibl, ref); automatic, not checked by hand.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+<div type="edition">
+<pb ed="TB" n="291"/><head><lb n="1"/>Πρεσβευτικὸς
+</head>
+<div type="section" n="1">
+<p><lb n="2"/><milestone unit="line" n="1"/>Ἄρα καὶ γραφόντων ἡμῶν ἐντεῦθεν ὥσπερ ἐνίοτε λεγόντων
+<lb n="3"/><milestone unit="line" n="2"/>αὐτόθι· καὶ οὐχ ἡμῶν μόνων· ἀλλὰ καὶ ἄλλοτ’ ἄλλων καὶ
+<lb n="4"/><milestone unit="line" n="3"/>πλείστων ἑκάστοθ’ ὁμοῦ ἀνέξῃ μακρὰ· καὶ δίδως ἡμῖν εἰς τοῦτο
+<lb n="5"/><milestone unit="line" n="4"/>σαυτὸν ὥσπερ εἴωθας, ἕτοιμον, ἢ μὴ σχολὴν ἄγειν φήσαις τῶν
+<lb n="6"/><milestone unit="line" n="5"/>περὶ σὲ τοσούτων πραγμάτων, τῆς περὶ τῶν κοινῶν διοικήσεως;
+<lb n="7"/><milestone unit="line" n="6"/>ἀλλ’ εἰ τοῦτ’ ἄρα, πάντως ἂν, ἀδικήσαις, ὦ πάντ’ ἄριστε καὶ
+<lb n="8"/><milestone unit="line" n="7"/>δικαιότατε· καὶ πάντων ἂν, εἴην, αὐτὸς ἀθλιώτατος, εἰ ὧν
+<lb n="9"/><milestone unit="line" n="8"/>μέτεστιν ἅπασι· καὶ ὧν ὁτῳοῦν ὡς βούλεται, καὶ ἅττα βούλεται,
+<lb n="10"/><milestone unit="line" n="9"/>ξυγχωρεῖς, ταῦτ’ ἐμοὶ μὴ δώσεις μόνῳ, καὶ τὴν εἰς κοινὸν
+<lb n="11"/><milestone unit="line" n="10"/>ἀποφράξεις ἀκοὴν δεδομένην· ἧς μάλισθ’ ὑπὲρ τοὺς πολλοὺς αὐτὸς
+<lb n="12"/><milestone unit="line" n="11"/>τὲ ἠξίουν, καὶ ἐδόκουν μετεῖναι μοι. ὅτε τοίνυν ταῦτ’ ἔξεστιν ἐπὶ
+<lb n="13"/><milestone unit="line" n="12"/>σοῦ μήτ’ οἴεσθαι μήτε λέγειν, καὶ φαῦλος τίς ἂν, εἴη καὶ πάντων
+<lb n="14"/><milestone unit="line" n="13"/>κάκιστος, ὅστις ἂν, περὶ σοῦ τι τοιοῦτον ἐρεῖ, χάρισαί μοι τοσοῦτο·
+<lb n="15"/><milestone unit="line" n="14"/>δοῦναί τινα χρόνον, ἐμοὶ βραχὺν, ὅσον ἐπακροάσασθαι τῶν παρόν<lb n="16" break="no"/><milestone unit="line" n="15"/>των ἐξ ἀποδημίας ἡμετέρων γραμμάτων. πάντως οὐδ’ ἡμεῖς
+<lb n="17"/><milestone unit="line" n="16"/>σχολὴν τελείως ἄγομεν· οὔθ’ οἵαν ἐπέραστον· οὐδ’ ἀδολεσχεῖν, ἐν
+<lb n="18"/><milestone unit="line" n="17"/>τούτοις παντάπασι δόξαιμεν· ἀλλ’ ἔσταί τι τάχα καὶ τοιοῦτον ἐν
+<lb n="19"/><milestone unit="line" n="18"/>τούτοις· ὃ λέγειν τὲ ἐμοὶ καὶ σοὶ παντὸς μᾶλλον ἀκούειν, δίκαιον·
+<lb n="20"/><milestone unit="line" n="19"/>καὶ ἀναγκαίως μὲν ἔχει λέγειν· εἰρήσεται δ’ οὐκ ἀηδῶς ἐμοὶ· ἀλλὰ
+<lb n="21"/><milestone unit="line" n="20"/>φωνῇ πάλαι τρυφᾶν εἰθισμένῃ· καὶ τὸ πρότερον ἔθος ἀνακτωμένῃ
+<lb n="22"/><milestone unit="line" n="21"/>τὲ καὶ ποθούσῃ· καί τινα δὴ ῥαστώνην ἐπέραστον ἐμαυτῷ διδόναι
+<lb n="23"/><milestone unit="line" n="22"/>καὶ χαρίζεσθαι δόξαιμ’ ἂν· ὥσπερ εἴ τινα χώροις ἀνημέροις καὶ
+<lb n="24"/><milestone unit="line" n="23"/>δυσαντήτοις, ἐπιπλεῖστον ὑπ’ ἀνάγκης κατακαμόντα τὲ καὶ
+<lb n="25"/><milestone unit="line" n="24"/>κρημνοβατήσαντα, πόθος ἔσχε καὶ πεδίων <pb ed="V" n="159"/>εὐανθῶν ἅψασθαι,
+<lb n="26"/><milestone unit="line" n="25"/>καὶ ὑπτίων· καὶ μετὰ γαλήνης ἐπαφεῖναι τὸν ἵππον, ἐνταῦθ’
+<lb n="27"/><milestone unit="line" n="26"/>εὐθυδρομῆσαι τὲ καὶ πομπεῦσαι. μεταβολὴ δὲ πάντων μὲν ἡ
+<lb n="28"/><milestone unit="line" n="27"/>τραγῳδία φησὶν ἡδὺ· ἥ δ’ ἀπ’ ἀγροικίας εἰς λόγους· καὶ βαρβαρι<pb ed="TB" n="292" break="no"/><lb n="1" break="no"/><milestone unit="line" n="28"/>κῆς ξυντυχίας χρονίου καὶ ἀηδίας· εἰς Ἕλληνα γλῶτταν καὶ
+<lb n="2"/><milestone unit="line" n="29"/>χάριν, τίς οὐκ ἂν, ἐρεῖ ὡς οὐ πάντων ἥδιστον; ἴσως δ’ ἂν, ἐμοὶ καὶ
+<lb n="3"/><milestone unit="line" n="30"/>τοῦτ’ εἴη νῦν ἐντεῦθεν, ἐμαυτοῦ πειρᾶσθαι· καὶ τὴν ἐγκειμένην
+<lb n="4"/><milestone unit="line" n="31"/>ἐμοὶ τοῦ λέγειν ἕξιν (ἥντινα δή τις ἂν, φαίη, πάντως δ’ ἔστιν
+<lb n="5"/><milestone unit="line" n="32"/>ἡτισοῦν), καθορᾶν εἰ ἄρ’ ὁτιοῦν ἧττον ἔσχε καὶ ὑπέρρευσεν ἑαυτῆς·
+<lb n="6"/><milestone unit="line" n="33"/>ἐπὶ τοσοῦτον λοιπὸν ἀπόδημος γενομένη τῆς ἐν ταῖς βίβλοις
+<lb n="7"/><milestone unit="line" n="34"/>ἀγωγῆς εἰθισμένης καὶ τῆς ἐντεῦθεν συμμαχίας τὲ καὶ ἀρδείας,
+<lb n="8"/><milestone unit="line" n="35"/>ἔρημος καὶ ἀπότροφος. διαταῦτα γοῦν πάντα· δικαίως ἂν, ἐμοὶ
+<lb n="9"/><milestone unit="line" n="36"/>δοκεῖν ἀκούοις, οὕτω λεγόντων ἤδη ὡς ἄρ’ ἡμῖν τὰ τῆς παρούσης
+<lb n="10"/><milestone unit="line" n="37"/>πρεσβείας ἐξαρχῆς ἀπήντησεν.
+</p>
+</div>
+<div type="section" n="2">
+<p><lb n="11"/><milestone unit="line" n="1"/>Ἐξῄειν μὲν τῆς πόλεως αὐτόθεν (ἐντεῦθεν γὰρ εἰρήσεται),
+<lb n="12"/><milestone unit="line" n="2"/>ὡς ἄρα ἐξῄειν καὶ αὐτὸς οἶσθα, ἑσπέρα δ’ ἦν τηνικαῦτα σχεδὸν, ἢ
+<lb n="13"/><milestone unit="line" n="3"/>ὅτι ἔγγιστα· καὶ ξυντυγχάνω περὶ τὰς πύλας αὐτόθι, ἀφ’ ὧν ἦν
+<lb n="14"/><milestone unit="line" n="4"/>ἀναγκαῖον ἐξιέναι, τοῖς ἐκ Τριβαλλῶν πρέσβεσιν ὁμοῦ πᾶσιν
+<lb n="15"/><milestone unit="line" n="5"/>ἑστῶσι πάλαι καὶ μένουσιν· ἐφῷ τε τιμὴν ἐμοὶ τὴν δοκοῦσαν
+<lb n="16"/><milestone unit="line" n="6"/>ἀποδοῦναι· καὶ προσειπεῖν ἐξιτήρι’ ὡς νομίζεται· ἅμα τὲ παραδοῦ<lb n="17" break="no"/><milestone unit="line" n="7"/>ναι μοι καὶ παρακαταθέσθαι πρὸς τὴν κοινὴν ὁδὸν· καὶ ὃν ἐξ
+<lb n="18"/><milestone unit="line" n="8"/>ἑαυτῶν ἔστελλον εἰς τὰ σφέτερα αὐτῶν· καὶ τὸν δεσπότην· οὐ δι’
+<lb n="19"/><milestone unit="line" n="9"/>ἄλλό τι τοσοῦτον, ἢ τιμῆς ἕνεκεν ὡς ἔφασαν, ἡμετέρας· ὡς ἀγγε<lb n="20" break="no"/><milestone unit="line" n="10"/>λοῦντα ἅττα δίκαια περὶ ἡμῶν (ἦν γὰρ δὴ, οὐ τῶν πάνυ παρὰ
+<lb n="21"/><milestone unit="line" n="11"/>σφίσι), ἵνα μὴ λάθοιμεν οἵτινες ὄντες, εἰς αὐτὸν ἐπιδημοῦμεν·
+<lb n="22"/><milestone unit="line" n="12"/>κἀντεῦθεν τῶν εἰκότων ἀτυχήσαιμεν· οἷ’ ἐνίοτε δὴ γίγνεται.
+<lb n="23"/><milestone unit="line" n="13"/>ξυγγενόμενοι δ’ ἐνταῦθα τοῖς ἀνδράσι, μέτρι’ ὅσα γ’ ἦν οἶμαι
+<lb n="24"/><milestone unit="line" n="14"/>κατὰ καιρὸν· καὶ ἀποφλήσαντες τῆς τιμῆς ταύτης χάριν, ὡς
+<lb n="25"/><milestone unit="line" n="15"/>λόγοις ἐξῆν, ἔπειτα ἀπαλλαττόμεθα. καὶ οἱ μὲν αὖ εἰσῄεσαν ἐς <pb ed="V" n="159v"/>
+<lb n="26"/><milestone unit="line" n="16"/>τῆς πόλεως, εἰς τὰ εἰωθότα· ἡμῖν δ’ ἐδόκει, καταλῦσαί ποι
+<lb n="27"/><milestone unit="line" n="17"/>ἔγγιστα αὐτόθι, τῆς πόλεως· καὶ μένειν τὴν νύκτα· ἐπειδὴ ὀψὲ ἦν
+<lb n="28"/><milestone unit="line" n="18"/>οὕτω τῆς ἡμέρας· ἄλλως τε δὴ καὶ πρὸς λόγον· ὡς ἂν, ἐπὶ σχολῆς
+<lb n="29"/><milestone unit="line" n="19"/>κατασκέψασθαι, ἢν ἡμῖν του δέῃ ἔτι πω πρὸς τὴν ὁδὸν ἐνσκευάσα<lb n="30" break="no"/><milestone unit="line" n="20"/>σθαι (εἰκὸς δὲ ἦν εἶναι· καὶ δεῖν ἴσως πλείστων, ὡς ἐν ἀρχῇ
+<lb n="31"/><milestone unit="line" n="21"/>συμβαίνειν εἴωθεν· ἄλλως τε καὶ μὴ κατὰ προσδοκίαν ὀψιαίτερον
+<lb n="32"/><milestone unit="line" n="22"/>ἐξελθοῦσιν), ἵν’ ἕωθεν πλήρεις ἅπαντ’ εὐτρεπισμένοι, ὧν ἂν ἦμεν
+<lb n="33"/><milestone unit="line" n="23"/>χρεῖοι, καλῶς ἔπειθ’ οὕτω καὶ ἀσφαλῶς εὖ μάλ’ ὁδοῦ ἁπτοίμεθα.
+<pb ed="TB" n="293"/><lb n="1"/><milestone unit="line" n="24"/>ἐδόκει οὕτω· καὶ ᾔειμεν εὐθὺ τῆς ἄγχιστ’ οὔσης τῶν Ἀναργύρων
+<lb n="2"/><milestone unit="line" n="25"/>μονῆς.
+</p>
+</div>
+<div type="section" n="3">
+<p><lb n="3"/><milestone unit="line" n="1"/>Ἐνταῦθα δὴ καθ’ ὁδὸν ἰόντων Τριβαλλὸς ἐκεῖνος, ἄνθρωπος
+<lb n="4"/><milestone unit="line" n="2"/>ὁ τῆς ὁδοῦ κοινωνὸς, ἐπειρᾶθ’ ἡμῶν πυνθανόμενος ὁπόθεν ἔσταί
+<lb n="5"/><milestone unit="line" n="3"/>οἱ, τὰ πρὸς τροφὴν καὶ ἅπασαν ἡντιναοῦν, καθ’ ὁδὸν ἀναγκαίαν
+<lb n="6"/><milestone unit="line" n="4"/>χρείαν. «πάντως δὲ τῆς χώρας» ἔφασκε, «καὶ τῶν οἰκούντων· ἐφ’
+<lb n="7"/><milestone unit="line" n="5"/>ὧν ἡ ὁδός». οὕτω γὰρ δὴ καὶ παρὰ σφίσιν εἰθίσθαι, πρέσβεων
+<lb n="8"/><milestone unit="line" n="6"/>ἐπιδημούντων, καὶ παριόντων. «οὐκ» ἔγωγε ἔφην «ὦ ’γαθὲ· ἀλλ’
+<lb n="9"/><milestone unit="line" n="7"/>οὐχ ἡμῖν γε εἴθισται. πρέσβεσι μὲν γὰρ ἅπασιν εἰς ἅπανθ’ ἡ
+<lb n="10"/><milestone unit="line" n="8"/>βασιλικὴ, φιλανθρωπία καὶ μεγαλειότης ἐπαρκεῖ· καὶ δαψιλῶς·
+<lb n="11"/><milestone unit="line" n="9"/>μενοῦσί τε μέχρις ὅτου δέοι· καὶ ἀπιοῦσιν οἴκαδε, τὰ μὲν, ἔσται
+<lb n="12"/><milestone unit="line" n="10"/>χάρις· καὶ φιλοτίμημα βασίλειον, τιμῇ τῆς πρεσβείας· τὰ δὲ,
+<lb n="13"/><milestone unit="line" n="11"/>προσέσται πάντως ἀναγκαῖ’ εἰς πλείστας, καὶ πάσας τῆς ὁδοιπο<lb n="14" break="no"/><milestone unit="line" n="12"/>ρίας ἡμέρας ἐφόδια. χώρα δὲ ἅπασ’ ἐφ’ ἧς ἡ ὁδὸς ἡ βασιλέως,
+<lb n="15"/><milestone unit="line" n="13"/>πλὴν ὧν νομίζομεν φόρων μόνον, ἀνεῖται πάντων δὴ φορτικῶν καὶ
+<lb n="16"/><milestone unit="line" n="14"/>δυσχερείας ἁπάσης, ἐλευθέρα· καταπολαύουσα τῆς τοῦ δεσπότου
+<lb n="17"/><milestone unit="line" n="15"/>φιλανθρωπίας. καὶ δὴ καὶ σὺ νῦν» ἔλεγον, «ἔχων κατ’ ἀμφότερα
+<lb n="18"/><milestone unit="line" n="16"/>ὡς εἴρηται (οἶδας γάρ), οἷς ἔχεις ἐκ βασιλέως, ἐφοδίοις χρήσῃ· καὶ
+<lb n="19"/><milestone unit="line" n="17"/>ἡμῖν δέ γε ἴσως ἔστιν οὗ προσχρήσῃ ὅσα γε εἰκὸς ἐν οἰκείοις οὖσι·
+<lb n="20"/><milestone unit="line" n="18"/>καὶ προσέσται τὰ ἀφ’ ἡμῶν εἴ πῃ ἄρα, εἰς τιμήν τινα καὶ φιλοφρο<lb n="21" break="no"/><milestone unit="line" n="19"/>σύνην τοῦ Ξενίου τὲ καὶ Πομπαίου. δίκαιον γάρ. καὶ τοίνυν αὐτὸς
+<lb n="22"/><milestone unit="line" n="20"/>σὺ, μὴ πειρᾶσθαι τῶν ἀήθων <pb ed="V" n="160"/>τῇ χώρᾳ (φέρειν γὰρ οὐκ ἔχει
+<lb n="23"/><milestone unit="line" n="21"/>ῥᾷστα ὁστισοῦν καὶ ἀστικὸς καὶ ἀγροῖκος, ἅττα οὐκ εἴθισται), καὶ
+<lb n="24"/><milestone unit="line" n="22"/>ὃς ἂν ἄλλως τάχα πειρῷτο, καὶ θρασύτερον ἂν ἴσως ἐντεῦθεν
+<lb n="25"/><milestone unit="line" n="23"/>ἐκεῖνος αὑτῷ χρῷτο». οὐκ ἔπειθον λέγων. ἔδειξε γὰρ μεταβραχὺ·
+<lb n="26"/><milestone unit="line" n="24"/>παθὼν δέ τε νήπιος ἔγνω φησὶν ἡ παροιμία.
+</p>
+</div>
+<div type="section" n="4">
+<p><lb n="27"/><milestone unit="line" n="1"/>Γιγνόμεθα γὰρ τάχιστα, οἷ καταπαύειν ἔδει. κἀγὼ μὲν ἤια
+<lb n="28"/><milestone unit="line" n="2"/>ἐς αὐτὴν μονὴν ἐνσκηνησόμενος, ἐκείνῳ δ’ αὐτόθεν προστάττω
+<lb n="29"/><milestone unit="line" n="3"/>τῶν ὑπηρετῶν ἑνὶ τὲ καὶ δευτέρῳ, ξυνέπεσθαι καὶ ὑποδεικνύειν,
+<pb ed="TB" n="294"/><lb n="1"/><milestone unit="line" n="4"/>οἴκημά τι τῶν ἐν τῷ χωρίῳ τῶν ἄλλων ἄμεινον καταλῦσαι·
+<lb n="2"/><milestone unit="line" n="5"/>ἐντειλαμένους τῷ δεσπότῃ μὴ δι’ ὄχλου γενέσθαι τἀνδρὶ, τὴν
+<lb n="3"/><milestone unit="line" n="6"/>νύκτα ταύτην ὁτιοῦν. καὶ ἐποίουν οὕτω· καὶ ἐπανῆκον ἐμοί. ἤδη δὲ
+<lb n="4"/><milestone unit="line" n="7"/>εἰσιόντι τὴν μονὴν· θροῦς ἐκ τῆς χώρας προσβάλλει· καὶ ἦν
+<lb n="5"/><milestone unit="line" n="8"/>ἄπορον ὅ,τί ποτ’ ἂν, εἴη. καὶ ἅμα εὐθὺς, ἀπαντῶσιν ἄνδρες
+<lb n="6"/><milestone unit="line" n="9"/>ἐκεῖθεν· καὶ γύναιάττα κλάοντα. ἦν δέ τι χαλεπὸν αὐτόθεν τὸ
+<lb n="7"/><milestone unit="line" n="10"/>δηλούμενον· κἀγὼ πυθόμενος ἔμαθον ὅ,τί ποθ’ ὑπενόουν. οὐδὲ
+<lb n="8"/><milestone unit="line" n="11"/>γὰρ ἐμέλλησεν ἄνθρωπος οὐδὲ προσβραχὺ, δράσαι τὲ καὶ παθεῖν,
+<lb n="9"/><milestone unit="line" n="12"/>ἃ προσεδόκησα· ἀλλ’ ἀποβὰς τὸν ἵππον ἐπὶ τῆς οἰκίας ἧς ἔδει
+<lb n="10"/><milestone unit="line" n="13"/>μένειν τὴν νύκτα· παραχρῆμ’ ἀλλοιότερον, ἐπειρᾶτο τῶν οἰκούν<lb n="11" break="no"/><milestone unit="line" n="14"/>των, ἢ ὡς αὐτὸς τέως καθ’ ὁδὸν ἐπέτελλον καὶ παρῄνουν·
+<lb n="12"/><milestone unit="line" n="15"/>προστάττων μάλισθ’ ἅττα οὐκ ἦν· οὐδ’ ὧν ἔδει· καὶ γάλα ὅ φασιν
+<lb n="13"/><milestone unit="line" n="16"/>ὀρνίθων· καὶ ἅμα οὐδὲν πράως· οὐδ’ ἀλύπως· ἀλλ’ ὡς ἂν σφόδρ’
+<lb n="14"/><milestone unit="line" n="17"/>ᾤετο, καταπλήξειν. ὡς δὲ οὐδὲν ἀπήντά οἱ δεξιὸν, ἐκεῖθεν· ἀλλ’
+<lb n="15"/><milestone unit="line" n="18"/>ἀλλήλοις ἐχρῶντο παρὰ δόξαν, οἵ τ’ ἀκούοντες, ἢ ᾤοντο τἀνδρὶ·
+<lb n="16"/><milestone unit="line" n="19"/>κἀκεῖνος ἢ ᾤετ’ αὐτοῖς, ἀηδῶς τε λέγων· καὶ ἀηδῶς ἀκούων,
+<lb n="17"/><milestone unit="line" n="20"/>ἀνίσταται δῆτ’ εὖ μάλα, αὐτόθεν αὐτίκα· καὶ ἐνθορὼν ὁτῳοῦν τῷ
+<lb n="18"/><milestone unit="line" n="21"/>ξυλλαχόντι· καὶ δραξάμενος ἀπρὶξ ταῖν χεροῖν τῆς κεφαλῆς, καὶ
+<lb n="19"/><milestone unit="line" n="22"/>ἅμα ταὐτὰ παθὼν, εἷλκε τὲ καὶ εἵλκετ’ ἐντεινόμενος· κατὰ κόρρης
+<lb n="20"/><milestone unit="line" n="23"/>πὺξ παίων τὲ καὶ παιόμενος. οἱ δ’ ὑπηρέται τἀνθρώπου (εἵποντο
+<lb n="21"/><milestone unit="line" n="24"/>γὰρ τρεῖς), πτήξαντες πρὸς τὸ τόλμημ’ ἡσύχασαν· <pb ed="V" n="160v"/>ἀφορῶντες
+<lb n="22"/><milestone unit="line" n="25"/>πρὸς ὅτι πλείστους· καὶ σφῶν αὐτῶν πλείονας τοὺς παρεστῶτας,
+<lb n="23"/><milestone unit="line" n="26"/>τῶν χωριτῶν· εὖ μάλα παρεσκευασμένους· καὶ δήλους ὄντας ἤν τις
+<lb n="24"/><milestone unit="line" n="27"/>τοῦ συγγενοῦς προσάπτοιτο, καὶ προσεπιτρίβοιτο, ἀμυνεῖσθαι καὶ
+<lb n="25"/><milestone unit="line" n="28"/>κακῶς δρᾶν, σφόδρα ἐρρωμένως. καὶ ἐπὶ τούτοις τὰ οἴκοι γύναι’
+<lb n="26"/><milestone unit="line" n="29"/>ἀπῴμωξε· καὶ ὁ θροῦς ἤρθη· κἀγὼ μανθάνω τὸ γεγονὸς· καὶ
+<lb n="27"/><milestone unit="line" n="30"/>ξυντεινάμενος ὡς οἷόν τε τάχιστα, πέμπω τῶν ἐπιτηδείων τινὰς οἵ
+<lb n="28"/><milestone unit="line" n="31"/>μοι παρείποντο· καὶ παρέπεμπον ὡς ἐπ’ ἐξόδῳ μέχρι καὶ ἐς τὴν
+<lb n="29"/><milestone unit="line" n="32"/>μονὴν, φθάσαι τὲ καὶ λῦσαι, τὸ ξυμβὰν δύσκολον· ἅμα τὲ, καὶ
+<lb n="30"/><milestone unit="line" n="33"/>ἐπιτιμῆσαι τοῖς χωρίταις, καὶ καταμειλίξασθαι τὸν ἄνδρα καὶ
+<lb n="31"/><milestone unit="line" n="34"/>διδάξαι περὶ τοῦ μέλλοντος ἑξῆς, μὴ δρᾶν οὕτω. συνέπεμπον δὲ
+<pb ed="TB" n="295"/><lb n="1"/><milestone unit="line" n="35"/>καὶ τῶν μοναστῶν τοὺς ἐπὶ τῇ διοικήσει τῆς χώρας· καὶ συνέπεμ<lb n="2" break="no"/><milestone unit="line" n="36"/>πον ἐπὶ τοῖς αὐτοῖς. καὶ δὴ καλῶς ἔσχε· καὶ ὁ Τριβαλλὸς εὐηρέ<lb n="3" break="no"/><milestone unit="line" n="37"/>στει τὲ αὐτίκ’ ἐπὶ τούτῳ (ἀπήντα γὰρ αὐτῷ καὶ τὰ τῆς χρείας
+<lb n="4"/><milestone unit="line" n="38"/>ἅπαντα τῶν μοναχῶν εὖ), καὶ νοῦν ἔσχε μάλιστα ἐντεῦθεν· καὶ
+<lb n="5"/><milestone unit="line" n="39"/>τουλοιποῦ πρὸς ἅπασαν τὴν ὁδὸν, χρηστὸς ἦν· καὶ ἡμῖν ἡδίστην
+<lb n="6"/><milestone unit="line" n="40"/>παρεῖχε τὸ ξυμβὰν τὴν διατριβὴν, ὡς ἀπέδειξε μῦν ἀντὶ λέοντος, ᾗ
+<lb n="7"/><milestone unit="line" n="41"/>δὴ φασὶ τἀνθρώπιον· δεδιττομένοις αὐτὸ μὴ τολμᾶν ἑξῆς παρα<lb n="8" break="no"/><milestone unit="line" n="42"/>πλήσια· καὶ ἐδεδίει σφόδρα· καὶ προσεῖχε τὸν νοῦν. καὶ οὐκ ἔστιν
+<lb n="9"/><milestone unit="line" n="43"/>ὅπῃ ποτ’ ἐπὶ πολλῆς τῆς ὁδοῦ, καὶ πολλῶν ἀνύσας ἡμερῶν,
+<lb n="10"/><milestone unit="line" n="44"/>ἐνεχείρησε δρᾶν, ὁτιοῦν ὅμοιον ὁτῳοῦν· ἀλλ’ εἰσιὼν ἅπασαν
+<lb n="11"/><milestone unit="line" n="45"/>οἰκίαν, ἠσπάζετό τε δεξιῶς τοὺς οἰκοῦντας· καὶ ἡδὺς ἦν μάλισθ’
+<lb n="12"/><milestone unit="line" n="46"/>ἅπαντα πράγματα ὡς ἂν, οἷόν τε ἦν οὐδὲν ἄλλο λέγων, ἑκάστοτ’
+<lb n="13"/><milestone unit="line" n="47"/>ἢ σκίμποδος αὐτῷ μόνου δεῖν· καὶ δίφρού τινος ἐφιζῆσαι καὶ
+<lb n="14"/><milestone unit="line" n="48"/>κατακλινεῖν· καὶ πυρὸς πάντως τινὸς ξυλλαχεῖν σφίσι· πρός τε τὴν
+<lb n="15"/><milestone unit="line" n="49"/>ἄλλην χρείαν, ὀπτᾶν τέ τινα καὶ ἕψειν, βρῶσιν ἀναγκαίαν· καὶ
+<lb n="16"/><milestone unit="line" n="50"/>πρὸς ἀλέαν μάλιστα ὅσα εἰκὸς ἀνάγκην εἶναι, τοῖς ὁδὸν μακρὰν
+<lb n="17"/><milestone unit="line" n="51"/>χειμῶνος οὕτω κάμνουσιν. οἶδας γὰρ ὡς ἔτος τουτὶ δυσχείμερον
+<lb n="18"/><milestone unit="line" n="52"/>μάλιστ’ εἴπερ δὴ καὶ <pb ed="V" n="161"/>ἄλλοτέ ποτε γέγονε· καὶ σφόδρα νιφετῶ<lb n="19" break="no"/><milestone unit="line" n="53"/>δες· καὶ βορείοις καταιγίζον δριμύτατα πνεύμασι· καὶ τοῦθ’ ὡς ἐφ’
+<lb n="20"/><milestone unit="line" n="54"/>ἡμῖν γε μάλιστα τοῖς ἐν Βυζαντίῳ· κατακεκλείσμεθά τε ὥσπερ ἐν
+<lb n="21"/><milestone unit="line" n="55"/>χηραμοῖς τισὶ ταῖς οἰκίαις· καὶ μάλισθ’ ὅσοις ἦν ὑπόγεω (τἆλλα
+<lb n="22"/><milestone unit="line" n="56"/>γὰρ οὐκ ἀντεῖχε), καὶ ἀποκεκλείσμεθ’ ὁδῶν τε πασῶν καὶ
+<lb n="23"/><milestone unit="line" n="57"/>προόδων ἐπιπλεῖστον.
+</p>
+</div>
+</div>
+      </body></text>
+</TEI>

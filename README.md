@@ -1,0 +1,45 @@
+# Biblissima TEI profile
+
+One restrictive TEI schema for ancient and medieval texts. It says what you can, and cannot, put in a file.
+
+**Everything comes from one file: [`odd/biblissima.odd`](odd/biblissima.odd).** It holds the documentation (French and English),
+the schema (elements, content models, attributes, Schematron rules) and the examples. From it we build:
+
+- the schema: `out/biblissima.rng` and `out/biblissima.sch`;
+- the documentation website (French and English) in `_site/`, with a browsable "what is allowed where" tree and a helper that
+  generates a starter XSL stylesheet for your own corpus.
+
+## Build
+
+```
+make venv    # once (Python environment; Java is only needed to run jing in the tests)
+make         # schema + website
+make test
+make serve   # preview on http://127.0.0.1:8080
+```
+
+Everything the build needs (TEI Stylesheets, TEI P5 source, Schematron XSLT, jing) is in `vendor/`.
+
+## Changing the schema
+
+- Each encoding choice is a `<div type="choice">` with a French and an English text, examples and a `<specGrp>` holding its exact specification.
+- The `<schemaSpec>` at the end of the ODD switches choices on. **To disable a choice, or postpone it, comment its `<specGrpRef>` line**
+  (e.g. `<!-- FOR LATER: <specGrpRef target="#spec.editorial.app"/> -->`). The critical apparatus is switched off that way.
+- Schematron messages are written "français / English". Documentation texts exist in both languages (`xml:lang`); the tests check that none is missing.
+
+## Adapters
+
+`xsl/common/normalize.xsl` turns a TEI file into the profile (header, closed lists, undeclared attributes removed, rules applied);
+`xsl/adapters/` has one stylesheet per corpus that adds what is specific to it. The website has a page that generates a starter adapter from a sample of your XML.
+`xsl/common/allowed-elements.xsl` is generated from the ODD. HTML rendering: `xsl/common/biblissima-to-html.xsl` with the separate stylesheets in `css/`.
+
+## Layout
+
+```
+odd/biblissima.odd        the single source
+scripts/                  build.py (ODD -> schema), make_site.py (ODD -> website), validate.py, adapt.py, render.py
+xsl/  css/                adapters, normaliser, HTML rendering and its CSS
+docs-site/                CSS and JavaScript of the website
+tests/                    ODD, schema rules, adapters on test files (tests/fixtures)
+vendor/                   third-party tools (see vendor/README.md)
+```

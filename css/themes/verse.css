@@ -1,0 +1,3 @@
+/* Verse: ragged right, generous leading, line numbers kept. */
+body.theme-verse { --measure: 30rem; --leading: 1.9; }
+.theme-verse p { text-align: left; } .theme-verse .lg { margin-bottom: 1.6rem; }

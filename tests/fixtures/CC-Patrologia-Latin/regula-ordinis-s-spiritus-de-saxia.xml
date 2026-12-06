@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Regula ordinis S. Spiritus de Saxia</title>
+      <author><persName>Auctor incertus (Innocentius III?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Innocentius III?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">217</biblScope>
+        <biblScope unit="column" from="1129B" to="1158D"/>
+        <idno type="mlat-text">11820</idno>
+        <idno type="mlat-source">AuInInI.ReOrSSp</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2439/6770/11820"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>OBSERVATIO CRITICA.</head>
+<p>
+          <pb ed="PL" n="1129B"/>Inter praecipua charitatis Christianae officia, haud
+minimum religiosum munus reputatur hospitalibus
+inservire, atque curam aegrotorum gerere, aliorumque
+miserorum hominum necessitatibus succurrere;
+unde omni aevo excitavit Deus viros tanta misericordia
+praeditos, ut proximis suis tam sanctum ministerium
+exhibere plurimi haud dedignati sint. Inter
+plures igitur ordines religiosos saeculo XII et sequenti
+erectos, nonnulli dicti sunt Hospitalarii, ad hoc pium
+officium observandum specialiter deputati, prout
+praesens sacer ordo institutus erat, et adhuc amplissimum
+totius Ecclesiae catholicae hospitale sub sua
+directione possidet, cujus ortum miraculosum reverendissimus
+Ascanius Tamburinus olim abbas generalis
+Vallis-Umbrosae, <hi>De jure abbatum,</hi> tom. II,
+disput. XXIV, quaest. IV, pag. 314, quamvis alii aliter
+originem proferant.</p>
+<p>Verum ante alios auctores audiamus laudatum
+Tamburinum de ortu hujus ordinis sic loquentem:
+<pb ed="PL" n="1129C"/>
+ « Sancti Spiritus in Saxia ordo, seu congregatio
+litteris apostolicis sub Regula S. Augustini sic nuncupata,
+mirabile quidem habuit principium ab Innocentio
+III summo pontifice. Huic enim oranti facta
+est vox de coelo dicens: Innocenti! vade piscatum
+ad Tiberim fluvium. Re cum S. R. E. cardinalibus
+communicata ad Tiberim se contulit, et laxatis retibus,
+prima vice octoginta septem, secunda vero
+trecentos, et quadraginta extraxit infantes abortivos,
+ab impiis matribus suffocatos et in Tiberim
+projectos. Non defuit piissimo pontifici remedium
+divinitus revelatum. Congregatis enim quam plurimis
+piis hominibus, eos ad curam hospitalis Sancti
+Spiritus, quod Romae circa annum 1201 construxit,
+<pb ed="PL" n="1130B"/>
+praefecit. Eorum cura est peregrinos et infirmos suscipere
+et curare, ac pueros et infantes alere. Vocantur
+autem fratres S. Spiritus a collegio certe
+magnifico sub tutela et patrocinio S. Spiritus aedificato.
+In Saxia autem vel quia collegium est sub
+saxo seu castro Neronis; vel quia Saxones Germaniae
+populi ibi olim habitavere. » </p>
+<p>Interim sunt nonnulli, qui hujus ordinis ortum
+longe antiquiorem esse volunt, asserentes, illum a
+S. Lazaro fratre sanctissimarum virginum Marthae
+et Mariae exortum fuisse, qui apud Massiliam in
+Galliis appulsus ibidem ordinem militarem et eximium
+xenodochium in honorem S. Spiritus erexisse
+fertur. De quo fabuloso exordio plura inferius dicenda
+sunt, cum sustinendo tales nugas, inter hujus
+sacri ordinis iniquilinos, praesertim Italos, et Gallos
+dirae exortae sint contentiones. Alii dein scriptores
+aeque inaniter ordinis principium a quodam S. Cyriaco
+sive Juda Quiriaco desumere volunt, prout
+<pb ed="PL" n="1130C"/>
+Trithemius in Chronico Hirsaugiensi part. I, fol. 527
+scribit; quorum etiam sententia omnino rejicienda
+est, cum nullae veritatis fundamento innitatur. Nunquam
+enim primis Ecclesiae saeculis reperimus aliquem
+determinatum Hospitalariorum ordinem institutum
+fuisse, et S. Cyriacus ille nec Hierosolymitanus
+episcopus exstitit, tempore inventae S. crucis,
+nec sub Juliano Apostata sedem illam occupare
+potuit, prout pluribus doctissimi socii Bollandiani
+docent tom. I Maii ejusdem <hi>Acta</hi> ad diem quartum
+dicti mensis eruditis notis exornantes, quem quidem
+Judam Quiriacum nominant.</p>
+<p>Nec desunt scriptores, qui hujus ordinis exordium
+summo pontifici Innocentio III non denegant, sed
+<pb ed="PL" n="1131A"/>
+volunt illum non institutum fuisse sub protectione,
+et invocatione S. Spiritus, donec piissimus Montispessulani
+comes Guido constitutus est archihospitalis
+Romani primus magister. Et quidem in confesso
+est apud omnes, hunc Montispessulani comitem
+paulo ante Innocentium III in sua civitate erexisse
+insigne hospitale; illudque sub invocatione et
+protectione S. Spiritus instituisse, qui tamen postea
+ab ipso summo pontifice Romam vocatus, et
+archihospitalis Romani constitutus est primus magister,
+atque utrumque xenodochium sub invocatione
+S. Spiritus gubernavit, quod quidem ex mox
+dicendis clarius patebit.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>REGULA ORDINIS S. SPIRITUS IN SAXIA.</head>
+
+<pb ed="PL" n="1137"/>
+<p>
+          <pb ed="PL" n="1137A"/>Fratribus ordinis Sancti Spiritus in Saxia ubilibet
+constitutis, Bernardinus Cyrillus AQUILANUS ejusdem
+ordinis praeceptor, et generalis magister.</p>
+<p>Regulam ordinis nostri, et veterum nostrorum
+instituta Patrum, fratres dilectissimi, denuo vobis
+ostendimus; ad quorum observantiam omni vos,
+quo possumus, officio, et affectu hortamur. Ut per
+ea nos Deus omnipotens dirigat in viam suam, et
+sancti ejus Spiritus munere, vestrisque precibus, si
+quid nostro in ordine infirmum sit, coelesti ope solidetur,
+sanetur aegrotum, alligetur confractum,
+reducatur abjectum, et pia charitatis affectione,
+<pb ed="PL" n="1138A"/>
+deperditum quaeratur. Ejusdem Spiritus sancti virtus
+soletur inter nos, pusillanimes; et, si qui sint, inquietos
+corripiat; projectos, languentesque, et loca
+nostra sua dextera tueatur, et protegat. Mihi insuper
+(qui pro vobis omnibus, et me ipso rationem
+reddere teneor) ejus dono, vestrisque orationibus,
+compati et misereri dignetur. Valeat quis vestrum
+in Domino, et ejus in timore ipsius mandata, et
+regularia haec praecepta servet</p>
+<p>Romae, in sacra hospitali aede Sancti Spiritus.
+Kal Aprilis, 1564.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>EJUSDEM SACRI ORDINIS SANCTI SPIRITUS FUNDAMENTUM.</head>
+
+<pb ed="PL" n="1137sq"/>
+<div type="textpart" n="0" subtype="intro">
+<p>
+          <emph>
+            <pb ed="PL" n="1137B"/> <hi>Lectio S. Evangelii secundum Matthaeum, cap.</hi> XXV.</emph>
+        </p>
+<p>In illo tempore, dixit Jesus discipulis suis. <hi>Cum
+venerit Filius,</hi> etc.: usque ad, <hi>Justi autem in vitam
+aeternam.</hi> </p>
+<p>STEPHANUS divina miseratione tituli S. Mariae
+trans Tiberim presbyter, et RAINERIUS S. Mariae in
+Cosmedin diaconus, cardinales: dilectis filiis, magistro,
+et capitulo domus S. Spiritus de Urbe Romana,
+et universis rectoribus, fratribus, et sororibus
+aliarum domorum sub ipsius ordine et magisterio
+commorantibus, salutem in Domino. Haec et Regula,
+quam de mandato et auctoritate sedis apostolicae
+vobis observare praecipimus, et a summo pontifice
+scilicet domino Innocentio papa III, data fuit, et
+omnibus sacrosanctae Ecclesiae cardinalibus confirmata,
+<pb ed="PL" n="1137C"/>
+quae sic incipit:</p>
+</div>
+<div type="textpart" n="1">
+          <head>CAP. I.-- <hi>Sancti Spiritus adsit nobis gratia.</hi> </head>
+<p>In nomine Domini et individuae Trinitatis, Patris,
+et Filii, et Spiritus sancti, Amen. Omnibus fratribus
+et sororibus tam praesentibus quam futuris
+totius ordinis S. Spiritus praecipiendo mandamus,
+ut sub obedientia, in castitate, et sine proprio vivant,
+ad curam et servitium pauperum principaliter
+intendendo.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>CAP. II.-- <hi>De promissione novitiorum.</hi> </head>
+<p>Ego N. offero et trado meipsum Deo, et beatae
+Mariae, et sancto Spiritui, et dominis nostris infirmis,
+ut omnibus diebus vitae meae sim servus illorum.
+Promitto castitatem, cum Dei auxilio servare;
+et sine proprio vivere, et tibi N. et successoribus
+<pb ed="PL" n="1137D"/>
+tuis obedientiam tenere, et bona ipsorum pauperum
+fideliter custodire. Sic me Deus adjuvet et haec
+sancta Evangelia.</p>
+<p>Et offerat se cum libro ad altare, etc.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>CAP. III.-- <hi>De receptione novitiorum.</hi> </head>
+<p>Per promissionem, quam Deo fecisti, et beatae
+<pb ed="PL" n="1138B"/>
+Mariae. et sancto Spiritui, et dominis nostris infirmis
+recipimus te, et animam patris tui, et matris
+tuae in missis, matutinis, jejuniis et orationibus,
+eleemosynis, et in cunctis bene factis, quae fiunt, et
+fient in domo Sancti Spiritus: ut Deus talem partem
+tibi retribuat, qualem unusquisque nostrum
+habere exspectat. Et domus Sancti Spiritus panem
+et aquam tibi promittit, et vestem humilem
+dabit.</p>
+<p>Quo finito, si praeceptori sive magistro, et capitulo
+videtur, praeceptor sive magister, vel prior accipiat
+mantellum: et ostendit ei crucem, et ponat ad collum
+ejus dicens: Per hoc signum crucis fugiat a te
+omne malignum, et Christus te perducat ad regnum
+aeternum. Amen.</p>
+<p>
+            <pb ed="PL" n="1138C"/>His dictis, proni in terra preces pro eo faciant ad
+Dominum; et prior, sive magister, vel aliquis sacerdos
+incipiat Psalmum scilicet: Deus misereatur,
+cum Gloria Patri: deinde dicit Kyrie eleison. Pater
+noster.
+<list>
+<item>V\. Et ne nos inducas in tentationem.</item>
+<item>R\. Sed libera nos a malo.</item>
+<item>V\. Salvum fac servum tuum, Domine.</item>
+<item>R\. Deus meus, sperantem in te.</item>
+<item>V\. Mitte ei, Domine, auxilium de sancto.</item>
+<item>R\. Et de Sion tuere eum.</item>
+<item>V\. Esto ei, Domine, turris fortitudinis.</item>
+<item>R\. A facie inimici.</item>
+<item>V\. Domine, exaudi orationem meam.</item>
+            </list>
+
+<pb ed="PL" n="1138D"/>
+<list>
+<item>R\. Et clamor meus ad te veniat.</item>
+<item>V\. Dominus vobiscum. R\. Et cum Spiritu tuo.</item>
+            </list>
+          </p>
+<p>
+            <emph> <hi>Oremus.</hi> </emph>
+          </p>
+</div>
+</div>
+
+<div type="textpart" n="4">
+        <head> <hi>Fratribus ejusdem ordinis B. Cyrillus generalis praeceptor.</hi> </head>
+
+<pb ed="PL" n="1155Dsq"/>
+<p>Vivendi Regulam, veteribus a Patribus nobis
+traditam vidistis, dilectissimi fratres. Quam quisque
+nostrum non precario, clam, aut vi, professus
+est. Suapte enim sponte nos ipsos obtulimus, et
+sancto Dei Spiritui, beatae Virgini et dominis infirmis
+tradidimus, ut perpetui essemus eorum servi.
+Castitatem, paupertatem, obedientiam, et humilem
+patientiam actu libero, nemine cogente, jurejurando,
+<pb ed="PL" n="1156Dsq"/>
+solemni voto, sumus polliciti. Ad quorum
+observationem nedum ex Regula ipsa, et veterum
+Patrum institutis, sed observantia mandatorum
+Dei, et Domini nostri Jesu Christi exemplo, ante
+emissam professionem tenebamur, et modo magis
+atque magis tenemur. Etenim ea omnia ipse Deus
+noster fecit, et docuit, ut nos ejus actione instruemur.</p>
+<p>
+          <pb ed="PL" n="1157A"/>Castitatem, quam cum Dei adjutorio servare
+promisimus, nos ipse Dei Filius servare praecepit,
+et docuit, matrem castam, et virginem sibi elegit;
+virgo ipse permansit, et virginum Sponsus dici voluit,
+nec baptizari nisi a virgine, nec matrem nisi
+virgini commendare sibi placuit. Visus supra montem
+Sion est Agnus, et vox citharizantium ante
+sedem Dei audita est, neque poterant dicere canticum
+nisi <hi>empti de terra,</hi> et <hi>qui cum mulieribus non
+sunt coinquinati;</hi> qui Agnum sequebantur, quocunque
+ibat <note>(Apoc. XIV)</note>. Haec et similia castitatem servantibus
+a Domino proponuntur.</p>
+<p>Paupertatem etiam ipse Dominus noster est amplexus.
+Etenim, dum nascitur, in praesepe reclinatur:
+dum vivit, locum, in quo reclinet caput, non
+<pb ed="PL" n="1157B"/>
+habet: dum moritur, nudus cruci affigitur. Non
+habet, unde vectigal solvat: fatigatus ex itinere
+aquam a muliere sibi dari petit. Pauperes sibi socios
+assumpsit; pauperibus beatitudinem promittit.
+Paupertatem itaque libenti animo sectemur, fratres,
+nam Domino relictus est pauper, et nobis orphanis
+erit adjutor.</p>
+<p>Humilitatem quoque ipse Dominus servando, servandam
+nobis ostendit. Ex Nazareth, humili Galilaeae
+vico nascitur; ex matre humili, cujus Dominus
+humilitatem respexerat: humiles dilexit, cum humilibus
+est versatus, humilitatem docuit. <hi>Discite a me,</hi> 
+inquit, <hi>quia mitis sum et humilis <note>(Matth. XI)</note>
+          </hi>. Ad
+quam factis ostendendam Jerusalem iturus, non
+<pb ed="PL" n="1157C"/>
+equum sed asinum ascendit; discipulorum pedes
+lavat, et in humilitatis actu inclinato capite decedit.
+Ejus itaque documenta imitemur, quia suscipit <hi>orationem humilium 
+ <note>(Psal. CI)</note>
+          </hi>, <hi>et humilia respicit,
+et alta a longe cognoscit <note>(Psal. CXXXVII)</note>
+          </hi>, et humilium
+semper ei placuit deprecatio, ut nos in tempore
+tribulationis exaudiat.</p>
+</div>
+</div></body></text></TEI>

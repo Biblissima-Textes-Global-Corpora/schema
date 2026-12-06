@@ -1,0 +1,7 @@
+corpora/
+.venv/
+__pycache__/
+_site/
+out/
+.git/
+.pytest_cache/

@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De Physiognomonia liber</title>
+            <author>Anonymus</author>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Raffaella Tabacco</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Simona Musso</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2014</date>
+            <availability>
+               <p>
+                  <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+               </p>
+            </availability>
+            <idno>dlt000123</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Anonyme latin, <hi rend="italic">Traité de Physiognomonie</hi>, Texte établi, traduit
+               et commenté par Jaques André, Paris 1981 (Collection des Universités de France)</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS">
+            <cRefPattern n="paragraph" matchPattern="(\w+).(/w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1']/tei:p[@n='$2'])">
+               <p>This pointer pattern extracts paragraphs</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts chapters</p>
+            </cRefPattern>
+         </refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio
+               Lana</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
+               l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati,
+               introduzioni, note e commenti e ogni altro contenuto redatto da editori moderni. </p>
+            <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
+               correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento
+               per la distinzione u/v minuscole.</p>
+            <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
+               grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
+               &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni:
+               &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>: &lt;unclear&gt;testo&lt;/unclear&gt; o
+               &lt;unclear/&gt; testo si visualizzano †testo† e †testo<lb/> lacuna materiale:
+               &lt;gap/&gt; si visualizza [...]<lb/> lacuna integrata dagli editori:
+               &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt; </p>
+            <p>Sono stati marcati i termini in lingua greca &lt;foreign
+               xml:lang="grc"&gt;αγβ&lt;/foreign&gt; </p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
+                  [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="lat">Latino</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+         <change who="Lily Grumbach" when="2021-04-08">
+            <list>
+               <item>Suppresison de la déclaration du 'RNGSchema'</item>
+               <item>cRefPattern : modification du XPath pour compatibilité avec CapiTainS et
+                  précision de l'extraction par la pattern des paragraphes</item>
+               <item>Ajout du cRefPattern pour extraire les chapitres</item>
+               <item> ProfileDesc : ajout des balises langUsage et language</item>
+               <item>Numérotation des paragraphes </item>
+            </list>
+         </change>
+      </revisionDesc>
+   </teiHeader>
+
+   <text>
+
+
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0365.stoa002.digilibLT-lat1">
+         <div type="cap" n="1">
+            <p n="1"> Ex tribus auctoribus quorum libros prae manu habui, Loxi medici, Aristotelis
+               philosophi, Polemonis declamatoris, qui de physiognomonia scripserunt, ea elegi quae
+               ad primam institutionem huius rei pertinent et quae facilius intelligantur. Sane ubi
+               difficilis mihi translatio uel interpretatio fuit, graeca ipsa nomina et uerba
+               posui.</p>
+         </div>
+         <div type="cap" n="2">
+            <p n="1"> Primo igitur constituendum est quid physiognomonia profiteatur.
+                  <supplied>Profitetur</supplied> itaque ex qualitate corporis qualitatem se animi
+               considerare atque perspicere. Et Loxus quidem sanguinem animae habitaculum esse
+               constituit, corpus autem omne et partes eius quae signa dant, pro uiuacitate uel
+               inertia sanguinis et prout tenuis seu crassus magis fuerit uel cum liberos habuerit
+               ac directos meatus uel cum peruersos et angustos, dare signa diuersa. Ceteri autem
+               tam figuratricem corporis animam esse arbitrantur <supplied>per <foreign xml:lang="grc">συμπάθειαν</foreign>
+               </supplied> quam ex qualitate corporis animam speciem mutuari, sicuti humor
+               constitutus in uasculo qui speciem ex uasculo mutuatur et sicut spiritus infusus in
+               fistulam uel in tibiam uel in tubam; nam cum uniformis sit spiritus, diuersum tamen
+               sonat tuba, fistula, tibia.</p>
+         </div>
+         <div type="cap" n="3">
+            <p n="1"> Prima igitur diuisio obseruationis huius atque discretio ea est ut alterum
+               masculinum genus sit, alterum femininum. Quod non ea ratione accipiendum est qua
+               naturaliter sexus et genera discreta sunt, sed ut plerumque etiam in feminino
+               masculinum genus et in masculino femininum deprehendatur. Denique quod masculinum nos
+               dicimus, <supplied>
+                  <foreign xml:lang="grc">ἀρσενιϰόν</foreign>
+               </supplied>, quod femininum, <supplied>
+                  <foreign xml:lang="grc">θηλυϰὸν</foreign>
+               </supplied> physiognomones dicunt. Primo igitur constituendus est animus masculini et
+               econtra feminini, deinde corporis utriusque designanda indicia sunt et, si non omnia,
+               ea tamen quae uiam dare considerationis huiusce possint. Nam sicut in studio
+               litterarum, cum sint uiginti quattuor elementa secundum Graecos quibus omnis uox et
+               omnis sermo comprehenditur, ita et in physiognomonia propositis elementis latissima
+               obseruationis huius uia panditur. Nam et si syllabas omnes in prima aetate didicimus,
+               concepta ui syllabarum, prout quisque sermo prouenerit, mox litterarum ex quibus
+               constat ordinem peruidemus.</p>
+         </div>
+         <div type="cap" n="4">
+            <p n="1"> Masculinus animus est uehemens, ad impetum facilis, odii immemor, liberalis,
+               apertus, qui hebetari et circumueniri ingenio atque arte non possit, uincendi per
+               uirtutem studiosus, magnanimus. Femininus animus est sollers, ad iracundiam pronus,
+               tenax odii, idem immisericors atque inuidus, laboris impatiens, docilis, subdolus,
+               amarus, praeceps, timidus.</p>
+         </div>
+         <div type="cap" n="5">
+            <p n="1"> Veniamus ad indicia corporis masculini. Caput grande, capillus crassior,
+               rubeus uel niger cum rubore, stabilis, modice inflexus, color rubeus non clari
+               ruboris uel niger, suffusus tamen rubore, oculi paulo impressiores, minaces,
+               subnigri, quos Graeci <foreign xml:lang="grc">χαροποὺς</foreign> uocant, uel glauci.
+               Ceruix esse debet moderatae plenitudinis, aliquanto prolixior, uertex capitis
+               subrectior, scapulae ingentes, humeri et superiores corporis partes usque ad
+               umbilicum latiores, inferiores deductae paulatim plenitudine desinente, lacertuosus,
+               ossibus magnis, nodis et articulis imorum pedum et summarum manuum firmis, non tamen
+               rigidis, sed absolutis, prope imum seiunctis atque discretis, pectore alto et
+               prominente, iugulis absolutis, uentre lato, compresso paululum intrinsecus, pectus
+               non nimia carne contectum, solido et spisso corpore, ossibus quae sunt sub ilibus,
+               quae a Graecis <supplied>
+                  <foreign xml:lang="grc">ἰσχία</foreign>
+               </supplied> dicuntur, siccioribus et solidis. Item masculinum corpus forte et
+               tolerans laborum est, uocis solidae, aliquanto raucioris, interdum grauis tanquam ex
+               abdito et concauo resonantis, ut est leonum, spiritus densior, multum aeris
+               concipiens ac referens, passibus longis, motus corporis, cum tranquillus est animus,
+               tardior est, cuius minor sit pars inferior ab umbilico quam est a summo capite ad
+               umbilicum.</p>
+         </div>
+         </body>
+   </text>
+
+</TEI>

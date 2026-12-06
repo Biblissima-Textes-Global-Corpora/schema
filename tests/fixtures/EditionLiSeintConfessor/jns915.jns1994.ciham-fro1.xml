@@ -1,0 +1,477 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="../ODD/out/ODD_wauchier.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="../ODD/out/ODD_wauchier.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" n="9" type="G2">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Vie de saint Alexis</title>
+    <author>Wauchier de Denain</author>
+    <editor>Ariane Pinche</editor>
+   </titleStmt>
+   <publicationStmt>
+    <publisher>Ariane Pinche</publisher>
+    <date>2015-2021</date>
+    <availability>
+     <licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl>
+     <author>Wauchier de Denain</author>,
+     <title level="m">Li Seint Confessor : édition critique</title>, éd. <editor>Ariane Pinche</editor>, <pubPlace>Paris</pubPlace> : <publisher>Honoré Champion</publisher>, <date when="2024">2024</date> (thèse d'Ariane Pinche).</bibl>
+    <listWit>
+     <witness xml:id="C1" corresp="#ms412" facs="https://gallica.bnf.fr/ark:/12148/btv1b84259980/f344.item">Paris, manuscrit fr. 412,
+      Bibliothèque nationale de France, <date when="1285">1285</date>
+     </witness>
+     <witness xml:id="C2" facs="https://gallica.bnf.fr/ark:/12148/btv1b107209247/f224.item">Paris,
+      manuscrit fr. 411, Bibliothèque nationale de France, <date notBefore="1300" notAfter="1400">14<hi rend="exp">e</hi> siècle</date>
+     </witness>
+     <witness xml:id="C3">London, manuscrit, Royal 20.D.VI, British Library, <date notBefore="1250" notAfter="1300">13<hi rend="exp">e</hi> siècle</date>
+     </witness>
+    </listWit>
+    <msDesc xml:id="ms412">
+     <msIdentifier>
+      <settlement>Paris</settlement>
+      <repository>Bibliothèque nationale de France</repository>
+      <idno>fr. 00412</idno>
+     </msIdentifier>
+     <head>
+      <title>Ici coumence la vie monsigneur seint Alexis</title>
+      <origDate>1285</origDate>
+      <note>Notice tiré de la base Jonas, Anne-Françoise Leurquin et Marie-Laure Savoye, notice de
+       "PARIS, Bibliothèque nationale de France, Manuscrits, fr. 00412" dans la base Jonas-IRHT/CNRS
+       (permalink : <ref target="http://jonas.irht.cnrs.fr/manuscrit/45533">http://jonas.irht.cnrs.fr/manuscrit/45533</ref>). Consultation du 03/07/2015 </note>
+     </head>
+     <msContents>
+      <msItemStruct>
+       <locus>fol.167-fol.170</locus>
+       <incipit>Ici coumence la vie monsigneur seint Alexis</incipit>
+       <explicit>la nos doinst parvenir nostre Sires Jesu Criz qi vit et regne parmenablement par
+        tout le siecle des siecles sanz fin. Amen.</explicit>
+      </msItemStruct>
+     </msContents>
+    </msDesc>
+   </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+   <refsDecl n="default">
+    <citeStructure unit="chapter" match="/TEI/text/body/div[@type='chapter']" use="@n">
+     <citeStructure unit="section" match="div[@type='section']" use="@n" delim="."/>
+    </citeStructure>
+   </refsDecl>
+   <variantEncoding method="parallel-segmentation" location="internal"/>
+   <projectDesc>
+    <p/>
+   </projectDesc>
+  </encodingDesc>
+  <profileDesc>
+   <langUsage>
+    <language ident="fro">Texte en ancien français</language>
+   </langUsage>
+   <particDesc>
+    <listPerson>
+     <person xml:id="agabaron">
+      <persName>Agabaron</persName>
+      <note type="biographical">Roi de la ville d'Édesse.</note>
+     </person>
+     <person xml:id="aglaise">
+      <persName>Aglaïs</persName>
+      <note type="biographical">Femme d'<persName ref="#eufamianus">Eufemianus</persName> et mère de
+        <persName ref="#saintalexis">saint Alexis</persName>.</note>
+     </person>
+     <person xml:id="saintalexis">
+      <persName>Alexis</persName>
+      <death when="0416">416</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb15651786n">Saint
+       d'origine romaine.</note>
+     </person>
+     <person xml:id="archades">
+      <persName>Archadies</persName>
+      <birth when="0377">377</birth>
+      <death when="0408">408</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb12356604g">
+       <surname type="complex" full="yes">Flavius Arcadius</surname>, empereur romain d'<placeName ref="#orient" full="yes">Orient</placeName> de 395 à 408, frère de <persName ref="#honorius">Honorius Flavius</persName>.</note>
+     </person>
+     <person xml:id="boniface">
+      <persName>Boniface</persName>
+      <death>3<ex>e</ex> siècle</death>
+      <note type="biographical">Possiblement saint Boniface de Tarse, martyr chrétien. Son nom
+       apparait pour désigner l'église dans laquelle saint Alexis se marie et où il est
+       enterré.</note>
+     </person>
+     <person xml:id="eufamianus">
+      <persName>Eufemianus</persName>
+      <note type="biographical">Personnage important de la cité de Rome, père de <persName ref="#saintalexis">saint Alexis</persName>.</note>
+     </person>
+     <person xml:id="honorius">
+      <persName>Honoires</persName>
+      <birth when="0384">384</birth>
+      <death when="0423">423</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb12566387q">Flavius
+       Honorius, empereur de la partie occidentale de l'empire romain de 395 à 423.</note>
+     </person>
+     <person corresp="http://catalogue.bnf.fr/ark:/12148/cb119392246/PUBLIC" xml:id="jesus">
+      <persName>Jesu Crist</persName>
+      <birth when="0001">0</birth>
+      <death when="0030">33</death>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb11932173f">
+       <surname type="complex" full="yes">Jésus-Christ</surname>, messie. Les chrétiens le
+       reconnaissent comme le fils unique de Dieu.</note>
+     </person>
+     <person corresp="http://catalogue.bnf.fr/ark:/12148/cb11975977k/PUBLIC" xml:id="marie">
+      <persName>Marie</persName>
+      <note type="biographical" source="http://catalogue.bnf.fr/ark:/12148/cb119503581">Personnage
+       biblique, <surname type="complex" full="yes">vierge Marie</surname>, mère de Dieu.</note>
+     </person>
+    </listPerson>
+   </particDesc>
+   <settingDesc>
+    <listPlace>
+     <place xml:id="chaples" corresp="https://pleiades.stoa.org/places/432754">
+      <placeName full="yes">Chaples</placeName>
+      <country type="pays">Italie</country>
+      <country type="civilisation">Occident</country>
+      <location>
+       <geo>41.0860925, 14.250207</geo>
+      </location>
+      <note>Capoue, ville italienne de Campanie.</note>
+     </place>
+     <place xml:id="cilicie" corresp="http://data.bnf.fr/fr/11942420/cilicie__turquie_/">
+      <placeName full="yes">Cilicie</placeName>
+      <country type="pays">Turquie</country>
+      <country type="civilisation">Orient</country>
+      <note>Province romaine située aujourd'hui en Turquie.</note>
+     </place>
+     <place xml:id="edesse" corresp="https://pleiades.stoa.org/places/658457">
+      <placeName full="yes">Édesse</placeName>
+      <country type="pays">Turquie</country>
+      <country type="civilisation">Orient</country>
+      <location>
+       <geo>37.1625575, 38.781432</geo>
+      </location>
+      <note>Édesse, ville de Mésopotamie et actuelle Urfa en Turquie.</note>
+     </place>
+     <place xml:id="laudesse" corresp="https://pleiades.stoa.org/places/668290">
+      <placeName full="yes">Laudesse</placeName>
+      <country type="pays">Syrie</country>
+      <country type="civilisation">Orient</country>
+      <location>
+       <geo>35.51892275, 35.7766297</geo>
+      </location>
+      <note>Laodicée, ville de Syrie.</note>
+     </place>
+     <place xml:id="magine" corresp="https://pleiades.stoa.org/places/658457">
+      <placeName full="yes">Magine</placeName>
+      <country type="pays">Turquie</country>
+      <country type="civilisation">Orient</country>
+      <location>
+       <geo>37.1625575, 38.781432</geo>
+      </location>
+      <note>Édesse, ville de Mésopotamie et actuelle Urfa en Turquie.</note>
+     </place>
+     <place corresp="http://pleiades.stoa.org/places/423025" xml:id="rome">
+      <placeName full="yes">Rome</placeName>
+      <country type="pays">Italie</country>
+      <country type="civilisation">Occident</country>
+      <location>
+       <geo>41.891775, 12.486137</geo>
+      </location>
+      <note>Ville italienne, capitale de l'empire romain d'occident.</note>
+     </place>
+     <place xml:id="tarse" corresp="https://pleiades.stoa.org/places/511429">
+      <placeName full="yes">Tharse</placeName>
+      <country type="pays">Turquie</country>
+      <country type="civilisation">Orient</country>
+      <location>
+       <geo>40.75, 30.25</geo>
+      </location>
+      <note>Tarse, ville de <placeName ref="#cilicie" full="yes">Cilicie</placeName> en actuelle
+       Turquie.</note>
+     </place>
+     <place xml:id="tibre" corresp="http://data.bnf.fr/fr/11964673/tibre__italie__-_cours_d_eau_/">
+      <placeName full="yes">Toivre</placeName>
+      <country type="pays">Italie</country>
+      <country type="civilisation">Occident</country>
+      <note>Tibre, fleuve italien.</note>
+     </place>
+    </listPlace>
+   </settingDesc>
+  </profileDesc>
+  <revisionDesc>
+   <change when="2026-10-27">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change>
+  </revisionDesc>
+ </teiHeader>
+ <text n="edition">
+  <body n="urn:cts:froLit:jns915.jns1994.ciham-fro1">
+   <div type="chapter" n="1">
+    <head>Ici coumence la<pc type="reg" ana="space"> </pc><lb/><choice><orig>u</orig><reg>v</reg></choice>ie <app>
+      <lem>monsigneur</lem>
+      <rdg wit="#C3" cause="om."/>
+     </app>  <persName ref="#saintalexis">seint <choice><orig>a</orig><reg>A</reg></choice>lexis</persName>.</head>
+    <div type="section" n="1">
+     <p><pb n="167" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f344.item.zoom"/><cb n="c"/><hi rend="rubricated orig">Ici coumence la<pc type="reg" ana="space"> </pc><lb/><choice><orig>u</orig><reg>v</reg></choice>ie mon signeur <persName ref="#saintalexis">seint <choice><orig>a</orig><reg>A</reg></choice>lexis</persName>.</hi><pc type="reg" ana="space"> </pc><lb/>
+      <hi rend="decorated-initial">E</hi><choice>
+       <orig>N</orig>
+       <reg>n</reg>
+      </choice> cel tens<pc type="reg" ana="space"> </pc><lb/>qe la<pc type="reg" ana="space"> </pc>lo<choice><orig>ẏ</orig><reg>y</reg></choice> no<lb/>stre <choice><orig>s</orig><reg>S</reg></choice>ignor<pc type="reg" ana="space"> </pc><lb/>estoit
+      cre<choice><orig>u</orig><reg>ü</reg></choice>e<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>essaucie<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>qe les
+      g<choice><abbr>ē</abbr><expan>e<ex>n</ex></expan></choice>z<pc type="reg" ana="space"> </pc><lb/>se penoient<pc type="reg" ana="space"> </pc><lb/>donques<pc type="reg" ana="space"> </pc><lb/>plus de<pc type="reg" ana="space"> </pc><lb/>bien
+       fere<pc type="reg" ana="space"> </pc><lb/>qu<pc type="reg">'</pc>il ores ne font<pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>estoient empereor
+      a<pc type="reg" ana="space"> </pc><lb/><choice><orig>r</orig><reg>R</reg></choice>ome <persName ref="#honorius"><choice><orig>h</orig><reg>H</reg></choice>onoires</persName> <choice><abbr></abbr><expan>et </expan></choice><persName ref="#archades"><choice><orig>a</orig><reg>A</reg></choice>rchades</persName><note>Soit entre 395 et 408.</note> qi piu
+      estoi<choice><abbr>ē</abbr><expan>e<ex>n</ex></expan></choice>t<pc type="reg" ana="space"> </pc><lb/>en<choice><orig>u</orig><reg>v</reg></choice>ers nostre <choice><orig>s</orig><reg>S</reg></choice>ignor <persName ref="#jesus"><choice><orig>i</orig><reg>J</reg></choice>esu
+       <choice><orig>c</orig><reg>C</reg></choice>rist</persName> <choice><abbr></abbr><expan>et </expan></choice>en<choice><orig>u</orig><reg>v</reg></choice>ers<pc type="reg" ana="space"> </pc><lb/>tote creature fermement
+      de<pc type="reg" ana="space"> </pc>cui tuit li<pc type="reg" ana="space"> </pc>bien<pc type="reg" ana="space"> </pc><lb/><choice><orig>u</orig><reg>v</reg></choice>ienent <choice><abbr></abbr><expan>et </expan></choice>nessent.<pc type="reg" ana="space"> </pc>Adonc a<choice><orig>u</orig><reg>v</reg></choice>oit
+      en la cit<choice><orig>e</orig><reg>é</reg></choice><pc type="reg" ana="space"> </pc><lb/>de<pc type="reg" ana="space"> </pc><choice><orig>r</orig><reg>R</reg></choice>ome un haut home.<pc type="reg" ana="space"> </pc><persName ref="#eufamianus"><choice><orig>e</orig><reg>E</reg></choice>ufamianus</persName> es<lb/>toit apelez.<pc type="reg" ana="space"> </pc>Cil a<choice><orig>u</orig><reg>v</reg></choice>oit la
+      poest<choice><orig>e</orig><reg>é</reg></choice> <choice><abbr></abbr><expan>et </expan></choice>la<pc type="reg" ana="space"> </pc>signorie<pc type="reg" ana="space"> </pc><lb/>desoz les empereors de<pc type="reg" ana="space"> </pc>tote
+      la<pc type="reg" ana="space"> </pc>cit<choice><orig>e</orig><reg>é</reg></choice> <choice><abbr></abbr><expan>et </expan></choice>de tote<pc type="reg" ana="space"> </pc><lb/>la contree<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>mout estoit riches d<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oir<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>de granz possessions <choice><abbr></abbr><expan>et </expan></choice>de
+      che<choice><orig>u</orig><reg>v</reg></choice>aliers qui<pc type="reg" ana="space"> </pc><lb/>le ser<choice><orig>u</orig><reg>v</reg></choice>oient <choice><abbr></abbr><expan>et </expan></choice>de beles mesnies.<pc type="reg" ana="space"> </pc>Et
+      deseure<pc type="reg" ana="space"> </pc><lb/>tout ce amoit il nostre <choice><orig>s</orig><reg>S</reg></choice>ignor
+      <choice><abbr></abbr><expan>et </expan></choice>cremoit<pc type="reg" ana="space"> </pc><lb/>de<choice><orig>u</orig><reg>v</reg></choice>ant tote creature.<pc type="reg" ana="space"> </pc><choice><orig>f</orig><reg>F</reg></choice>eme a<choice><orig>u</orig><reg>v</reg></choice>oit
+       de<pc type="reg" ana="space"> </pc>haute<pc type="reg" ana="space"> </pc><lb/>lignie<pc><choice ana="apposition"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><persName ref="#aglaise"><choice><orig>a</orig><reg>A</reg></choice>gla<choice><orig>i</orig><reg>ï</reg></choice>se</persName> a<choice><orig>u</orig><reg>v</reg></choice>oit non<pc type="reg" ana="apposition">,</pc> mout bone
+      da<lb/>me <choice><abbr></abbr><expan>et </expan></choice><app>
+       <lem>mout amoit <choice><orig>d</orig><reg>D</reg></choice>eu</lem>
+       <rdg wit="#C2" type="inv.">amoit Deu molt</rdg>
+      </app><pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>ser<choice><orig>u</orig><reg>v</reg></choice>oit de tot
+      son<pc type="reg" ana="space"> </pc><lb/>pooir <choice><abbr></abbr><expan>et </expan></choice>de<pc type="reg" ana="space"> </pc>tote sa cure.<pc type="reg" ana="space"> </pc>Nul enfant a<choice><orig>u</orig><reg>v</reg></choice>oir<lb/><cb n="d"/>ne pooient<pc type="orig" ana="relative">.</pc><pc type="reg" ana="space"> </pc><choice>
+       <orig>D</orig>
+       <reg>d</reg>
+      </choice>ont mout estoient<pc type="reg" ana="space"> </pc><choice>
+       <orig>D</orig>
+       <reg>d</reg>
+      </choice>esconfor<lb/>t<choice><orig>e</orig><reg>é</reg></choice>s<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>so<choice><orig>u</orig><reg>v</reg></choice>ent en reclamoient nostre <choice><orig>s</orig><reg>S</reg></choice>ignor.<pc type="reg" ana="space"> </pc><lb/><persName ref="#eufamianus">Eufamianus</persName> <choice><orig>i</orig><reg>j</reg></choice>eunoit chascun <choice><orig>i</orig><reg>j</reg></choice>or por l<pc type="reg">'</pc>a<lb/>mor nostre <choice><orig>s</orig><reg>S</reg></choice>ignor tresq<pc type="reg">'</pc>a ore de none
+      <choice><abbr></abbr><expan>et </expan></choice>dont<pc type="reg" ana="space"> </pc><lb/>a<choice><orig>u</orig><reg>v</reg></choice>oit en son pal<choice><orig>e</orig><reg>é</reg></choice>s fet metre trois tables<pc type="reg" ana="space"> </pc><lb/>ou
+      il asseoit les orphenins <app>
+       <lem><choice><abbr></abbr><expan>et </expan></choice></lem>
+       <rdg wit="#C2 #C3" type="outil" cause="om."/>
+      </app>les <choice><orig>u</orig><reg>v</reg></choice>e<choice><orig>u</orig><reg>v</reg></choice>es<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>les<pc type="reg" ana="space"> </pc><lb/>pelerins<pc><choice ana="enumeration"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>les malades <choice><abbr></abbr><expan>et </expan></choice>les
+      po<choice><orig>u</orig><reg>v</reg></choice>res.<pc type="reg" ana="space"> </pc>Et qant<pc type="reg" ana="space"> </pc><lb/>il a<choice><orig>u</orig><reg>v</reg></choice>oient tuit mengi<choice><orig>e</orig><reg>é</reg></choice><pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>il<pc type="reg" ana="space"> </pc>les a<choice><orig>u</orig><reg>v</reg></choice>oit ser<lb/><choice><orig>u</orig><reg>v</reg></choice>iz
+      honorablement<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>il s<pc type="reg">'</pc>asseoit <choice><abbr></abbr><expan>et </expan></choice>si
+      mengoit<pc type="reg" ana="space"> </pc><lb/>pein <choice><abbr></abbr><expan>et </expan></choice>e<choice><orig>u</orig><reg>v</reg></choice>e tant seulement.<pc type="reg" ana="space"> </pc>Sa feme l<pc type="reg">'</pc>en<lb/>si<choice><orig>u</orig><reg>v</reg></choice>oit mout bien de fere bones oe<choice><orig>u</orig><reg>v</reg></choice>res<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc><lb/>com cele
+       qi<pc type="reg" ana="space"> </pc>l<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oit <app>
+       <lem>a</lem>
+       <rdg wit="#C2" type="outil">en</rdg>
+      </app> us <choice><abbr></abbr><expan>et </expan></choice>en costume <choice><abbr></abbr><expan>et </expan></choice><app>
+       <lem>chas<lb/>cuns</lem>
+       <rdg wit="#C3">chascun jor</rdg>
+      </app> fesoit ses orissons a<pc type="reg" ana="space"> </pc>nostre <choice><orig>s</orig><reg>S</reg></choice>ignor <persName ref="#jesus"><choice><orig>i</orig><reg>J</reg></choice>e<lb/>su
+       <choice><orig>c</orig><reg>C</reg></choice>rist</persName> <choice><abbr></abbr><expan>et </expan></choice>si disoit<pc><choice ana="dialogue"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc></reg></choice></pc><said who="#aglaise">Beaus <choice><orig>s</orig><reg>S</reg></choice>ire <choice><orig>d</orig><reg>D</reg></choice>ex<pc type="reg" ana="apostrophe">,</pc>
+       so<choice><orig>u</orig><reg>v</reg></choice>iegne<pc type="reg" ana="space"> </pc><lb/>toi de<pc type="reg" ana="space"> </pc>moi qe <choice><orig>i</orig><reg>j</reg></choice>e sui t<pc type="reg">'</pc>ancele
+       <choice><abbr></abbr><expan>et </expan></choice>si<pc type="reg" ana="space"> </pc>me done tel<pc type="reg" ana="space"> </pc><lb/>fruit de<pc type="reg" ana="space"> </pc>mon mari<pc type="orig" ana="relative">:</pc><pc type="reg" ana="space"> </pc>qi<pc type="reg" ana="space"> </pc>puist conforter m<pc type="reg">'</pc>a<lb/>me
+       <choice><abbr></abbr><expan>et </expan></choice>mon cors.</said><pc type="reg" ana="space"> </pc>Tel <choice><orig>u</orig><reg>v</reg></choice>ie<pc type="reg" ana="subordonnee">,</pc> com
+      <choice><orig>i</orig><reg>j</reg></choice>e <choice><orig>u</orig><reg>v</reg></choice>os ai cont<choice><orig>e</orig><reg>é</reg></choice><pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>dit<pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>menoit <persName ref="#eufamianus"><choice><orig>e</orig><reg>E</reg></choice>ufemianus</persName> <choice><abbr></abbr><expan>et </expan></choice><persName ref="#aglaise"><choice><orig>a</orig><reg>A</reg></choice>gla<choice><orig>i</orig><reg>ï</reg></choice>s</persName><pc type="reg" ana="apposition">,</pc> la bone<pc type="reg" ana="space"> </pc><lb/>dame sa
+      feme<pc><choice ana="apposition"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>ne n<pc type="reg">'</pc>estoient mie despareil<pc type="reg" ana="space"> </pc><lb/>en lor
+      oe<choice><orig>u</orig><reg>v</reg></choice>res<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car se li uns fesoit bien<pc type="reg" ana="subordonnee">,</pc>
+      li au<lb/>tres se <choice><orig>u</orig><reg>v</reg></choice>oloit assez plus pener de<pc type="reg" ana="space"> </pc>bien fere.<pc type="reg" ana="space"> </pc><lb/></p>
+    </div>
+   </div>
+   <div n="2" type="chapter">
+    <div n="1" type="section">
+     <p><hi rend="decorated-initial">N</hi>ostre <choice><orig>s</orig><reg>S</reg></choice>ires qi<pc type="reg" ana="space"> </pc>mout est pius
+       <choice><abbr></abbr><expan>et </expan></choice>mi<lb/>sericors<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>qi ne deguerpist mie ce<choice><abbr>ꝰ</abbr><expan><ex>us</ex></expan></choice><pc type="reg" ana="space"> </pc><lb/>qi de <choice><orig>u</orig><reg>v</reg></choice>rai cuer le
+      reclaiment <choice><abbr></abbr><expan>et </expan></choice>ape<lb/>lent<pc type="orig" ana="relative">:</pc><pc type="reg" ana="space"> </pc>o<choice><orig>i</orig><reg>ï</reg></choice><pc type="reg" ana="space"> </pc>la proiere de<pc type="reg" ana="space"> </pc>la<pc type="reg" ana="space"> </pc>dame<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car ele
+      en<pc type="reg" ana="space"> </pc>char<lb/>ga un enfant qi<pc type="reg" ana="space"> </pc>mout fu de<pc type="reg" ana="space"> </pc>seinte <choice><orig>u</orig><reg>v</reg></choice>ie<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc><lb/>com
+      <choice><orig>u</orig><reg>v</reg></choice>os orroiz a<choice><orig>u</orig><reg>v</reg></choice>ant retreire se<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>oz <choice><orig>u</orig><reg>v</reg></choice>o<lb/>lez o<choice><orig>i</orig><reg>ï</reg></choice>r
+      <choice><abbr></abbr><expan>et </expan></choice>entendre.<pc type="reg" ana="space"> </pc>La dame porta son enf<choice><abbr>ā</abbr><expan>a<ex>n</ex></expan></choice>t<pc type="reg" ana="space"> </pc><lb/>tresq<pc type="reg">'</pc>au <choice><orig>i</orig><reg>j</reg></choice>or qe<pc type="reg" ana="space"> </pc>resons fu <choice><abbr></abbr><expan>et </expan></choice>droiture.<pc type="reg" ana="space"> </pc>Et
+      q<choice><abbr>nͣ</abbr><expan><ex>a</ex>n</expan></choice>t<pc type="reg" ana="space"> </pc><lb/>il fu nez<pc type="reg" ana="subordonnee">,</pc> il fu mout
+      beaus<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si en ot li peres<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>la<pc type="reg" ana="space"> </pc>mere mout grant
+      <choice><orig>i</orig><reg>j</reg></choice>oie.<pc type="reg" ana="space"> </pc>Baptizier le<pc type="reg" ana="space"> </pc>fi<lb/>rent <choice><abbr></abbr><expan>et </expan></choice>le<choice><orig>u</orig><reg>v</reg></choice>er de
+      fons<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si li mistrent non <persName ref="#saintalexis"><choice><orig>a</orig><reg>A</reg></choice><lb/>lexis</persName> en baptesme.<pc type="reg" ana="space"> </pc>Li<pc type="reg" ana="space"> </pc>enfes crut
+      <choice><abbr></abbr><expan>et </expan></choice>amenda<pc type="reg" ana="space"> </pc><lb/>si<pc type="reg" ana="space"> </pc>com a<pc type="reg" ana="space"> </pc><choice><orig>d</orig><reg>D</reg></choice>eu plot<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+       <orig>T</orig>
+       <reg>t</reg>
+      </choice>ant q<pc type="reg">'</pc>il <choice><orig>u</orig><reg>v</reg></choice>int <app>
+       <lem>en</lem>
+       <rdg wit="#C3" type="outil" cause="om."/>
+      </app> aage<pc type="reg" ana="space"> </pc><lb/>de metre a<pc type="reg" ana="space"> </pc>escole.<pc type="reg" ana="space"> </pc>Li peres <choice><abbr></abbr><expan>et </expan></choice>la<pc type="reg" ana="space"> </pc>mere
+      le<pc type="reg" ana="space"> </pc>fir<choice><abbr>ē</abbr><expan>e<ex>n</ex></expan></choice>t<pc type="reg" ana="space"> </pc><lb/>aprendre par grant cure <choice><abbr></abbr><expan>et </expan></choice>par grant
+      di<lb/>ligense<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car il l<pc type="reg">'</pc>amoient plus qe <app>
+       <lem>chose</lem>
+       <rdg wit="#C3" type="ajout">chose nule</rdg>
+      </app> qi<pc type="reg" ana="space"> </pc><lb/>soit el monde.<pc type="reg" ana="space"> </pc>Il sot gramaire <choice><abbr></abbr><expan>et </expan></choice>rectori<lb/>que
+      <choice><abbr></abbr><expan>et </expan></choice>di<choice><orig>u</orig><reg>v</reg></choice>init<choice><orig>e</orig><reg>é</reg></choice><pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>tant q<pc type="reg">'</pc>il fu sages
+      enfes<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>bien doctrinez de<pc type="reg" ana="space"> </pc>totes bones costumes.<pc type="reg" ana="space"> </pc><lb/>Il cremi
+      <choice><orig>d</orig><reg>D</reg></choice>eu <choice><abbr></abbr><expan>et </expan></choice>ama si come son <choice><orig>c</orig><reg>C</reg></choice>reatour<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>son
+      celestiel <choice><orig>p</orig><reg>P</reg></choice>ere.<pc type="reg" ana="space"> </pc><choice><orig>i</orig><reg>I</reg></choice>l ne se des<choice><orig>u</orig><reg>v</reg></choice>oia mie de<pc type="reg" ana="space"> </pc><lb/>droite <choice><orig>u</orig><reg>v</reg></choice>oie<pc type="reg" ana="apposition">,</pc> ce est de bien fere.<pc type="reg" ana="space"> </pc>Ainz ensi<choice><orig>u</orig><reg>v</reg></choice>i<pc type="reg" ana="space"> </pc><lb/>del tout
+      en tout la doctrine <app>
+       <lem>del<pc type="reg" ana="space"> </pc><lb/><choice><orig>e</orig><reg>E</reg></choice>u<choice><orig>u</orig><reg>v</reg></choice>angile</lem>
+       <rdg wit="#C2" type="ajout">de la seinte Euvangile</rdg>
+      </app>.<pc type="reg" ana="space"> </pc><lb/>
+     </p>
+    </div>
+   </div>
+   <div n="3" type="chapter">
+    <div n="1" type="section">
+     <p><hi rend="decorated-initial">Q</hi><choice>
+       <orig>U</orig>
+       <reg>u</reg>
+      </choice>ant il fu en<pc type="reg" ana="space"> </pc>plein eage<pc><choice ana="apposition"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+       <orig>C</orig>
+       <reg>c</reg>
+      </choice>e est<pc type="reg" ana="space"> </pc><lb/><pb n="168" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f345.item.zoom"/><cb n="a"/><app>
+       <lem><choice>
+         <orig>Q</orig>
+         <reg>q</reg>
+        </choice>u<pc type="reg">'</pc>il fu</lem>
+       <rdg wit="#C2" cause="om." type="erreur"/>
+      </app> sages <choice><abbr></abbr><expan>et </expan></choice>entendans de<pc type="reg" ana="space"> </pc>tote chose<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><persName ref="#eufamianus">Eu<lb/>femianus</persName> apela sa feme<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>si li dist<pc type="reg" ana="space"> </pc><pc type="reg" ana="DD">:</pc> <said who="#eufamianus"><choice><orig>d</orig><reg>D</reg></choice>onons fe<lb/>me a<pc type="reg" ana="space"> </pc>nostre fil<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si acroistra
+       nostre lignie.</said><pc type="reg" ana="space"> </pc>Q<choice><abbr>nͣ</abbr><expan><ex>a</ex>n</expan></choice>t<pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>dame o<choice><orig>i</orig><reg>ï</reg></choice> la<pc type="reg" ana="space"> </pc>parole
+      de<pc type="reg" ana="space"> </pc>son mari<pc type="reg" ana="subordonnee">,</pc> ele en fu si<pc type="reg" ana="space"> </pc>lie<pc type="orig" ana="subCorr">.</pc><pc type="reg" ana="space"> </pc><lb/>q<pc type="reg">'</pc>ele en<pc type="reg" ana="space"> </pc>che<choice><orig>i</orig><reg>ï</reg></choice> a<pc type="reg" ana="space"> </pc>ses piez
+       de<pc type="reg" ana="space"> </pc><choice><orig>i</orig><reg>j</reg></choice>oie<pc type="reg" ana="coordination">,</pc>
+       si<pc type="reg" ana="space"> </pc>dist<pc><choice ana="dialogue"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc></reg></choice></pc><said who="#aglaise">Nostre <choice><orig>s</orig><reg>S</reg></choice>i<lb/>res te<pc type="reg" ana="space"> </pc>puisse
+       esforcier de<pc type="reg" ana="space"> </pc>fere les noces de<pc type="reg" ana="space"> </pc>m<choice><abbr>ō</abbr><expan>o<ex>n</ex></expan></choice><pc type="reg" ana="space"> </pc><lb/>chier fil<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>si qe <choice><orig>i</orig><reg>j</reg></choice>e le <choice><orig>u</orig><reg>v</reg></choice>oie<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>m<pc type="reg">'</pc>ame s<pc type="reg">'</pc>en esleece<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice><choice><orig>i</orig><reg>I</reg></choice>l<pc type="reg" ana="space"> </pc>li doinst bone <choice><orig>u</orig><reg>v</reg></choice>olent<choice><orig>e</orig><reg>é</reg></choice>
+       de<pc type="reg" ana="space"> </pc>conforter les po<lb/><choice><orig>u</orig><reg>v</reg></choice>res <choice><abbr></abbr><expan>et </expan></choice>les besoigneus d<pc type="reg">'</pc>aumosnes droi<lb/>turieres<pc><choice ana="exclamation"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>!<pc type="reg" ana="space"> </pc></reg></choice></pc></said><pc type="reg" ana="space"> </pc>Si com il<pc type="reg" ana="space"> </pc>le
+       de<choice><orig>u</orig><reg>v</reg></choice>iserent<pc type="reg" ana="coordination">,</pc> si le firent<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/>car
+       <persName ref="#eufamianus"><choice><orig>e</orig><reg>E</reg></choice>ufimianus</persName> fist esposer a<pc type="reg" ana="space"> </pc>son fil
+      une<pc type="reg" ana="space"> </pc><lb/>pucele qi<pc type="reg" ana="space"> </pc>de roial lignie estoit<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>furent<pc type="reg" ana="space"> </pc><lb/>assamblez par mariage el<pc type="reg" ana="space"> </pc>mostier
+      <choice><orig>m</orig><reg>M</reg></choice>on<lb/>signeur <persName ref="#boniface"><choice><orig>s</orig><reg>S</reg></choice>eint <choice><orig>b</orig><reg>B</reg></choice>oniface</persName><pc type="orig" ana="relative">.</pc><pc type="reg" ana="space"> </pc>qi encore est en<pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>cit<choice><orig>e</orig><reg>é</reg></choice> de
+       <placeName ref="#rome"><choice><orig>r</orig><reg>R</reg></choice>ome</placeName>.<pc type="reg" ana="space"> </pc>Qant il furent re<choice><orig>u</orig><reg>v</reg></choice>enuz<pc type="reg" ana="space"> </pc><lb/>del
+       mostier<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>menez en la chambre
+      qui<pc type="reg" ana="space"> </pc><lb/>mout estoit richement apareillie <choice><abbr></abbr><expan>et </expan></choice>en<lb/>cortinee de dras
+      de<pc type="reg" ana="space"> </pc>soie de<pc type="reg" ana="space"> </pc>di<choice><orig>u</orig><reg>v</reg></choice>erses manie<lb/>res<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+       <orig>G</orig>
+       <reg>g</reg>
+      </choice>rant feste i<pc type="reg" ana="space"> </pc>ot tout le<pc type="reg" ana="space"> </pc><choice><orig>i</orig><reg>j</reg></choice>our <app>
+       <lem><choice><abbr></abbr><expan>et </expan></choice>g<choice><abbr>nͣ</abbr><expan><ex>ra</ex>n</expan></choice>t<pc type="reg" ana="space"> </pc><lb/><choice><orig>i</orig><reg>j</reg></choice>oie</lem>
+       <rdg wit="#C2" cause="om."/>
+      </app><pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car <persName ref="#eufamianus"><choice><orig>e</orig><reg>E</reg></choice>ufemianus</persName><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>sa feme estoient<pc type="reg" ana="space"> </pc><lb/>si liez<pc type="orig" ana="segPrep">.</pc><pc type="reg" ana="space"> </pc>de ce q<pc type="reg">'</pc>il <choice><orig>u</orig><reg>v</reg></choice>eoient lor fil
+      de<pc type="reg" ana="space"> </pc>si<pc type="reg" ana="space"> </pc>grant be<lb/>aut<choice><orig>e</orig><reg>é</reg></choice> <choice><abbr></abbr><expan>et </expan></choice>de si sage <choice><abbr></abbr><expan>et </expan></choice>de ce
+       qu<pc type="reg">'</pc>il estoit de tel<pc type="reg" ana="space"> </pc><lb/>aage qu<pc type="reg">'</pc>il a<choice><orig>u</orig><reg>v</reg></choice>oit
+      pris feme<pc type="orig" ana="subCorr">.</pc><pc type="reg" ana="space"> </pc>q<pc type="reg">'</pc>il ne
+      sa<choice><orig>u</orig><reg>v</reg></choice>oi<lb/>ent qe fere pe<choice><orig>u</orig><reg>ü</reg></choice>ssent de<pc type="reg" ana="space"> </pc><choice><orig>i</orig><reg>j</reg></choice>oie.<pc type="reg" ana="space"> </pc>Qant
+       <choice><orig>u</orig><reg>v</reg></choice>int<pc type="reg" ana="space"> </pc><lb/>a<pc type="reg" ana="space"> </pc>la<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>espree<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><persName ref="#eufamianus"><choice><orig>e</orig><reg>E</reg></choice>ufemianus</persName> dist a<pc type="reg" ana="space"> </pc>son fil<pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc><lb/><said who="#eufamianus">Beaus
+        fiuz<pc type="reg" ana="apostrophe">,</pc> <choice><orig>u</orig><reg>v</reg></choice>a gesir en<pc type="reg" ana="space"> </pc>la chambre ensem<lb/>ble
+       o<pc type="reg" ana="space"> </pc>ta feme.</said><pc type="reg" ana="space"> </pc>Dont entra li <choice><orig>i</orig><reg>j</reg></choice>o<choice><orig>u</orig><reg>v</reg></choice>enceaus
+      en<pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>chambre<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc>tro<choice><orig>u</orig><reg>v</reg></choice>a s<pc type="reg">'</pc>espose seant
+      seur un<pc type="reg" ana="space"> </pc><lb/>siege. Et<pc type="reg" ana="space"> </pc>il li dona un anel d<pc type="reg">'</pc>or <choice><abbr></abbr><expan>et </expan></choice>une
+      chein<lb/>ture en<choice><orig>u</orig><reg>v</reg></choice>olepee en un drap de<pc type="reg" ana="space"> </pc>soie <app>
+       <lem><choice><abbr></abbr><expan>et </expan></choice></lem>
+       <rdg wit="#C2" cause="om." type="outil"/>
+      </app>si li<pc type="reg" ana="space"> </pc>dist<pc><choice ana="dialogue"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/><said who="#saintalexis"><choice><orig>p</orig><reg>P</reg></choice>renez ces
+        choses<pc type="reg" ana="coordination">,</pc> si les gardez<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>nostre <choice><orig>s</orig><reg>S</reg></choice>ires<pc type="reg" ana="space"> </pc><lb/>serra entre nous
+       deus tant com <choice><orig>l</orig><reg>L</reg></choice>ui plera.<pc type="reg" ana="space"> </pc><lb/>Ce sera la ramembrance de<pc type="reg" ana="space"> </pc>moi
+       a<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>ous.</said><pc type="reg" ana="space"> </pc>Et<pc type="reg" ana="space"> </pc><lb/>encore li dist il une autre pri<choice><orig>u</orig><reg>v</reg></choice>ee parole
+      qe<pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>pucele entendi bien <choice><abbr></abbr><expan>et </expan></choice>retint.<pc type="reg" ana="space"> </pc>Dont
+       issi<pc type="reg" ana="space"> </pc><lb/><persName ref="#saintalexis"><choice><orig>a</orig><reg>A</reg></choice>lexis</persName> li <choice><orig>i</orig><reg>j</reg></choice>o<choice><orig>u</orig><reg>v</reg></choice>enceaus fors
+      de<pc type="reg" ana="space"> </pc>la chambre<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc><lb/>prist or <choice><abbr></abbr><expan>et </expan></choice>argent coiement tant com
+       lui<pc type="reg" ana="space"> </pc><lb/>plot<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice><app>
+       <lem>se departi</lem>
+       <rdg wit="#C3">parti</rdg>
+      </app> d<pc type="reg">'</pc>entre les genz si qe nus<pc type="reg" ana="space"> </pc><lb/>ne le sot <choice><abbr></abbr><expan>et </expan></choice>fors
+       de<pc type="reg" ana="space"> </pc>la<pc type="reg" ana="space"> </pc>sale<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>ala fors
+      de<pc type="reg" ana="space"> </pc>la cit<choice><orig>e</orig><reg>é</reg></choice><pc type="reg" ana="space"> </pc><lb/>a<pc type="reg" ana="space"> </pc>cele eure.<pc type="reg" ana="space"> </pc>Si ala tant q<pc type="reg">'</pc>il
+      <choice><orig>u</orig><reg>v</reg></choice>int a<pc type="reg" ana="space"> </pc><placeName ref="#chaples"><choice><orig>c</orig><reg>C</reg></choice>haples</placeName>.<pc type="reg" ana="space"> </pc><lb/><choice><orig>l</orig><reg>L</reg></choice>a<pc type="reg" ana="space"> </pc>tro<choice><orig>u</orig><reg>v</reg></choice>a il une naciele<pc type="reg" ana="coordination">,</pc> si entra dedenz<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>na<choice><orig>i</orig><reg>j</reg></choice>a<pc type="reg" ana="space"> </pc><lb/>tant qu<pc type="reg">'</pc>il <choice><orig>u</orig><reg>v</reg></choice>int a<pc type="reg" ana="space"> </pc>la
+      cit<choice><orig>e</orig><reg>é</reg></choice> de<pc type="reg" ana="space"> </pc><placeName ref="#magine"><choice><orig>m</orig><reg>M</reg></choice>agine</placeName>.<pc type="reg" ana="space"> </pc>Dont is<lb/>si<pc type="reg" ana="space"> </pc>li
+      <choice><orig>i</orig><reg>j</reg></choice>o<choice><orig>u</orig><reg>v</reg></choice>enceaus de<pc type="reg" ana="space"> </pc>sa nacele<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si encontra<pc type="reg" ana="space"> </pc><lb/>genz qi bestes menoient
+      chargies<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc>entra<pc type="reg" ana="space"> </pc><lb/>ensemble o<pc type="reg" ana="space"> </pc>eus en<pc type="reg" ana="space"> </pc>la cit<choice><orig>e</orig><reg>é</reg></choice><pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>ala<pc type="reg" ana="space"> </pc>tant q<pc type="reg">'</pc>il <choice><orig>u</orig><reg>v</reg></choice>int<pc type="reg" ana="space"> </pc><lb/>au<pc type="reg" ana="space"> </pc>mostier <choice><orig>m</orig><reg>M</reg></choice>a <choice><orig>d</orig><reg>D</reg></choice>ame <persName ref="#marie"><choice><orig>s</orig><reg>S</reg></choice>einte <choice><orig>m</orig><reg>M</reg></choice>arie</persName><note>Le texte présente un anachronisme. L'église
+       Sainte-Marie n'a été fondée qu'après 489 à Édesse, soit après le règne
+       d'Honorius.</note>.<pc type="reg" ana="space"> </pc>La<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>it<pc type="reg" ana="space"> </pc><lb/><cb n="b"/>il une <choice><orig>ẏ</orig><reg>y</reg></choice>mage <choice>
+       <orig>E</orig>
+       <reg>e</reg>
+      </choice>n forme de crucefi<choice>
+       <orig>S</orig>
+       <reg>s</reg>
+      </choice> qi<pc type="reg" ana="space"> </pc><lb/>onques n<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oit est<choice><orig>e</orig><reg>é</reg></choice> fete de<pc type="reg" ana="space"> </pc>meins d<pc type="reg">'</pc>ome<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/>einz l<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oit nostre <choice><orig>s</orig><reg>S</reg></choice>ires
+      donee a<pc type="reg" ana="space"> </pc><persName ref="#agabaron"><choice><orig>a</orig><reg>A</reg></choice>gaba<lb/>ron</persName> le<pc type="reg" ana="space"> </pc>roi
+      en<pc type="reg" ana="space"> </pc>sa<pc type="reg" ana="space"> </pc>cit<choice><orig>e</orig><reg>é</reg></choice>.<pc type="reg" ana="space"> </pc>Dont <choice><orig>u</orig><reg>v</reg></choice>endi li enfes<pc type="reg" ana="space"> </pc><lb/>totes les choses qu<pc type="reg">'</pc>il a<choice><orig>u</orig><reg>v</reg></choice>oit aportees <choice><abbr></abbr><expan>et </expan></choice>si<pc type="reg" ana="space"> </pc><lb/>departi
+      <choice><abbr></abbr><expan>et </expan></choice>dona tout a<pc type="reg" ana="space"> </pc>po<choice><orig>u</orig><reg>v</reg></choice>res <choice><abbr></abbr><expan>et </expan></choice>a<pc type="reg" ana="space"> </pc>besoig<lb/>neus.<pc type="reg" ana="space"> </pc>Et ses
+      dras <choice><orig>u</orig><reg>v</reg></choice>endi il meesmement<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/>si acheta plus po<choice><orig>u</orig><reg>v</reg></choice>res<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>le remanant de<lb/>parti il
+       <choice><abbr></abbr><expan>et </expan></choice>dona<pc type="reg" ana="subordonnee">,</pc> si com il le sot mius
+      em<lb/>ploier por l<pc type="reg">'</pc>amor nostre
+      <choice><orig>s</orig><reg>S</reg></choice>ignor<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice><abbr></abbr><expan>et </expan></choice>dont<pc type="reg" ana="space"> </pc><lb/>ala il en <app>
+       <lem>l<pc type="reg">'</pc>atrie</lem>
+       <rdg wit="#C2 #C3">l'eitre</rdg>
+      </app> nostre <choice><orig>d</orig><reg>D</reg></choice>ame ensemble o<pc type="reg" ana="space"> </pc>les<pc type="reg" ana="space"> </pc><lb/>autres po<choice><orig>u</orig><reg>v</reg></choice>res querant les aumosnes<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>ce qe l<pc type="reg">'</pc>en
+      li donoit repartoit il erran<choice><abbr>m̅</abbr><expan>m<ex>en</ex></expan></choice>t<pc type="reg" ana="space"> </pc><lb/>por <choice><orig>d</orig><reg>D</reg></choice>eu a<pc type="reg" ana="space"> </pc>ceus qi mestier en
+      a<choice><orig>u</orig><reg>v</reg></choice>oient.<pc type="reg" ana="space"> </pc>Del<pc type="reg" ana="space"> </pc><lb/>tout en<pc type="reg" ana="space"> </pc>tout a<choice><orig>u</orig><reg>v</reg></choice>oit mis en nostre
+      <choice><orig>s</orig><reg>S</reg></choice>ignor<pc type="reg" ana="space"> </pc><lb/>sa pensee<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>estoit en<pc type="reg" ana="space"> </pc>orissons <choice><abbr></abbr><expan>et </expan></choice>en<pc type="reg" ana="space"> </pc>pen<lb/>sees bones
+      <choice><abbr></abbr><expan>et </expan></choice>en <choice><orig>i</orig><reg>j</reg></choice>eunes assiduelment.<pc type="reg" ana="space"> </pc><lb/>
+     </p>
+    </div>
+   </div>
+   <div n="4" type="chapter">
+    <div n="1" type="section">
+     <p><hi rend="decorated-initial">L</hi><choice>
+       <orig>A</orig>
+       <reg>a</reg>
+      </choice> nuit q<pc type="reg">'</pc>il fu issuz einsint de<pc type="reg" ana="space"> </pc><lb/>la cit<choice><orig>e</orig><reg>é</reg></choice> com <choice><orig>i</orig><reg>j</reg></choice>e
+      <choice><orig>u</orig><reg>v</reg></choice>os ai cont<choice><orig>e</orig><reg>é</reg></choice> <choice><abbr></abbr><expan>et </expan></choice>dit<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/>le<pc type="reg" ana="space"> </pc>qist l<pc type="reg">'</pc>en <choice><abbr></abbr><expan>et </expan></choice>demanda ﻿<choice><abbr>ꝑ</abbr><expan>p<ex>ar</ex></expan></choice>tout<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>mes<pc type="reg" ana="space"> </pc><lb/>l<pc type="reg">'</pc>en ne le pout tro<choice><orig>u</orig><reg>v</reg></choice>er<pc type="reg" ana="coordination">,</pc> car il n<pc type="reg">'</pc>i estoit mie.<pc type="reg" ana="space"> </pc><lb/>La<pc type="reg" ana="space"> </pc>grant <choice><orig>i</orig><reg>j</reg></choice>oie fu retornee en
+      tristece.<pc type="reg" ana="space"> </pc>Li<pc type="reg" ana="space"> </pc><lb/>peres qi si dolenz estoit q<pc type="reg">'</pc>il ne sa<choice><orig>u</orig><reg>v</reg></choice>oit
+       q<pc type="reg">'</pc>il<pc type="reg" ana="space"> </pc><lb/>pe<choice><orig>u</orig><reg>ü</reg></choice>st fere<pc type="orig" ana="relative">.</pc><pc type="reg" ana="space"> </pc>l<pc type="reg">'</pc>en<choice><orig>u</orig><reg>v</reg></choice>oia partout qerre a<pc type="reg" ana="space"> </pc>sa<pc type="reg" ana="space"> </pc><lb/>mesnie<pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+       <orig>T</orig>
+       <reg>t</reg>
+      </choice>ant qe une partie en<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>int en<pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>cit<choice><orig>e</orig><reg>é</reg></choice> ou li jo<choice><orig>u</orig><reg>v</reg></choice>enceaus
+      estoit.<pc type="reg" ana="space"> </pc><choice><orig>l</orig><reg>L</reg></choice>a<pc type="reg" ana="space"> </pc>le tro<choice><orig>u</orig><reg>v</reg></choice>e<lb/>rent il<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>si<pc type="reg" ana="space"> </pc>li donerent l<pc type="reg">'</pc>aumosne ensem<lb/>ble
+      o<pc type="reg" ana="space"> </pc>les autres po<choice><orig>u</orig><reg>v</reg></choice>res<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>mes onques ne le<pc type="reg" ana="space"> </pc><lb/>reconurent.<pc type="reg" ana="space"> </pc>Li<pc type="reg" ana="space"> </pc>seinz
+      hom les conoissoit<pc type="reg" ana="space"> </pc><lb/>bien<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si<pc type="reg" ana="space"> </pc>en looit nostre <choice><orig>s</orig><reg>S</reg></choice>ignor
+      <choice><abbr></abbr><expan>et </expan></choice>si disoit<pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc><lb/><said who="#saintalexis">Beaus <choice><orig>s</orig><reg>S</reg></choice>ire qui l<pc type="reg">'</pc>aumosne me fes re<choice><orig>c</orig><reg>ç</reg></choice>oi<choice><orig>u</orig><reg>v</reg></choice>re<pc type="reg" ana="space"> </pc><lb/>de<pc type="reg" ana="space"> </pc>ma mesnie proprement<pc type="orig" ana="CC">.</pc><pc type="reg" ana="space"> </pc>por ton seinti<lb/>me non<pc><choice ana="apostrophe"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+        <orig>J</orig>
+        <reg>j</reg>
+       </choice>e ren<choice><orig>c</orig><reg>ç</reg></choice> graces a<pc type="reg" ana="space"> </pc><choice><orig>t</orig><reg>T</reg></choice>oi qi ies<pc type="reg" ana="space"> </pc><choice><orig>u</orig><reg>v</reg></choice>rais<pc type="reg" ana="space"> </pc><lb/><choice><orig>d</orig><reg>D</reg></choice>ex pius
+       <choice><abbr></abbr><expan>et </expan></choice>misericors <choice><abbr></abbr><expan>et </expan></choice>secorables.</said> Cil<pc type="reg" ana="space"> </pc><lb/>qi le
+      <choice><orig>i</orig><reg>j</reg></choice>o<choice><orig>u</orig><reg>v</reg></choice>encel qeroient retornerent arrie<lb/>re a<pc type="reg" ana="space"> </pc><placeName><choice><orig>r</orig><reg>R</reg></choice>ome</placeName><pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><choice>
+       <orig>S</orig>
+       <reg>s</reg>
+      </choice>i<pc type="reg" ana="space"> </pc>noncierent au<pc type="reg" ana="space"> </pc>signor <choice><abbr></abbr><expan>et </expan></choice>di<lb/>strent q<pc type="reg">'</pc>il<pc type="reg" ana="space"> </pc>tro<choice><orig>u</orig><reg>v</reg></choice>er ne<pc type="reg" ana="space"> </pc>le pooient.<pc type="reg" ana="space"> </pc>Sa mere<pc type="reg" ana="space"> </pc><lb/>demenoit si grant duel qe nus
+      ne le<pc type="reg" ana="space"> </pc><lb/>porroit raconter ne dire<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>gisoit toute<pc type="reg" ana="space"> </pc><lb/>estendue a<pc type="reg" ana="space"> </pc>terre <choice><abbr></abbr><expan>et </expan></choice>disoit
+       q<pc type="reg">'</pc>ele ne<pc type="reg" ana="space"> </pc>s<pc type="reg">'</pc>en le<choice><orig>u</orig><reg>v</reg></choice>e<lb/>roit tresq<pc type="reg">'</pc>a tant q<pc type="reg">'</pc>ele auroit de son fil o<choice><orig>i</orig><reg>ï</reg></choice><pc type="reg" ana="space"> </pc><lb/>aucunes
+      no<choice><orig>u</orig><reg>v</reg></choice>eles.<pc type="reg" ana="space"> </pc>Ses barons n<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oit<pc type="reg" ana="space"> </pc><lb/><app>
+       <lem>ge<choice><orig>u</orig><reg>ü</reg></choice> a<pc type="reg" ana="space"> </pc>li</lem>
+       <rdg wit="#C2" type="inv.">a lui geü</rdg>
+      </app> tresce qe ses fiuz a<choice><orig>u</orig><reg>v</reg></choice>oit est<choice><orig>e</orig><reg>é</reg></choice> en<lb/>gendrez<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>einz s<pc type="reg">'</pc>astenoient de<pc type="reg" ana="space"> </pc>lor <choice><orig>u</orig><reg>v</reg></choice>olen<lb/>tez fere<pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>por ce
+      qe<pc type="reg" ana="space"> </pc>li enfes fust plesanz a<pc type="reg" ana="space"> </pc><lb/>nostre <choice><orig>s</orig><reg>S</reg></choice>ignor<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>en ses oe<choice><orig>u</orig><reg>v</reg></choice>res ententis.<lb/></p>
+    </div>
+   </div>
+   <div n="5" type="chapter">
+    <div n="1" type="section">
+     <p><pb n="168" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f346.item.zoom"/><cb n="c"/><hi rend="decorated-initial">E</hi><choice>
+       <orig>I</orig>
+       <reg>i</reg>
+      </choice>nsint <choice>
+       <orig>F</orig>
+       <reg>f</reg>
+      </choice>u <persName ref="#saintalexis">seinz <choice><orig>a</orig><reg>A</reg></choice>lexis</persName> en<pc type="reg" ana="space"> </pc><app>
+       <lem><choice>
+         <orig>L</orig>
+         <reg>l</reg>
+        </choice><pc type="reg">'</pc>atrie</lem>
+       <rdg wit="#C2 #C3">l'eitre</rdg>
+      </app><pc type="reg" ana="space"> </pc><lb/>nostre <choice><orig>d</orig><reg>D</reg></choice>ame en la<pc type="reg" ana="space"> </pc>cit<choice><orig>e</orig><reg>é</reg></choice><pc type="reg" ana="space"> </pc><pc ana="number">.</pc><seg type="number">xvii</seg><pc ana="number">.</pc><pc type="reg" ana="space"> </pc>anz<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><lb/>ne n<pc type="reg">'</pc>osoit entrer en l<pc type="reg">'</pc>eglisse
+      por<pc type="reg" ana="space"> </pc><lb/>ce qu<pc type="reg">'</pc>il cuidoit qu<pc type="reg">'</pc>il n<pc type="reg">'</pc>en fust mie dignez<pc><choice ana="subordonnée"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc><lb/><choice>
+       <orig>T</orig>
+       <reg>t</reg>
+      </choice>ant qe ce <choice><orig>u</orig><reg>v</reg></choice>int une nuit qe li <choice><orig>ẏ</orig><reg>y</reg></choice>mage <app>
+       <lem>no<lb/>stre <choice><orig>d</orig><reg>D</reg></choice>ame</lem>
+       <rdg wit="#C3" type="casAbs">de nostre Dame</rdg>
+      </app> s<pc type="reg">'</pc>aparut au secretein de l<pc type="reg">'</pc>eglise<pc type="reg" ana="coordination">,</pc><pc type="reg" ana="space"> </pc><lb/>si li dist<pc><choice ana="dialogue"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc></reg></choice></pc><said who="#marie"><choice><orig>f</orig><reg>F</reg></choice>ai entrer ceenz l<pc type="reg">'</pc>ome <choice><orig>d</orig><reg>D</reg></choice>eu
+       qi<pc type="reg" ana="space"> </pc>la<pc type="reg" ana="space"> </pc>fors<pc type="reg" ana="space"> </pc><lb/>est<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car il est dignes d<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oir
+       le regne <choice><orig>d</orig><reg>D</reg></choice>iu<pc type="reg" ana="space"> </pc><lb/>del ciel.<pc type="reg" ana="space"> </pc><choice><orig>s</orig><reg>S</reg></choice><pc type="reg">'</pc>orisson est o<choice><orig>i</orig><reg>ï</reg></choice>e
+       de<choice><orig>u</orig><reg>v</reg></choice>ant nostre<pc type="reg" ana="space"> </pc><lb/><choice><orig>s</orig><reg>S</reg></choice>ignor<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>li seinz <choice><orig>e</orig><reg>E</reg></choice>speriz repose ensamble<pc type="reg" ana="space"> </pc><lb/>o<pc type="reg" ana="space"> </pc>lui<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>la resplendisseur de<pc type="reg" ana="space"> </pc>son
+       <choice><orig>u</orig><reg>v</reg></choice>iaire est<pc type="reg" ana="space"> </pc><lb/>aussint de<choice><orig>u</orig><reg>v</reg></choice>ant les angeles <choice><orig>u</orig><reg>v</reg></choice>e<choice><orig>u</orig><reg>ü</reg></choice>e
+       <choice><abbr>ꝯ</abbr><expan>con</expan></choice>me<pc type="reg" ana="space"> </pc><lb/>la clart<choice><orig>e</orig><reg>é</reg></choice>s del soleil est <choice><orig>u</orig><reg>v</reg></choice>e<choice><orig>u</orig><reg>ü</reg></choice>e seur la
+       face<pc type="reg" ana="space"> </pc><lb/>de<pc type="reg" ana="space"> </pc>la <choice><orig>t</orig><reg>T</reg></choice>erre.</said><pc type="reg" ana="space"> </pc>Qant l<pc type="reg">'</pc><choice><orig>ẏ</orig><reg>y</reg></choice>mage ot
+      einsint dit<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>parl<choice><orig>e</orig><reg>é</reg></choice><pc type="reg" ana="subordonnee">,</pc> ele se
+      departi de<pc type="reg" ana="space"> </pc>celui<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>cil
+      issi<pc type="reg" ana="space"> </pc><lb/>fors de l<pc type="reg">'</pc>eglisse por querre le seint
+      home.<pc type="reg" ana="space"> </pc><lb/><choice><orig>i</orig><reg>I</reg></choice>l n<pc type="reg">'</pc>en pot mie tro<choice><orig>u</orig><reg>v</reg></choice>er<pc><choice ana="conjonctionCoordination"><orig>.</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>car n<pc type="reg">'</pc>en sa<choice><orig>u</orig><reg>v</reg></choice>oit le<pc type="reg" ana="space"> </pc><lb/>non ne ne <app>
+       <lem>le</lem>
+       <rdg wit="#C2" cause="om."/>
+      </app> conoissoit par enseigne<pc type="reg" ana="space"> </pc><lb/>nule<pc type="reg" ana="coordination">,</pc> si
+      repeira arriere <choice><abbr></abbr><expan>et </expan></choice>proia a<pc type="reg" ana="space"> </pc>nostre<pc type="reg" ana="space"> </pc><lb/><choice><orig>s</orig><reg>S</reg></choice>ignor qu<pc type="reg">'</pc>il li demostrast<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>ensignast <choice><abbr>ꝑ</abbr><expan>p<ex>ar</ex></expan></choice><pc type="reg" ana="space"> </pc>sa<pc type="reg" ana="space"> </pc><lb/>misericorde<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>nostre <choice><orig>s</orig><reg>S</reg></choice>ires li fist<pc type="reg" ana="coordination">,</pc> car une<pc type="reg" ana="space"> </pc><lb/><choice><orig>u</orig><reg>v</reg></choice>oiz <choice><orig>u</orig><reg>v</reg></choice>int<pc type="reg" ana="coordination">,</pc> si li dist<pc><choice ana="dialogue"><orig>.</orig><reg><pc type="reg" ana="space"> </pc>:<pc type="reg" ana="space"> </pc></reg></choice></pc><said>Cil qi siet defors l<pc type="reg">'</pc>eglis<lb/>se a<pc type="reg" ana="space"> </pc>l<pc type="reg">'</pc>uis plus proceinz<pc type="reg" ana="apposition">,</pc> ce est li hom <choice><orig>d</orig><reg>D</reg></choice>eu<pc type="reg" ana="space"> </pc><lb/>qe<pc type="reg" ana="space"> </pc>tu demandes.</said><pc type="reg" ana="space"> </pc>Lors
+      retorna arriere<pc type="reg" ana="space"> </pc><lb/>cil<pc type="reg" ana="coordination">,</pc> si tro<choice><orig>u</orig><reg>v</reg></choice>a <persName ref="#saintalexis">seint <choice><orig>a</orig><reg>A</reg></choice>lexis</persName> defors l<pc type="reg">'</pc>uis fe<lb/>sant
+      ses orissons<pc><choice ana="subordonnée"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>si com cil qi a<pc type="reg" ana="space"> </pc>autre<pc type="reg" ana="space"> </pc><lb/>chose n<pc type="reg">'</pc>a<choice><orig>u</orig><reg>v</reg></choice>oit s<pc type="reg">'</pc>entente.<pc type="reg" ana="space"> </pc>Dont le<pc type="reg" ana="space"> </pc>prist cil
+       <choice><abbr>ꝑ</abbr><expan>p<ex>ar</ex></expan></choice><pc type="reg" ana="space"> </pc><lb/>la<pc type="reg" ana="space"> </pc>mein<pc type="reg" ana="coordination">,</pc> si le mena dedenz
+       l<pc type="reg">'</pc>eglisse<pc type="orig" ana="coordination">:</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>puis<pc type="reg" ana="space"> </pc><lb/>li<pc type="reg" ana="space"> </pc>demanda mout docement qi<pc type="reg" ana="space"> </pc>il
+      estoit<pc type="reg" ana="space"> </pc><lb/><choice><abbr></abbr><expan>et </expan></choice>de quel contree.<pc type="reg" ana="space"> </pc><persName ref="#saintalexis">Seinz
+       <choice><orig>a</orig><reg>A</reg></choice>lexis</persName> li<pc type="reg" ana="space"> </pc>respon<lb/>di <choice><abbr></abbr><expan>et </expan></choice>dist q<pc type="reg">'</pc>il
+      estoit uns mout po<choice><orig>u</orig><reg>v</reg></choice>res hom<pc type="reg" ana="space"> </pc><lb/>pechierres.<pc type="reg" ana="space"> </pc>Cil dist qe po<choice><orig>u</orig><reg>v</reg></choice>res n<pc type="reg">'</pc>estoit il<pc type="reg" ana="space"> </pc><lb/>mie mout ne<pc type="reg" ana="space"> </pc>pechierres<pc><choice ana="conjonctionCoordination"><orig>:</orig><reg>,<pc type="reg" ana="space"> </pc></reg></choice></pc>einz estoit ri<lb/>ches
+      <choice><abbr></abbr><expan>et </expan></choice>pleinz de<pc type="reg" ana="space"> </pc>la grace nostre<pc type="reg" ana="space"> </pc><choice><orig>s</orig><reg>S</reg></choice>ignor.<pc type="reg" ana="space"> </pc>D<choice><abbr>ō</abbr><expan>o<ex>n</ex></expan></choice>t<pc type="reg" ana="space"> </pc><lb/><app>
+       <lem>s<pc type="reg">'</pc>assemblerent</lem>
+       <rdg wit="#C3" type="erreur">s'assemblerent s'assemblerent</rdg>
+      </app> genz a<pc type="reg" ana="space"> </pc>lor paroles<pc type="orig" ana="coordination">.</pc><pc type="reg" ana="space"> </pc><choice><abbr></abbr><expan>et </expan></choice>li
+      se<lb/>creteins lor conta coment l<pc type="reg">'</pc><choice><orig>ẏ</orig><reg>y</reg></choice>mage de no<lb/>stre <choice><orig>d</orig><reg>D</reg></choice>ame
+      li a<choice><orig>u</orig><reg>v</reg></choice>oit fet aler qerre cel seint<pc type="reg" ana="space"> </pc><lb/>home <choice><abbr></abbr><expan>et </expan></choice>amener en<pc type="reg" ana="space"> </pc>l<pc type="reg">'</pc>eglisse.<pc type="reg" ana="space"> </pc><lb/>
+     </p>
+    </div>
+   </div>
+   </body>
+ </text>
+</TEI>

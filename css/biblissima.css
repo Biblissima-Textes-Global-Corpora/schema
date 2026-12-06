@@ -1,0 +1,86 @@
+/* Biblissima profile — base stylesheet for the HTML produced by xsl/common/biblissima-to-html.xsl.
+   Everything is driven by CSS variables; themes in css/themes/*.css only override variables. */
+:root {
+  --paper: #fbf8f1; --ink: #231d15; --muted: #7d705f; --rule: #e3d9c6; --accent: #7b2d26; --accent-2: #b8862b;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --measure: 38rem; --leading: 1.7; --size: 1.125rem;
+  --supplied: #3b5f8a; --del: #a33a2d; --add: #2f6b4f; --alt-bg: #f3e8c9;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body.tei { margin: 0; background: var(--paper); color: var(--ink); font: var(--size)/var(--leading) var(--serif); }
+.document { max-width: calc(var(--measure) + 8rem); margin: 0 auto; padding: 3rem 1.5rem 6rem; }
+
+/* ---- document header ---- */
+.doc-header { border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; margin-bottom: 2.5rem; }
+.doc-title { font-size: 2.1rem; line-height: 1.2; margin: 0 0 .25rem; color: var(--accent); font-weight: 600; letter-spacing: -.01em; }
+.doc-author { margin: 0 0 1rem; font-size: 1.2rem; font-style: italic; color: var(--muted); }
+.doc-meta { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .15rem 1rem; margin: 0; font: .82rem/1.5 var(--sans); }
+.doc-meta dt { color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; padding-top: .15rem; }
+.doc-meta dd { margin: 0; overflow-wrap: anywhere; } .doc-meta a { color: var(--accent); }
+
+/* ---- structure ---- */
+.edition { max-width: var(--measure); }
+.div { margin: 1.5rem 0; position: relative; }
+.div[data-n]::before { content: attr(data-n); position: absolute; left: -3.2rem; top: .35rem; width: 2.6rem; text-align: right;
+  font: .72rem var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+.div .div[data-n]::before { color: #b3a58e; }
+.head { font-weight: 600; color: var(--accent); line-height: 1.3; margin: 2rem 0 .6rem; }
+h2.head { font-size: 1.5rem; } h3.head { font-size: 1.25rem; } h4.head, h5.head, h6.head { font-size: 1.05rem; font-style: italic; }
+p { margin: 0 0 1rem; text-align: justify; hyphens: auto; }
+p.ab { text-align: left; } p.ab[data-type=rubric] { color: var(--accent); font-style: italic; }
+p.trailer { text-align: center; font-style: italic; color: var(--muted); margin-top: 2rem; }
+.lg { margin: 0 0 1.2rem; } .lg[data-type=refrain] { font-style: italic; }
+.l { position: relative; padding-left: 0; text-indent: 0; }
+.l[data-n]::before { content: attr(data-n); position: absolute; left: -3.2rem; width: 2.6rem; text-align: right; font: .7rem/2.6 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+.l:not([data-n="1"])[data-n]:not([data-n$="0"]):not([data-n$="5"])::before { visibility: hidden; }  /* number every 5th line */
+.sp { margin: .6rem 0; } .speaker { display: block; font: 600 .78rem var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.stage { font-style: italic; color: var(--muted); margin: .4rem 0 .4rem 2rem; text-align: left; }
+
+/* ---- layout markers ---- */
+.pb { display: inline-block; vertical-align: baseline; margin: 0 .4rem; padding: 0 .4em; border: 1px solid var(--rule); border-radius: 3px; background: #fff; font: .68rem/1.6 var(--sans); color: var(--muted); }
+.pb::before { content: "p. " attr(data-n); } .pb[data-ed]::before { content: attr(data-ed) " " attr(data-n); }
+.cb::before { content: "col. " attr(data-n); font: .68rem var(--sans); color: var(--muted); margin: 0 .3rem; }
+.milestone { display: inline; } .milestone::before { content: "§" attr(data-n); font: .68rem var(--sans); color: var(--accent-2); margin: 0 .25rem; }
+.milestone[data-unit=page], .milestone[data-unit=column], .milestone[data-unit=folio], .milestone[data-unit=line] { display: none; }
+br.lb { display: none; }                       /* line breaks are hidden in reading view */
+.manuscript br.lb, .theme-manuscript br.lb { display: inline; }
+.theme-manuscript br.lb[data-n]::after { content: attr(data-n); }
+
+/* ---- editorial interventions ---- */
+.choice { position: relative; }
+.choice .alt { display: none; position: absolute; bottom: 100%; left: 0; z-index: 2; padding: .15em .5em; border-radius: 4px; background: var(--ink); color: #fff;
+  font: .8rem/1.4 var(--sans); white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.choice:hover .alt, .choice:focus-within .alt { display: block; }
+.choice .alt::before { content: attr(class); display: none; }
+.choice .main.reg, .choice .main.expan, .choice .main.corr { border-bottom: 1px dotted var(--accent-2); }
+.corr, .expan { border-bottom: 1px dotted var(--accent-2); }
+.supplied { color: var(--supplied); } .supplied::before { content: "["; } .supplied::after { content: "]"; }
+.supplied[data-reason=omitted]::before { content: "<"; } .supplied[data-reason=omitted]::after { content: ">"; }
+.unclear { text-decoration: underline dotted; text-underline-offset: .25em; }
+.gap::before { content: "[…]"; color: var(--muted); }
+.gap[data-quantity]::before { content: "[" attr(data-quantity) "]"; }
+.del { color: var(--del); text-decoration: line-through; }
+.add { text-decoration: none; color: var(--add); } .add[data-place=above] { vertical-align: super; font-size: .75em; } .add[data-place=below] { vertical-align: sub; font-size: .75em; }
+.surplus::before { content: "{"; } .surplus::after { content: "}"; }
+
+/* ---- inline ---- */
+.hi[data-rend~=italic] { font-style: italic; } .hi[data-rend~=bold] { font-weight: 700; }
+.hi[data-rend~=superscript] { vertical-align: super; font-size: .75em; line-height: 0; } .hi[data-rend~=subscript] { vertical-align: sub; font-size: .75em; line-height: 0; }
+.hi[data-rend~=smallcaps] { font-variant: small-caps; } .hi[data-rend~=uppercase] { text-transform: uppercase; }
+.hi[data-rend~=underline] { text-decoration: underline; } .hi[data-rend~=overline] { text-decoration: overline; } .hi[data-rend~=strikethrough] { text-decoration: line-through; }
+.hi[data-rend~=spaced] { letter-spacing: .12em; } .hi[data-rend~=rubricated] { color: var(--accent); }
+.hi[data-rend~=initial] { font-size: 1.6em; line-height: 1; font-weight: 600; color: var(--accent); }
+.hi[data-rend~=large] { font-size: 1.25em; } .hi[data-rend~=small] { font-size: .85em; }
+.quote { quotes: "«\00a0" "\00a0»"; } .quote[data-type=blockquote] { display: block; margin: 1rem 2rem; font-style: italic; }
+.foreign { font-style: italic; }
+.name[data-type="person"] { font-variant: small-caps; letter-spacing: .02em; } .name[data-ref] { border-bottom: 1px dotted var(--accent-2); }
+.ref { color: var(--accent); }
+.seg[data-type=lemma] { font-weight: 600; } .seg[data-type=speaker] { font: 600 .8rem var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.seg[data-type=enumerator] { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: .3em; }
+.note { font: .85rem/1.45 var(--sans); color: var(--muted); }
+.note::before { content: "☞ "; color: var(--accent-2); } .note[data-type=person]::before, .note[data-type=place]::before { content: "ⓘ "; }
+.note[data-type=marginal], .note[data-type=footnote] { display: inline-block; vertical-align: top; max-width: 16rem; padding: .1rem .5rem; margin-left: .4rem; border-left: 2px solid var(--rule); }
+.note-p { display: inline; }
+@media print { .choice .alt, .pb { display: none; } .document { padding: 0; } }
+@media (max-width: 760px) { .div[data-n]::before, .l[data-n]::before { position: static; display: inline-block; width: auto; margin-right: .6rem; } }

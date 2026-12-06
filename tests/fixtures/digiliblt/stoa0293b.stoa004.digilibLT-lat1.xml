@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>De natura generis humani</title>
+            <author>Vindicianus</author>
+            <respStmt>
+               <resp>Correzione linguistica</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+            <respStmt>
+               <resp>Codifica XML</resp>
+               <name>Nadia Rosso</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>digilibLT</publisher>
+            <pubPlace>Vercelli</pubPlace>
+            <date>2016</date>
+            <availability>
+               <p>
+                  <ref target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/"/>
+               </p>
+            </availability>
+            <idno>dlt000594</idno>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Vázquez Buján, M. E., «Vindiciano y el tratado De natura generis humani», Dynamis, 2, 1982, pp. 48-56.</p>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <refsDecl n="CTS"><cRefPattern n="unknown" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts unknown</p></cRefPattern></refsDecl>
+         <projectDesc>
+            <p>digilibLT. Biblioteca digitale di testi latini tardoantichi.</p>
+            <p>Progetto diretto da Raffaella Tabacco (responsabile della ricerca) e Maurizio Lana</p>
+         </projectDesc>
+         <editorialDecl>
+
+            <p>
+               <hi rend="bold">Note di trascrizione e codifica del progetto digilibLT </hi>
+            </p>
+            <p>Abbiamo riportato solo il testo stabilito dall'edizione di riferimento non seguendone
+     l'impaginazione. Sono stati invece esclusi dalla digitalizzazione apparati, introduzioni, note
+     e commenti e ogni altro contenuto redatto da editori moderni. </p>
+            <p> I testi sono stati sottoposti a doppia rilettura integrale per garantire la massima
+     correttezza di trascrizione</p>
+            <p>Abbiamo normalizzato le U maiuscole in V seguendo invece l'edizione di riferimento per la
+     distinzione u/v minuscole.</p>
+            <p> Non è stato normalizzato l'uso delle virgolette e dei trattini.</p>
+            <p> Non è stata normalizzata la formattazione nell'intero <hi rend="italic">corpus</hi>:
+     grassetto, corsivo, spaziatura espansa.</p>
+            <p>Sono stati normalizzati e marcati nel modo seguente i diacritici.<lb/> espunzioni:
+     &lt;del&gt;testo&lt;/del&gt; si visualizza [testo] <lb/> integrazioni: &lt;supplied&gt;testo&lt;/supplied&gt; si visualizza &lt;testo&gt;<lb/>
+               <hi rend="italic">loci desperati</hi>:  &lt;unclear&gt;testo&lt;/unclear&gt; o &lt;unclear/&gt; testo
+     si visualizzano †testo† e †testo<lb/> lacuna materiale: &lt;gap/&gt; si visualizza
+     [...]<lb/> lacuna integrata dagli editori:
+     &lt;supplied&gt;&lt;gap/&gt;&lt;/supplied&gt; si visualizza &lt;...&gt;
+    </p>
+            <p>Sono stati marcati i termini in lingua greca
+     &lt;foreign xml:lang="grc"&gt;αβγ&lt;/foreign&gt;
+    </p>
+            <p>Ulteriori informazioni sulle norme di trascrizione e codifica su <ref target="http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf">Note di trascrizione e codifica di testi latini tardoantichi
+      [http://digiliblt.lett.unipmn.it/upload/docs/note_di_trascrizione_e_di_codifica.pdf]</ref>
+            </p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="la">Latino</language>
+         </langUsage>
+      </profileDesc>
+   </teiHeader>
+
+   <text>
+
+
+      <body xml:lang="lat" n="urn:cts:latinLit:stoa0293b.stoa004.digilibLT-lat1">
+         <div type="pr" n="pr">
+            <p>Prouocas me de studio scolae artis medicine dicere et tractare de statu corporis generis humani, hoc est de natura nostra, primum de conceptum, secundo de interaneis et uisceribus nostris, tertio de substantia et quibus gubernaculis membrorum sumus expositi et quibus uitiis dediti sumus, usque aduersa pericula que patimur, propterea generamur iussu diuinitatis; ipse enim artifex et formator; ideo de his omnibus referre co<gap/>
+            </p>
+         </div>
+         <div type="cap" n="l">
+            <p>
+               <gap/> brior fertur, insaniam solet scitare; sepius enim se <hi rend="italic">impulsi</hi> sensus iudicio suo ebetantur. Inde fit ut quos uiderimus extra modum excadentes, dicamus eos cerebrum habere motum. Omnis enim sensus et omnis intellectus ex cerebro membranoque constat.</p>
+         </div>
+         <div type="cap" n="2">
+            <p>-Bellonarii, antequam corpori suo ferrum <hi rend="italic">inmergant</hi>, diu multumque caput rotare non cessant, ut, commuto cerebro uexatisque sensibus, dolor his minuatur. Intellectum: hebetato enim <hi rend="italic">rotatione</hi> multa sensus, non facile ferri percipitur iniuriam. Nam et nos ipsi, quando in breuem aliquod spatium frequentius nos circumagimus commotoque in se cerebrum, non tantum uertigine capitis uexamur, sed etiam in gradu stare non possumus. Vexatis enim dominicis partibus, necesse habet omnis uigores <hi rend="italic">pendere</hi> sensibus.</p>
+         </div>
+         <div type="cap" n="3">
+            <p>-Ad sedem membrane due adhuc fistulae tenues exeunt et sub ipsis faucibus iunguntur arteriis solidis cartillaginosis, quas esfagetidos appellant, quarum <hi rend="italic">ime</hi> partes pulmonibus iunguntur, <hi rend="italic">summae</hi> eius usque ad epiglosida surgunt.</p>
+         </div>
+         <div type="cap" n="4">
+            <p>-Epiglosis est autem lingua super palatum et posita, quae cotiens suspiramus adtollit se uel quotiens cibo potiones accipiemus excluditur. Singulae enim partes cerebri, hoc est palatum linguae dentis singuli, partem suam potui et cibi <hi rend="italic">trahunt</hi>.</p>
+            <p>Haec duae arteriae dextra sinistra<hi rend="italic">que</hi> gurgulione, qui semper infatigabili meatum spiritum modo trahunt recentem modoque calefactus remittitur.</p>
+         </div>
+         </body>
+   </text>
+
+</TEI>

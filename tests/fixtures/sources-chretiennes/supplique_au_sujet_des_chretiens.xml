@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Supplique au sujet des chrétiens</title>
+            <author>
+               <persName>Athénagore</persName>
+            </author>
+            <respStmt>
+               <orgName>Corpus Liberatum Linguae Graecae</orgName>
+               <resp>
+                  Refined conversion to XML-TEI
+                  <name resp="#cllg-transformation">Thibault Clérice</name>
+                  <name resp="#cllg-transformation">Nicolas Angleraud</name>
+                  <name resp="#cllg-transformation">Antonia Karamolegkou</name>
+                  <name resp="#cllg-transformation">Maïna Laurent</name>
+                  <name resp="#cllg-transformation">Benoît Sagot</name>
+               </resp>
+            </respStmt>
+            <principal>
+               <name>Thibault Clérice</name>
+               <orgName>Inria</orgName>
+            </principal>
+            <funder>
+               <orgName>Agence Nationale de la Recherche</orgName>
+               <orgName>Programme Inria Quadrant</orgName>
+               <note>Ce travail a bénéficié d'une aide de l'État gérée par l'Agence Nationale de la Recherche au titre de France 2030 portant la référence «ANR-24-RRII-0002».</note>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <p>
+               This file has then been released by the Corpus Liberatum Linguae Graecae (dir. Thibault Clérice)
+               which added citeStructure information, bibliographical metadata and reworked, where applicable, the
+               citation structure to follow editions rather than physical citation systems.
+            </p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>
+               <author>Athénagore</author>
+               <title level="m">Supplique au sujet des chrétiens et Sur la résurrection des morts</title>
+               <editor role="editor">Bernard Pouderon</editor>
+               <publisher>Les Éditions du Cerf</publisher>
+               <pubPlace ref="geonames:2988506">Paris</pubPlace>
+               <date when="1992">1992</date>
+               <series>
+                  <title>Sources chrétiennes</title>
+                  <biblScope unit="volume">379</biblScope>
+               </series>
+               <idno type="ISBN">978-2-204-04447-9</idno>
+               <biblScope unit="page">70-208</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+        <refsDecl n="default">
+          <citeStructure match="/TEI/text/body/div[@type='edition']/div[@subtype='chapter']" use="@n" unit="chapter">
+            <citeStructure match="./div[@subtype='section']" use="@n" unit="section" delim=".">
+            </citeStructure>
+          </citeStructure>
+        </refsDecl>
+        <refsDecl n="physical">
+          <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='SC'])" use="@n" unit="page">
+            <citeStructure match=".//dap:self-closing(lb)" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Texte du document en grec ancien</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Thibault Clérice" when="2026-10-10">Printed title kept, chapters from the roman numerals (head kept), sections from the bold numerals (removed), manuscript folios (margin label + '|'; the one '||' carries the bracketed [327 r.]) as milestones, editorial signs (square brackets surplus, angle brackets supplied), lacunae as gap, pb/lb (lb recounted per page, printed continuous line numbers not kept), word breaks joined. Greek text only.</change>
+      </revisionDesc>
+   </teiHeader>
+
+<text>
+<body>
+
+<div type="edition" n="urn:cts:greekLit:tlg1205.tlg001.sc-cllg-grc1" xml:lang="grc">
+  <pb ed="SC" n="70"/>
+  <head><lb n="1"/>ΑΘΗΝΑΓΟΡΟΥ ΑΘΗΝΑΙΟΥ ΦΙΛΟΣΟΦΟΥ
+    <lb n="2"/>ΧΡΙΣΤΙΑΝΟΥ ΠΡΕΣΒΕΙΑ ΠΕΡΙ
+    <lb n="3"/>ΧΡΙΣΤΙΑΝΩΝ</head>
+  <opener>
+    <salute><lb n="4"/><milestone unit="folio" ed="MS" n="322v"/>Αὐτοκράτορσιν Μάρκῳ Αὐρηλίῳ Ἀντωνίνῳ καὶ Λουκίῳ
+      <lb n="5"/>Αὐρηλίῳ Κομόδῳ Ἀρμενιακοῖς Σαρματικοῖς, τὸ δὲ μέγισ<lb n="6" break="no"/>τον φιλοσόφοις.</salute>
+  </opener>
+  <div type="textpart" subtype="chapter" n="1">
+    <head><lb n="7"/>I</head>
+    <div type="textpart" subtype="section" n="1">
+      <p><lb n="8"/>Ἡ ὑμετέρα, μεγάλοι βασιλέων, οἰκουμένη ἄλλος
+        <lb n="9"/>ἄλλοις ἔθεσι χρῶνται καὶ νόμοις, καὶ οὐδεὶς αὐτῶν νόμῳ καὶ
+        <lb n="10"/>φόβῳ δίκης, κἂν γελοῖα ᾖ, μὴ στέργειν τὰ πάτρια εἴργεται,
+        <lb n="11"/>ἀλλ' ὁ μὲν Ἰλιεὺς θεὸν Ἕκτορα λέγει καὶ τὴν Ἑλένην
+        <lb n="12"/>Ἀδράστειαν ἐπιστάμενος προσκυνεῖ, ὁ δὲ Λακεδαιμόνιος
+        <lb n="13"/>Ἀγαμέμνονα Δία καὶ Φυλονόην τὴν Τυνδάρεω θυγατέρα
+        <lb n="14"/>καθὰ τὴν Ἐνοδίαν σέβει, ὁ δὲ Ἀθηναῖος Ἐρεχθεῖ Ποσειδῶνι
+        <lb n="15"/>θύει καὶ Ἀγραύλῳ Ἀθηναῖοι καὶ τελετὰς καὶ μυστήρια
+        <lb n="16"/><surplus>Ἀθηναῖοι</surplus> ἄγουσιν καὶ Πανδρόσῳ, αἳ ἐνομίσθησαν ἀσεβεῖν
+        <lb n="17"/>ἀνοίξασαι τὴν λάρνακα, καὶ ἑνὶ λόγῳ κατὰ ἔθνη καὶ δήμους
+        <pb ed="SC" n="72"/>
+        <lb n="1"/>θυσίας κατάγουσιν ἃς ἂν θέλωσιν ἄνθρωποι καὶ μυστήρια.
+        <lb n="2"/>Οἱ δὲ Αἰγύπτιοι καὶ αἰλούρους καὶ κροκοδείλους καὶ ὄφεις
+        <lb n="3"/>καὶ ἀσπίδας καὶ κύνας θεοὺς νομίζουσιν.</p>
+    </div>
+    <div type="textpart" subtype="section" n="2">
+      <p><lb n="4"/>Καὶ τούτοις πᾶσιν ἐπιτρέπετε καὶ ὑμεῖς καὶ οἱ νόμοι,
+        <lb n="5"/>τὸ μὲν οὖν μηδ' ὅλως θεὸν ἡγεῖσθαι ἀσεβὲς καὶ ἀνόσιον
+        <lb n="6"/>νομίσαντες, τὸ δὲ οἷς ἕκαστος βούλεται χρῆσθαι ὡς θεοῖς
+        <lb n="7"/>ἀναγκαῖον, ἵνα τῷ πρὸς τὸ θεῖον δέει ἀπέχωνται τοῦ ἀδικεῖν.
+        <lb n="8"/>Ἡμῖν δέ, καὶ μὴ παρακρουσθῆτε ὡς οἱ πολλοὶ ἐξ ἀκοῆς, τῷ
+        <lb n="9"/>ὀνόματι ἀπεχθάνεται · οὐ γὰρ τὰ ὀνόματα μίσους ἄξια, ἀλλὰ
+        <lb n="10"/>τὸ ἀδίκημα δίκης καὶ τιμωρίας. Διόπερ τὸ πρᾶον ὑμῶν καὶ
+        <lb n="11"/>ἥμερον καὶ τὸ πρὸς ἅπαντα εἰρηνικὸν καὶ φιλάνθρωπον
+        <lb n="12"/>θαυμάζοντες οἱ μὲν καθ' ἕνα ἰσονομοῦνται, αἱ δὲ πόλεις πρὸς
+        <lb n="13"/>ἀξίαν τῆς <milestone unit="folio" ed="MS" n="323r"/>ἴσης μετέχουσι τιμῆς, καὶ ἡ σύμπασα οἰκουμένη
+        <lb n="14"/>τῇ ὑμετέρᾳ συνέσει βαθείας εἰρήνης ἀπολαύουσιν.</p>
+    </div>
+    <div type="textpart" subtype="section" n="3">
+      <p><lb n="15"/>Ἡμεῖς δὲ οἱ λεγόμενοι Χριστιανοί, ὅτι μὴ προνενόησ<lb n="16" break="no"/>θε καὶ ἡμῶν, συγχωρεῖτε δὲ μηδὲν ἀδικοῦντας, ἀλλὰ καὶ
+        <lb n="17"/>πάντων, ὡς προϊόντος τοῦ λόγου δειχθήσεται, εὐσεβέστατα
+        <lb n="18"/>διακειμένους καὶ δικαιότατα πρός τε τὸ θεῖον καὶ τὴν
+        <lb n="19"/>ὑμετέραν βασιλείαν, ἐλαύνεσθαι καὶ φέρεσθαι καὶ διώκεσθαι,
+        <pb ed="SC" n="74"/>
+        <lb n="1"/>ἐπὶ μόνῳ ὀνόματι προσπολεμούντων ἡμῖν τῶν πολλῶν,
+        <lb n="2"/>μηνῦσαι τὰ καθ' ἑαυτοὺς ἐτολμήσαμεν - διδαχθήσεσθε δὲ
+        <lb n="3"/>ὑπὸ τοῦ λόγου ἄτερ δίκης καὶ παρὰ πάντα νόμον καὶ λόγον
+        <lb n="4"/>πάσχοντας ἡμᾶς - καὶ δεόμεθα ὑμῶν καὶ περὶ ἡμῶν τι
+        <lb n="5"/>σκέψασθαι, ὅπως παυσώμεθά ποτε ὑπὸ τῶν συκοφαντῶν
+        <lb n="6"/>σφαττόμενοι.</p>
+    </div>
+    <div type="textpart" subtype="section" n="4">
+      <p>Οὐδὲ γὰρ εἰς χρήματα ἡ παρὰ τῶν
+        <lb n="7"/>διωκόντων ζημία οὐδὲ εἰς ἐπιτιμίαν ἡ αἰσχύνη ἢ εἰς ἄλλο τι
+        <lb n="8"/>τῶν μειζόνων ἡ βλάβη - τούτων γὰρ καταφρονοῦμεν, κἂν
+        <lb n="9"/>τοῖς πολλοῖς δοκῇ σπουδαῖα, δέροντα οὐ μόνον οὐκ ἀντι<lb n="10" break="no"/>παίειν οὐδὲ μὴν δικάζεσθαι τοῖς ἄγουσιν καὶ ἁρπάζουσιν
+        <lb n="11"/>ἡμᾶς μεμαθηκότες, ἀλλὰ τοῖς μέν, κἂν κατὰ κόρρης
+        <lb n="12"/>προπηλακίζωσιν, καὶ τὸ ἕτερον παίειν παρέχειν τῆς κεφαλῆς
+        <lb n="13"/>μέρος, τοῖς δέ, εἰ τὸν χιτῶνα ἀφαιροῖντο, ἐπιδιδόναι καὶ τὸ
+        <lb n="14"/>ἱμάτιον -, ἀλλ' εἰς τὰ σώματα καὶ τὰς ψυχάς, ὅταν
+        <lb n="15"/>ἀπείπωμεν τοῖς χρήμασιν, ἐπιβουλεύουσιν ἡμῖν κατασκεδά<lb n="16" break="no"/>ζοντες ὄχλον ἐγκλημάτων, ἃ ἡμῖν μὲν οὐδὲ μέχρις ὑπονοίας,
+        <lb n="17"/>τοῖς δὲ ἀδολεσχοῦσιν καὶ τῷ ἐκείνων πρόσεστι γένει.</p>
+    </div>
+  </div>
+  <div type="textpart" subtype="chapter" n="2">
+    <head><lb n="18"/>II</head>
+    <div type="textpart" subtype="section" n="1">
+      <p><lb n="19"/>Καὶ εἰ μέν τις ἡμᾶς ἐλέγχειν ἔχει ἢ μικρὸν ἢ μεῖζον
+        <lb n="20"/>ἀδικοῦντας, κο<milestone unit="folio" ed="MS" n="323v"/>λάζεσθαι οὐ παραιτούμεθα, ἀλλὰ καὶ ἥτις
+        <lb n="21"/>πικροτάτη καὶ ἀνηλεὴς τιμωρία, ὑπέχειν ἀξιοῦμεν · εἰ δὲ
+        <lb n="22"/>μέχρις ὀνόματος ἡ κατηγορία - εἰς γοῦν τὴν σήμερον
+        <pb ed="SC" n="76"/>
+        <lb n="1"/>ἡμέραν ἃ περὶ ἡμῶν λογοποιοῦσιν ἡ κοινὴ καὶ ἄκριτος τῶν
+        <lb n="2"/>ἀνθρώπων φήμη, καὶ οὐδεὶς ἀδικῶν Χριστιανὸς ἐλήλεγκ<lb n="3" break="no"/>ται -, ὑμῶν ἤδη ἔργον τῶν μεγίστων καὶ φιλανθρωπ<supplied>οτά<lb n="4" break="no"/>τ</supplied>ων καὶ φιλομαθεστάτων βασιλέων ἀποσκευάσαι ἡμῶν
+        <lb n="5"/>νόμῳ τὴν ἐπήρειαν, ἵν' ὥσπερ ἡ σύμπασα ταῖς παρ' ὑμῶν
+        <lb n="6"/>εὐεργεσίαις καὶ καθ' ἕνα κεκοινώνηκε καὶ κατὰ πόλεις, καὶ
+        <lb n="7"/>ἡμεῖς ἔχωμεν ὑμῖν χάριν σεμνυνόμενοι ὅτι πεπαύμεθα
+        <lb n="8"/>συκοφαντούμενοι.</p>
+    </div>
+    <div type="textpart" subtype="section" n="2">
+      <p>Καὶ γὰρ οὐ πρὸς τῆς ὑμετέρας δι<lb n="9" break="no"/>καιοσύνης τοὺς μὲν ἄλλους αἰτίαν λαβόντας ἀδικημάτων μὴ
+        <lb n="10"/>πρότερον ἢ ἐλεγχθῆναι κολάζεσθαι, ἐφ' ἡμῶν δὲ μεῖζον
+        <lb n="11"/>ἰσχύειν τὸ ὄνομα τῶν ἐπὶ τῇ δίκῃ ἐλέγχων, οὐκ εἰ ἠδίκησέν
+        <lb n="12"/>τι ὁ κρινόμενος τῶν δικαζόντων ἐπιζητούντων, ἀλλ' εἰς τὸ
+        <lb n="13"/>ὄνομα ὡς εἰς ἀδίκημα ἐνυβριζόντων. Οὐδὲν δὲ ὄνομα ἐφ'
+        <lb n="14"/>ἑαυτοῦ καὶ δι' αὑτοῦ οὐ πονηρὸν οὐδὲ χρηστὸν νομίζεται,
+        <lb n="15"/>διὰ δὲ τὰς ὑποκειμένας αὐτοῖς ἢ πονηρὰς ἢ ἀγαθὰς πράξεις
+        <lb n="16"/>ἢ φλαῦρα ἢ ἀγαθὰ δοκεῖ.</p>
+    </div>
+    <div type="textpart" subtype="section" n="3">
+      <p>Ὑμεῖς δὲ ταῦτα ἴστε φανερώτε<lb n="17" break="no"/>ρον, ὡσανεὶ ἀπὸ φιλοσοφίας καὶ παιδείας πάσης ὁρμώμενοι.
+        <lb n="18"/>Διὰ τοῦτο καὶ οἱ παρ' ὑμῖν κρινόμενοι, κἂν ἐπὶ μεγίστοις
+        <lb n="19"/>φεύγωσι, θαρροῦσιν, <supplied>καὶ</supplied> εἰδότες ὅτι ἐξετάσετε αὐτῶν τὸν
+        <lb n="20"/>βίον καὶ οὔτε τοῖς ὀνόμασι προσθήσεσθε, ἂν ᾖ κενά, οὔτε ταῖς
+        <lb n="21"/>ἀπὸ τῶν κατηγόρων αἰτίαις, εἰ ψευδεῖς εἶεν, ἐν ἴσῃ τάξει τὴν
+        <lb n="22"/>καταδικάζουσαν τῆς ἀπολυούσης δέχονται ψῆφον.</p>
+    </div>
+    <div type="textpart" subtype="section" n="4">
+      <p><lb n="23"/>Τὸ τοίνυν <milestone unit="folio" ed="MS" n="324r"/>πρὸς ἅπαντας ἴσον καὶ ἡμεῖς ἀξιοῦμεν, μὴ
+        <pb ed="SC" n="78"/>
+        <lb n="1"/>ὅτι Χριστιανοὶ λεγόμεθα μισεῖσθαι καὶ κολάζεσθαι - τί
+        <lb n="2"/>γὰρ ἡμῖν τὸ ὄνομα πρὸς κακίαν τελεῖ ; - ἀλλὰ κρίνεσθαι
+        <lb n="3"/>ἐφ' ὅτῳ ἂν καὶ εὐθύνῃ τις, καὶ ἢ ἀφίεσθαι ἀπολυομένους τὰς
+        <lb n="4"/>κατηγορίας ἢ κολάζεσθαι τοὺς ἁλισκομένους πονηρούς, μὴ
+        <lb n="5"/>ἐπὶ τῷ ὀνόματι - οὐδεὶς γὰρ Χριστιανὸς πονηρός, εἰ μὴ
+        <lb n="6"/>ὑποκρίνεται τὸν λόγον -, ἐπὶ δὲ τῷ ἀδικήματι.</p>
+    </div>
+    </div>
+  <pb ed="SC" n="80"/>
+  <div type="textpart" subtype="chapter" n="3">
+    <head><lb n="1"/>III</head>
+    <div type="textpart" subtype="section" n="1">
+      <p><lb n="2"/>Τρία ἐπιφημίζουσιν ἡμῖν ἐγκλήματα, ἀθεότητα,
+        <lb n="3"/>Θυέστεια δεῖπνα, Οἰδιποδείους μίξεις. Ἀλλὰ εἰ μὲν ἀληθῆ
+        <lb n="4"/>ταῦτα, μηδενὸς γένους φείσησθε, ἐπεξέλθετε δὲ τοῖς ἀδική<lb n="5" break="no"/>μασι, σὺν γυναιξὶ καὶ παισὶ <milestone unit="folio" ed="MS" n="324v"/>προρρίζους ἡμᾶς ἀποκτείνα<lb n="6" break="no"/>τε, εἴ γέ τις ἀνθρώπων ζῇ δίκην θηρίων · καίτοι γε καὶ τὰ
+        <lb n="7"/>θηρία τῶν ὁμογενῶν οὐχ ἅπτεται καὶ νόμῳ φύσεως καὶ πρὸς
+        <lb n="8"/>ἕνα καιρὸν τὸν τῆς τεκνοποιΐας, οὐκ ἐπ' ἀδείας, μίγνυται,
+        <lb n="9"/>γνωρίζει δὲ καὶ ὑφ' ὧν ὠφελεῖται. Εἴ τις οὖν καὶ τῶν θηρίων
+        <lb n="10"/>ἀνημερώτερος, τίνα οὗτος πρὸς τὰ τηλικαῦτα ὑποσχὼν
+        <lb n="11"/>δίκην <surplus>καὶ</surplus> πρὸς ἀξίαν κεκολάσθαι νομισθήσεται ;</p>
+    </div>
+    <div type="textpart" subtype="section" n="2">
+      <p><lb n="12"/>Εἰ δὲ λογοποιΐαι ταῦτα καὶ διαβολαὶ κεναί, φυσικῷ λόγῳ
+        <lb n="13"/>πρὸς τὴν ἀρετὴν τῆς κακίας ἀντικειμένης καὶ πολεμούντων
+        <lb n="14"/>ἀλλήλοις τῶν ἐναντίων θείῳ νόμῳ, καὶ τοῦ μηδὲν τούτων
+        <lb n="15"/>ἀδικεῖν ὑμεῖς μάρτυρες, κελεύοντες μὴ ὁμολογεῖν, πρὸς
+        <lb n="16"/>ὑμῶν λοιπὸν ἐξέτασιν ποιήσασθαι βίου, δογμάτων, τῆς πρὸς
+        <lb n="17"/>ὑμᾶς καὶ τὸν ὑμέτερον οἶκον καὶ τὴν βασιλείαν σπουδῆς καὶ
+        <lb n="18"/>ὑπακοῆς, καὶ οὕτω ποτὲ συγχωρῆσαι ἡμῖν οὐδὲν πλέον <supplied>ἢ</supplied>
+        <pb ed="SC" n="82"/>
+        <lb n="1"/>τοῖς διώκουσιν ἡμᾶς. Νικήσομεν γὰρ αὐτοὺς ὑπὲρ ἀληθείας
+        <lb n="2"/>ἀόκνως καὶ τὰς ψυχὰς ἐπιδιδόντες.</p>
+    </div>
+  </div>
+  <div type="textpart" subtype="chapter" n="4">
+    <head><lb n="3"/>IV</head>
+    <div type="textpart" subtype="section" n="1">
+      <p><lb n="4"/>Ὅτι μὲν οὖν οὐκ ἐσμὲν ἄθεοι - πρὸς ἓν ἕκαστον
+        <lb n="5"/>ἀπαντήσω τῶν ἐγκλημάτων -, μὴ καὶ γελοῖον ᾖ τοὺς
+        <lb n="6"/>λέγοντας <surplus>μὴ</surplus> ἐλέγχειν. Διαγόρᾳ μὲν γὰρ εἰκότως ἀθεότητα
+        <lb n="7"/>ἐπεκάλουν Ἀθηναῖοι, μὴ μόνον τὸν Ὀρφικὸν εἰς μέσον
+        <lb n="8"/>κατατιθέντι λόγον καὶ τὰ ἐν Ἐλευσῖνι καὶ τὰ τῶν Καβείρων
+        <lb n="9"/>δημεύοντι μυστήρια καὶ τὸ τοῦ Ἡρακλέους ἵνα τὰς γογγύ<lb n="10" break="no"/>λας ἕψοι κατακόπτοντι ξόανον, ἄντικρυς δὲ ἀποφαινομένῳ
+        <lb n="11"/>μηδὲ ὅλως εἶναι θεόν · ἡμῖν δὲ διαιροῦσιν ἀπὸ τῆς ὕλης τὸν
+        <lb n="12"/>θεὸν καὶ δεικνύουσιν ἕτερον μέν τι εἶναι τὴν ὕλην ἄλλο δὲ
+        <lb n="13"/>τὸν θεὸν <milestone unit="folio" ed="MS" n="325r"/>καὶ τὸ διὰ μέσου πολύ - τὸ μὲν γὰρ θεῖον
+        <lb n="14"/>ἀγέννητον εἶναι καὶ ἀίδιον, νῷ μόνῳ καὶ λόγῳ θεωρούμενον,
+        <lb n="15"/>τὴν δὲ ὕλην γενητὴν καὶ φθαρτήν -, μή τι <surplus>οὐκ</surplus> ἀλόγως τὸ
+        <lb n="16"/>τῆς ἀθεότητος ἐπικαλοῦσιν ὄνομα ;</p>
+    </div>
+    <pb ed="SC" n="84"/>
+    <div type="textpart" subtype="section" n="2">
+      <p><lb n="1"/>Εἰ μὲν γὰρ ἐφρονοῦμεν ὅμοια τῷ Διαγόρᾳ, τοσαῦτα
+        <lb n="2"/>ἔχοντες πρὸς θεοσέβειαν ἐνέχυρα, τὸ εὔτακτον, τὸ διὰ
+        <lb n="3"/>παντὸς σύμφωνον, τὸ μέγεθος, τὴν χροιάν, τὸ σχῆμα, τὴν
+        <lb n="4"/>διάθεσιν τοῦ κόσμου, εἰκότως ἂν ἡμῖν καὶ ἡ τοῦ μὴ
+        <lb n="5"/>θεοσεβεῖν δόξα καὶ ἡ τοῦ ἐλαύνεσθαι αἰτία προσετρίβετο ·
+        <lb n="6"/>ἐπεὶ δὲ ὁ λόγος ἡμῶν ἕνα θεὸν ἄγει τὸν τοῦδε τοῦ παντὸς
+        <lb n="7"/>ποιητήν, αὐτὸν μὲν οὐ γενόμενον - ὅτι τὸ ὂν οὐ γίνεται,
+        <lb n="8"/>ἀλλὰ τὸ μὴ ὄν -, πάντα δὲ διὰ τοῦ παρ' αὐτοῦ λόγου
+        <lb n="9"/>πεποιηκότα, ἑκάτερα ἀλόγως πάσχομεν, καὶ κακῶν ἀγο<lb n="10" break="no"/>ρευόμεθα καὶ διωκόμεθα.</p>
+    </div>
+  </div>
+  <pb ed="SC" n="92"/>
+  <pb ed="SC" n="100"/>
+  <pb ed="SC" n="104"/>
+  <pb ed="SC" n="116"/>
+  <pb ed="SC" n="170"/>
+  <pb ed="SC" n="174"/>
+  <pb ed="SC" n="186"/>
+  <pb ed="SC" n="202"/>
+  </div>
+</body>
+</text>
+</TEI>

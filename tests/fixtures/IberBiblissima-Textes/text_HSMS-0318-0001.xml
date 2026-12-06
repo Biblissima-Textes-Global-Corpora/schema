@@ -1,0 +1,978 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="../../schemata/out/ODD_gold.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Linajes de España - Libro de los blasones de reyes y
+                    grandes señores</title>
+                <respStmt>
+                    <resp>Transcrit par</resp>
+                    <name><surname>Sánchez</surname><forename>María
+                            Nieves</forename></name>
+                    <name><surname>Herrera</surname><forename>María
+                            Teresa</forename></name>
+                    <name><surname/><forename>María Purificación
+                            Zabía</forename></name>
+                </respStmt>
+                <respStmt>
+                    <resp>Textes édités et rassemblés par </resp>
+                    <name>
+                        <forename>Francisco</forename>
+                        <surname>Gago Jover</surname>
+                    </name>
+                    <name>
+                        <forename>Javier</forename>
+                        <surname>Pueyo Mena</surname>
+                    </name>
+                </respStmt>
+                <respStmt>
+                    <resp>Modélisation, encodage et structuration XML-TEI
+                        par</resp>
+                    <name xml:id="mgl">
+                        <forename>Matthias</forename>
+                        <surname>Gille Levenson</surname>
+                    </name>
+                </respStmt>
+                <respStmt>
+                    <resp>Responsabilité du projet Biblissima-Textes: </resp>
+                    <name>
+                        <forename>Thibault</forename>
+                        <surname>Clérice</surname>
+                    </name>
+                    <name>
+                        <forename>Olivier</forename>
+                        <surname>Brisville-Fertin</surname>
+                    </name>
+                    <name>
+                        <forename>Ariane</forename>
+                        <surname>Pinche</surname>
+                    </name>
+                    <name>
+                        <forename>Marianne</forename>
+                        <surname>Reboul</surname>
+                    </name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Publié dans le cadre de Biblissima-textes à partir de
+                    matériaux publiés auparavant.</publisher>
+                <availability status="restricted">
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
+                        4.0 International</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <!--La source premi&#232;re: le projet OSTA-->
+                <bibl xml:id="BLA" type="source-transcription">
+                    <title>TEXT.BLA.txt</title>
+                    <editor>
+                        <forename>Francisco</forename>
+                        <surname>Gago Jover</surname>
+                    </editor>
+                    <editor>
+                        <forename>Javier</forename>
+                        <surname>Pueyo Mena</surname>
+                    </editor>
+                    <publisher>Hispanic Seminary of Medieval Studies</publisher>
+                    <date when="2026-03-07"/>
+                    <availability status="restricted">
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
+                            Alike 4.0 International</licence>
+                    </availability>
+                    <note>Projet OSTA (Old Spanish Textual Archive). Source des
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.BLA.txt"/>, v 1.0.</note>
+                </bibl>
+                <!--La source premi&#232;re: le projet OSTA-->
+
+                <!--L'oeuvre abstraite = work-->
+                <!--On va cat&#233;goriser la classe frbr et la forme<-->
+                <bibl ana="#frbr.work" type="work">
+                    <title>Linajes de España - Libro de los blasones de reyes y
+                        grandes señores</title>
+                    <author corresp="https://database.factgrid.de/entity/Q1076687"><surname>de
+                            Castilla</surname><forename>Alfonso</forename></author><date notBefore-iso="1496" notAfter-iso="1504">1496 a quo-
+                        1504 ad quem</date>
+                    <idno type="HSMS-WORK">HSMS-0318-0001</idno>
+                    <idno type="beta-texid">2592</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1084699">Q1084699</idno>
+                    <idno type="biblissima-id"/>
+                    <idno type="BNF-id"/>
+                    <idno type="BNE-id"/>
+                    <idno type="VIAF-id"/>
+                </bibl>
+                <!--L'oeuvre abstraite-->
+
+                <!--Exemplaire / manuscrit = frbr.item (imprim&#233;) ou frbr.manifestation_singleton (manuscrit). Attribut ajout&#233; automatiquement.-->
+                <msDesc ana="#frbr.manifestation_singleton">
+                    <msIdentifier>
+                        <settlement>San Lorenzo de El Escorial</settlement>
+                        <!--Un identifiant de biblioth&#232;que id&#233;alement-->
+                        <repository corresp="https://database.factgrid.de/entity/Q395974">Real Biblioteca del Monasterio de San Lorenzo de El
+                            Escorial</repository>
+                        <!--Un identifiant de biblioth&#232;que id&#233;alement-->
+                        <idno type="cote">ç-IV-9</idno>
+                        <idno type="HSMS-ID">HSMS-0318</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1040532">Q1040532</idno>
+                        <idno type="biblissima-id"/>
+                        <!--Manuscrit-->
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2837BETA.MsEd.xml&amp;style=MsEd.xsl">2837</idno>
+                        <!--Manuscrit-->
+                        <!--Imprim&#233;-->
+                        <!--Imprim&#233;-->
+                        <msName>MS: San Lorenzo de El Escorial: Escorial:
+                            Monasterio, ç.IV.9. 1496 ca. - 1500 ca. Diego
+                            Fernández de Mendoza… [Libro de armería (versión de
+                            1496)], escrito 1496 - 1497.</msName>
+                    </msIdentifier>
+                    <history>
+                        <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique, dans le cas de recueils organis&#233;s-->
+                        <origin>
+                            <origDate corresp="#HSMS-0318-0001" notBefore-iso="1401" notAfter-iso="1500">1401 -
+                                1500</origDate>
+                        </origin>
+                        <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique -->
+                    </history>
+
+                    <msContents>
+                        <msItem xml:id="HSMS-0318-0001">
+                            <locus>1r-2230v</locus>
+                            <idno type="beta-cnum">3454</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1046991">Q1046991</idno>
+                            <incipit>Según las historias antiguas nos enseñan,
+                                en las Indias había un gran príncipe</incipit>
+                            <explicit>syguyo la opinion del Rey …</explicit>
+                            <colophon/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+                <!--Exemplaire-->
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="osp-x-med">castellano</language>
+            </langUsage>
+            <textClass>
+                <catRef target="#prose #didactica #juridica #heraldica"/>
+            </textClass>
+        </profileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Ce document est le fruit d'une conversion automatisée de la
+                    transcription originale, qui utilise des normes d'encodages
+                    propres au projet OSTA (Old Spanish Textual Archive).</p>
+                <p>Transcription de type graphématique: réduction des
+                    allographes au graphème. Tous les graphèmes sont conservés
+                    excepté pour les abréviations qui sont développées sans
+                    conservation de la graphie originale, en indiquant cependant
+                    qu'il s'agit d'une expansion. Les transcriptions ne sont ni
+                    ponctuées, ni accentuées selon les normes actuelles. La
+                    césure à la ligne est indiquée.</p>
+                <p>La description des phénomènes matériels et/ou non textuels
+                    est conservée: sauts de ligne, changements de colonne,
+                    espaces en blanc, miniatures, illustrations, diagrammes,
+                    etc.</p>
+                <p>Le texte est structuré en divisions minimales (chapitres). La
+                    division en paragraphes n'est pas réalisée.</p>
+                <p>Pour plus d'informations, voir l'ODD.</p>
+            </editorialDecl>
+            <refsDecl n="physical">
+                <citeStructure unit="page" match="//body//pb" use="@n">
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
+                    </citeStructure>
+                </citeStructure>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
+                </citeStructure>
+            </refsDecl>
+            <classDecl>
+                <taxonomy>
+                    <bibl>
+                        <title>Catégories de segments annotés</title>
+                    </bibl>
+                    <category xml:id="glose">
+                        <catDesc>Segment glosé</catDesc>
+                    </category>
+                    <category xml:id="addendum">
+                        <catDesc>Ajout intellectuel</catDesc>
+                    </category>
+                </taxonomy>
+                <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                    <bibl>
+                        <title>Catégories FRBRoo</title>
+                    </bibl>
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                        <catDesc>Work</catDesc>
+                    </category>
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                        <catDesc>Expression</catDesc>
+                    </category>
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                        <catDesc>Manifestation</catDesc>
+                    </category>
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                        <catDesc>Manifestation Singleton</catDesc>
+                    </category>
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                        <catDesc>Item</catDesc>
+                    </category>
+                </taxonomy>
+                </classDecl>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div type="sommaire" n="index">
+                <head><hi rend="rubrique">Sygese la tabla del presente li<lb break="no"/>bro do son notados los blasones <lb break="yes"/>de las harmas de reyes y grandes <lb break="yes"/>sen<ex>n</ex>ores.</hi>
+                </head>
+                <p><lb break="yes"/><g ref="#calderon1"/> En la hoya primera la
+                        entro<lb break="no"/>diçion del libro. <lb break="yes"/><g ref="#calderon1"/> En la hoja .iij. se escriue la
+                        for<lb break="no"/>ma q<ex>ue</ex> q<ex>u</ex><hi rend="superscript">i</hi>ere tener en su obra. <lb break="yes"/><g ref="#calderon1"/> En esta mesma escriue
+                    las co<lb break="no"/>lores y metales q<ex>ue</ex> son en el
+                    blason <lb break="yes"/>de las armas &amp; el
+                        rrepartimj<ex>ento</ex> de <lb break="yes"/>los escudos.
+                        <lb break="yes"/><g ref="#calderon1"/> En las .v. como
+                    se an de pintar <lb break="yes"/>las armas. <lb break="yes"/><g ref="#calderon1"/> En la hoja .vj. q<ex>u</ex><hi rend="superscript">i</hi>en fue el p<ex>r</ex><hi rend="superscript">i</hi>mero <lb break="yes"/>q<ex>ue</ex> traxo sena y tomo armas en <lb break="yes"/>ella &amp; en escudo. <lb break="yes"/><g ref="#calderon1"/> En las .x. por causas o como se <lb break="yes"/>trae<ex>n</ex> las armas. <lb break="yes"/><g ref="#calderon1"/> En las .xiij. se dize como
+                        q<ex>u</ex><hi rend="superscript">i</hi>ere <lb break="yes"/>escrevyr algunas armas de los <lb break="yes"/>rreys <ex>cri</ex>stianos. <lb break="yes"/>En las .xiiij. las armas del preste <pb n="1v"/>
+                    <cb type="single-column"/><lb break="yes"/>Jua<ex>n</ex> de
+                    las Yndias. <lb break="yes"/><g ref="#calderon1"/> En la
+                    hoja .xjx. las armas de
+                    Ih<ex>e</ex>r<ex>usa</ex>l<ex>e</ex>m. <lb break="yes"/><g ref="#calderon1"/> En la .xxj. las armas del enpe<lb break="no"/>rador de Costantinobla. <lb break="yes"/><g ref="#calderon1"/> En esta mesma las armas del rrey <lb break="yes"/>de Chipre. <lb break="yes"/><g ref="#calderon1"/> E en las .xxij. las armas del maes<lb break="no"/>tre de Rrodas. <lb break="yes"/><g ref="#calderon1"/> En la mesma hoja las armas del en<lb break="no"/>perador dAliman<ex>n</ex>a. <lb break="yes"/><g ref="#calderon1"/> En la .xxiiij. las armas del
+                    rrey dUn<lb break="no"/>grya. <lb break="yes"/><g ref="#calderon1"/> En la mysma comje<ex>n</ex>ça a
+                    cortar de las <lb break="yes"/>harmas de Frisa. <lb break="yes"/><g ref="#calderon1"/> En la hoja .xxx. las
+                    armas de los rreys <lb break="yes"/>de Bohemja &amp; del
+                    rrey de Pauonja &amp; del <lb break="yes"/>rrey de Leon. <lb break="yes"/><g ref="#calderon1"/> En la .xxxj. de las
+                    armas de los otros <lb break="yes"/>rreys de Sueuja y Goçia
+                    y de otro rrey <lb break="yes"/>no. <lb break="yes"/><g ref="#calderon1"/> En esta las armas del rrey de
+                    Noruega. <lb break="yes"/><g ref="#calderon1"/> En las
+                    .xxxiij. las armas del rrey <lb break="yes"/>de Scoçia &amp;
+                    las del rrey de Inglat<ex>e</ex>rra. <lb break="yes"/><g ref="#calderon1"/> En las .xxxv. las armas del rrey de
+                        <fw type="réclame">ybernja</fw>
+                    <pb n="2r"/>
+                    <cb type="single-column"/><lb break="yes"/>Ybernja. <lb break="yes"/>En las .xxxvj. las armas de la çib<lb break="no"/>dad de Rroma y en ella las del rrey de <lb break="yes"/>Napol. <lb break="yes"/>En las .xxxviij.
+                    las armas del duq<ex>ue</ex>
+                    <lb break="yes"/>de Mjlan. <lb break="yes"/><g ref="#calderon1"/> En la hoja .xxxjx. las armas del rrey
+                        <lb break="yes"/>de Çeçilla. <lb break="yes"/><g ref="#calderon1"/> E<ex>n</ex> las .xl. las armas del
+                    rrey de Françia. <lb break="yes"/>En la hoja .xliij. se
+                    escriue q<ex>u</ex><hi rend="superscript">i</hi>en fuer<lb break="no"/>on los p<ex>r</ex><hi rend="superscript">i</hi>meros pobladores dEspan<ex>n</ex>a. <lb break="yes"/><g ref="#calderon1"/> En la .xlv. de los
+                        q<ex>ue</ex> despues poblaro<ex>n</ex>
+                    <lb break="yes"/>a Espan<ex>n</ex>a. <lb break="yes"/><g ref="#calderon1"/> En la .xlvj. como vyno
+                        Espan<ex>n</ex>a en po<lb break="no"/>der de los alanos
+                    &amp; suevos &amp; selingos y o<lb break="no"/>tras gentes.
+                        <lb break="yes"/><g ref="#calderon1"/> E en la .xlvij.
+                    de los rreys godos. <lb break="yes"/><g ref="#calderon1"/>
+                    En la hoja .l. de los rreys de Nava<lb break="no"/>rra y de
+                    las armas q<ex>ue</ex> traen y por q<ex>ue</ex>. <lb break="yes"/><g ref="#calderon1"/> En la <del hand="#self">de</del> .lij. de los rreys y armas dA<lb break="no"/>ragon. <lb break="yes"/><g ref="#calderon1"/> En la .liiij. de las armas del rrey de <lb break="yes"/>Portogal. <lb break="yes"/><g ref="#calderon1"/> En la
+                    hoja .lvj. de como ovyero<ex>n</ex> comje<ex>n</ex><lb break="no"/>ço los rreys de Castilla despues de la
+                    des-truçion <pb n="2v"/>
+                    <cb type="single-column"/><lb break="yes"/>dEspan<ex>n</ex>a
+                    y como tomaro<ex>n</ex> las <lb break="yes"/>armas
+                        q<ex>ue</ex> traen. <lb break="yes"/><g ref="#calderon1"/> En la hoja .ljx. donde p<ex>r</ex><hi rend="superscript">i</hi>nçipiaro<ex>n</ex> los <lb break="yes"/>Manueles
+                    de sus harmas. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lx. de los de la Çerda. <lb break="yes"/><g ref="#calderon1"/> En la .lxiij. las armas de los
+                        Enrriq<ex>ue</ex>s. <lb break="yes"/><g ref="#calderon1"/> En la .lxv. de las armas del duq<ex>ue</ex> do<ex>n</ex>
+                    <lb break="yes"/>Alonso dArago<ex>n</ex>. <lb break="yes"/><g ref="#calderon1"/> En la .lxviij. del linaje de los
+                    de Casti<lb break="no"/>lla. <lb break="yes"/><g ref="#calderon1"/> En la .lxjx. de los de Portogal. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxx. se
+                        cue<ex>n</ex>ta de q<ex>u</ex><hi rend="superscript">a</hi>l generaçi<lb break="no"/>on se poblo Viscaya y
+                    do cobro este no<ex>n</ex>bre. <lb break="yes"/><g ref="#calderon1"/> En la .lxx<del hand="#self">v</del>iij. del linaje y armas de los <lb break="yes"/>de
+                    Viscaya. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lxxiiij. de los Haro. <lb break="yes"/><g ref="#calderon1"/> En la .lxxv. de las harmas y linaje <lb break="yes"/>de
+                        <del hand="#self">Haro</del> Lara &amp; en esta las de
+                    Geuara. <lb break="yes"/><g ref="#calderon1"/> En la hoja
+                    .lxxvj. del linaje de los <lb break="yes"/>de
+                    Me<ex>n</ex>doça y de la diferençia q<ex>ue</ex> ay en <lb break="yes"/>sus harmas. <lb break="yes"/><g ref="#calderon1"/> En la .lxxjx. de los
+                    Me<ex>n</ex>doças de Sse<lb break="no"/>villa. <lb break="yes"/><g ref="#calderon1"/> En la .lxxxj. donde
+                        ovyero<ex>n</ex> los Hurtados <fw type="réclame">este</fw>
+                    <pb n="3r"/>
+                    <cb type="single-column"/><lb break="yes"/>este
+                    no<ex>n</ex>bre. <lb break="yes"/><g ref="#calderon1"/> En
+                    la lxxxij. del fundamj<ex>ento</ex> del ape<lb break="no"/>llido de Ayala &amp; do cobro este no<ex>n</ex>bre. <lb break="yes"/><g ref="#calderon1"/> En la .lxxxiij. de
+                    los Donez y en <lb break="yes"/>esta las armas de los de
+                    Salazar. <lb break="yes"/><g ref="#calderon1"/> En la hoja
+                    .lxxxiiij. las armas de <lb break="yes"/>Velasco. En ella
+                    mesma harmas de los <lb break="yes"/>de Çaballos. <lb break="yes"/><g ref="#calderon1"/> En la .lxxxv. las
+                    armas de Solorza<lb break="no"/>no. <lb break="yes"/><g ref="#calderon1"/> En la .lxxvj. harmas de Gauna. En
+                    ella <lb break="yes"/>las armas de los de Me<ex>n</ex>dano.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .lxxxvij.
+                    de las armas de los <lb break="yes"/>de Lasarte. En ella las
+                    armas de los <lb break="yes"/>de Hugarte &amp; tanbyen los
+                    de Çarate. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lxxxviij. de los de Londono. <lb break="yes"/>En esta hoja
+                    do proçediero<ex>n</ex> los Ma<ex>n</ex>rriq<ex>ue</ex>s <lb break="yes"/>y de sus harmas. <lb break="yes"/><g ref="#calderon1"/> En la hoja .xciiij. de los
+                        Sarmje<ex>n</ex>to &amp; <lb break="yes"/>en esta las
+                    armas dEstunjga. <lb break="yes"/><g ref="#calderon1"/> En
+                    la .xcv. de las armas de los de <lb break="yes"/>Horosco.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .xcvj. las
+                    armas de Rrojas. En <lb break="yes"/>esta las de Padilla.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .xcvij. las
+                    armas de los de <lb break="yes"/>Tovar. <pb n="3v"/>
+                    <cb type="single-column"/><lb break="yes"/>En esta hoja las
+                    armas de los de He<lb break="no"/>rrera. En esta los Lasos
+                    de la Vega. <lb break="yes"/><g ref="#calderon1"/> En la
+                    noventa .jx. las armas de Cas<lb break="no"/>taneda. <lb break="yes"/><g ref="#calderon1"/> En las .c. las armas
+                    de Busto. <lb break="yes"/><g ref="#calderon1"/> En esta las
+                    armas de los dIsla. <lb break="yes"/><g ref="#calderon1"/>
+                    En la .cj. las armas de Tosantos. <lb break="yes"/><g ref="#calderon1"/> En la hoja .cij. las armas de Çaze<lb break="no"/>do y las de Gordonçillo. <lb break="yes"/><g ref="#calderon1"/> En la .ciij. las armas de los de
+                        Çespe<lb break="no"/>des &amp; de los de Contreras y las
+                    de <lb break="yes"/>Busto. <lb break="yes"/><g ref="#calderon1"/> En la hoja .ciiij. otras harmas de
+                        <lb break="yes"/>Castaneda e las de Q<ex>ue</ex>bedo.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .cv. las
+                    armas de los de Benero <lb break="yes"/>&amp; las dObregon.
+                        <lb break="yes"/><g ref="#calderon1"/> En la hoja .cvj.
+                    de los de Vallejo. <lb break="yes"/><g ref="#calderon1"/> En
+                    la .cxv. las armas de los de Car<lb break="no"/>tagena. <lb break="yes"/><g ref="#calderon1"/> En la hoja .cxvj. de
+                    los de Bargas. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .cxviij. las armas de Pero <lb break="yes"/>Ferna<ex>n</ex>dez de Lorca. <lb break="yes"/><g ref="#calderon1"/> En la .cxxj. las armas de Pero Nu<lb break="no"/>nes de Toledo. <lb break="yes"/><g ref="#calderon1"/> En la hoja .cxxvj. del duq<ex>ue</ex>
+                    don Belt-ran <fw type="réclame">ran</fw>
+                    <pb n="4r"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> En la hoja .cxxvij. de las armas de
+                        <lb break="yes"/>dos personas loables: el jurado y ssu
+                        <lb break="yes"/>muger don Leonor de Çisneros y Eredja.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .cxxxj. do
+                    ovo comje<ex>n</ex>ço la cava<lb break="no"/>llerya y
+                    nobleza. <lb break="yes"/><g ref="#calderon1"/> En la hoja
+                    .cxxxij. q<ex>u</ex><hi rend="superscript">a</hi>l fue el
+                        p<ex>r</ex><hi rend="superscript">i</hi>mero <lb break="yes"/>q<ex>ue</ex> tomo sen<ex>n</ex>oryo sobre
+                    las otras ge<ex>n</ex>tes. <lb break="yes"/><g ref="#calderon1"/> En esta donde vyno este
+                    no<ex>n</ex>bre de hi<lb break="no"/>dalgo. <lb break="yes"/><g ref="#calderon1"/> En la hoja .cxxxv. como ovo
+                        p<ex>r</ex><hi rend="superscript">i</hi>nçipio <lb break="yes"/>la cavall<ex>er</ex>ia &amp; q<ex>u</ex><hi rend="superscript">i</hi>en p<ex>r</ex><hi rend="superscript">i</hi>mero hizo cavall<ex>er</ex>os.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .cxxxvij.
+                        q<ex>ue</ex> cosa es nobleza. <lb break="yes"/><g ref="#calderon1"/> Aq<ex>u</ex><hi rend="superscript">i</hi> feneçe la p<ex>r</ex><hi rend="superscript">i</hi>mera parte deste libro <lb break="yes"/>y
+                    comjença la segunda do p<ex>r</ex><hi rend="superscript">i</hi>nçipia el cue<ex>n</ex><lb break="no"/>to de las
+                    hojas. <lb break="yes"/><g ref="#calderon1"/> En la oja
+                        p<ex>r</ex><hi rend="superscript">i</hi>mera se
+                        gige<ex>n</ex> y dizen algu<lb break="no"/>nos linajes
+                    del rreyno de Galizia y don<lb break="no"/>de ovo
+                        comje<ex>n</ex>ço. <lb break="yes"/><g ref="#calderon1"/> En la hoja .iij. de los de Castro. <lb break="yes"/><g ref="#calderon1"/> En la .iiij. de los de Sotomayor
+                    &amp; Rri<lb break="no"/>bera y Sayavedra. <lb break="yes"/><g ref="#calderon1"/> En las .vj. de los Marynos. <lb break="yes"/><g ref="#calderon1"/> En esta de los <del hand="#self">de Parada</del> Mesyas. <pb n="4v"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> En la hoja .viij. de los Maldonados
+                        <lb break="yes"/>&amp; Chirynos. <lb break="yes"/><g ref="#calderon1"/> En ella de los Fajardos. <lb break="yes"/><g ref="#calderon1"/> En la .x. las armas
+                    de Fegeroa. <lb break="yes"/><g ref="#calderon1"/> En ella
+                    las de Moscosa. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .xj. de los Pardos. <lb break="yes"/><g ref="#calderon1"/>
+                    En ella de los de Parada y en ella los de <lb break="yes"/>Ponte. <lb break="yes"/><g ref="#calderon1"/> En la hoja
+                    .xij. Rrybadenera y en ella <lb break="yes"/>los de
+                        Q<ex>u</ex><hi rend="superscript">i</hi>roga &amp;
+                    Andrade. <lb break="yes"/><g ref="#calderon1"/> En la .xiij.
+                    de los Vlloa y de los Cha<lb break="no"/>cones. <lb break="yes"/><g ref="#calderon1"/> En las .xiiij. de los
+                    de Biuero. <lb break="yes"/><g ref="#calderon1"/> En las
+                    .xv. los Cornados. <lb break="yes"/><g ref="#calderon1"/> En
+                    las .xvj. de los de Cordido y de la Ca<ex>m</ex><lb break="no"/>pan<ex>n</ex>a. <lb break="yes"/><g ref="#calderon1"/> En las hojas .xvij. habla del rreyno
+                    de Leo<ex>n</ex>. <lb break="yes"/><g ref="#calderon1"/> En
+                    la .xviij. de los Guzmanes. <lb break="yes"/><g ref="#calderon1"/> En <del hand="#self">esta</del> las
+                    .xx. los Flores. <lb break="yes"/><g ref="#calderon1"/> E en
+                    las .xxj. de los Ponçes de Leo<ex>n</ex>. <lb break="yes"/><g ref="#calderon1"/> En las .xxij. Osoryo y
+                    Villalobos. <lb break="yes"/><g ref="#calderon1"/> En ella
+                    lo Q<ex>u</ex><hi rend="superscript">i</hi>nones. <lb break="yes"/><g ref="#calderon1"/> En la .xxv. de los de
+                    Barrientos. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .xxvj. de los dIllanez. <pb n="5r"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> En ella los de Rreynoso. <lb break="yes"/><g ref="#calderon1"/> En la <choice>
+                        <sic>joha</sic>
+                        <corr/>
+                    </choice>
+                    <choice>
+                        <corr>hoja</corr>
+                        <sic/>
+                    </choice> .xxvij. de los de Menes. <lb break="yes"/><g ref="#calderon1"/> En la .xxviij. de los de Prado. <lb break="yes"/><g ref="#calderon1"/> En ella donde
+                        ovyero<ex>n</ex> comje<ex>n</ex>ço los Gy<lb break="no"/>rones y de sus armas. <lb break="yes"/><g ref="#calderon1"/> En la <choice>
+                        <sic>joha</sic>
+                        <corr/>
+                    </choice>
+                    <choice>
+                        <corr>hoja</corr>
+                        <sic/>
+                    </choice> .xxx. de los dAuellaneda. <lb break="yes"/><g ref="#calderon1"/> En esta de los Njnos. <lb break="yes"/><g ref="#calderon1"/> En ella de los
+                    Peme<ex>n</ex>teles &amp; de los de Cabeça de Baca. <lb break="yes"/><g ref="#calderon1"/> En la .xxxiij. de los
+                    de Vegas. <lb break="yes"/><g ref="#calderon1"/> En esta de
+                    los dEscobar. <lb break="yes"/><g ref="#calderon1"/> En la
+                    hoja .xxxiiij. de los Delgadillos <lb break="yes"/><g ref="#calderon1"/> En esta de los dAvyla. <lb break="yes"/><g ref="#calderon1"/> En las .xxxv.
+                        Bracamo<ex>n</ex>te. <lb break="yes"/><g ref="#calderon1"/> En esta los de Balderravano. En ella
+                        <lb break="yes"/>Penalosa. <lb break="yes"/><g ref="#calderon1"/> En la hoja .xxxvj. de la
+                        fondaçio<ex>n</ex> de To<lb break="no"/>ledo. <lb break="yes"/><g ref="#calderon1"/> En la .xlj de los
+                        q<ex>ue</ex> se llama<ex>n</ex> de Toledo. <lb break="yes"/><g ref="#calderon1"/> En la .xlij. de los
+                    otros de Toledo. <lb break="yes"/><g ref="#calderon1"/> En
+                    este mesma de los terçeros de Tole<lb break="no"/>do &amp;
+                    de los Carrillos &amp; de los de Daualos. <lb break="yes"/><g ref="#calderon1"/> En la hoja .xlv. de los Barrosos
+                    en <lb break="yes"/>ella de los Gaytanes. <pb n="5v"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> En la hoja .xlvj. Palomeq<ex>ue</ex>s
+                    y los <lb break="yes"/>Gudieles &amp; de los de Çervatos.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .xlvij. de
+                    las armas de los de <lb break="yes"/>Sylua &amp; de los
+                    Calderones. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .xlviij. de los Pantojas &amp; Rruelas <lb break="yes"/>&amp; de los da Jofryn. <lb break="yes"/><g ref="#calderon1"/> E<ex>n</ex> la .xljx. de los de Sosa
+                    &amp; Hoçes y Cla<lb break="no"/>vyjo. <lb break="yes"/><g ref="#calderon1"/> En la .l. de los Luxanes y Çapatas
+                        <lb break="yes"/>y Luzon. <lb break="yes"/><g ref="#calderon1"/> En la .lij. de los Albornozes. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lv. de
+                    los de Cun<ex>n</ex>a &amp; de los <lb break="yes"/>Pachecos. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lvij. de los Cuellos &amp; de los dA<lb break="no"/>larcon.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .lviij. de
+                    los de Jaraua. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .ljx. de los Daça &amp; de los de <lb break="yes"/>Montoya.
+                        <lb break="yes"/><g ref="#calderon1"/> En esta las armas
+                    de los de Montoya &amp; <lb break="yes"/>de los de Traveyra.
+                        <lb break="yes"/><g ref="#calderon1"/> En la hoja .lx.
+                    de los Rromos. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lxj. los de la Torre. En esta los de <lb break="yes"/>Moya.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .lxij. de
+                    los de Luzio y en esta <fw type="réclame">los</fw>
+                    <pb n="6r"/>
+                    <cb type="single-column"/><lb break="yes"/>los Calatajud.
+                        <lb break="yes"/><g ref="#calderon1"/> En la .lxiij. de
+                    los de Peralta &amp; en <lb break="yes"/>ella los de
+                    Canjzares. E en ella los <lb break="yes"/>de Loaysa y eso
+                    mesmo los de Car<lb break="no"/>denas. <lb break="yes"/><g ref="#calderon1"/> En la <choice>
+                        <sic>jo<del hand="#self">ha</del>ga</sic>
+                        <corr/>
+                    </choice>
+                    <choice>
+                        <corr>hoja</corr>
+                        <sic/>
+                    </choice> .lxv. de los de Luna. <lb break="yes"/><g ref="#calderon1"/> En la .lxvj. de los Morales y en ella
+                        <lb break="yes"/>los de Verde Verdejo. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxvij. las armas de
+                        Fonse<lb break="no"/>ca &amp; enlla los de Çerezuela. En
+                    esta <lb break="yes"/>los de Torq<ex>ue</ex>mada. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxviij.
+                    las armas de Hi<lb break="no"/>nestrosa. <lb break="yes"/><g ref="#calderon1"/> En esta hoja la entroduçio<ex>n</ex>
+                    de la çib<lb break="no"/>dad de Cordoua &amp; de las harmas
+                    de los <lb break="yes"/>daq<ex>ue</ex>l lynaje. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxx. de
+                    los de la casa dAgi<lb break="no"/>lar de la Frontera. <lb break="yes"/><g ref="#calderon1"/> En la .lxxj. las
+                    armas de los dAngulo <lb break="yes"/>y <choice>
+                        <corr>en</corr>
+                        <sic/>
+                    </choice> ella los de Aguaya y de los Banegas. <lb break="yes"/><g ref="#calderon1"/> En la .lxxij. de los
+                    Lysones y enlla los <lb break="yes"/>de Inesa y las de los
+                    de Perea. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .lxxiij. dize de la çibdad de Jahe<ex>n</ex>
+                    <lb break="yes"/>&amp; de sus armas y en ella las armas <lb break="yes"/>de los de Torres de la dicha çibdad. <pb n="6v"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> En la hoja .lxxiiij. del otro lynaje
+                    &amp; <lb break="yes"/>harmas de los de Torres y en esta de
+                    los <lb break="yes"/>de Byedma. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxxjx. del
+                    co<ex>n</ex>destable don <lb break="yes"/>Mjgel Lucas &amp;
+                    en esta de los <del hand="#self">ay</del> Aryas. <lb break="yes"/><g ref="#calderon1"/> En la .lxxx. de las
+                    armas de los de Scily<lb break="no"/>er. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxxxj. escrive el autor
+                    de Sevy<lb break="no"/>lla &amp; de los lynajes q<ex>ue</ex>
+                    ay en ella y en su rrey<lb break="no"/>no: de alguno pero
+                        q<ex>ue</ex> no de todos. <lb break="yes"/><g ref="#calderon1"/> En la hoja .lxxxvij. de los Tenoryos.
+                        <lb break="yes"/>En ella de los Coroneles. <lb break="yes"/><g ref="#calderon1"/> En la .xcj. de los
+                    Bocanegras. <lb break="yes"/><g ref="#calderon1"/> En la
+                    .xcij. de los de Sandoual. En <lb break="yes"/>esta de los
+                    de Carra<ex>n</ex>ça. <lb break="yes"/><g ref="#calderon1"/>
+                    En la .xciij. del lynaje de los Rrapa<lb break="no"/>dos. En
+                    esta los de Çerbantes. <lb break="yes"/><g ref="#calderon1"/> En la .xciiij. de los de Pavya &amp; en ella <lb break="yes"/>de los Herrezuelos &amp; en ell<choice>
+                        <corr>a</corr>
+                        <sic>a</sic>
+                    </choice> de los de <lb break="yes"/>Saldana. <lb break="yes"/><g ref="#calderon1"/> En la .xcvj. de los
+                    Barbas. <lb break="yes"/><g ref="#calderon1"/> En la .xcvij.
+                    de los de Nabahez &amp; de los <lb break="yes"/>de Berryo y
+                    en ella los de Leyva. <lb break="yes"/><g ref="#calderon1"/>
+                    En la .xcviij. de los de Benavydes y <lb break="yes"/>ella
+                    de los Rrangeles y eso mesmo de los <lb break="yes"/>de
+                    Caudros. <pb n="7r"/>
+                    <cb type="single-column"/><lb break="yes"/></p>
+            </div>
+            <div type="prologue" n="pr">
+                <head><hi rend="rubrique">Introduçion hecha por Diego <lb break="yes"/>Herna<ex>n</ex>des de Mendoça al tra<lb break="no"/>tado q<ex>ue</ex> hizo do blasona
+                            gra<ex>n</ex>d <lb break="yes"/>parte de las armas
+                        de los no<lb break="no"/>bles y hijosdalgo de los
+                            rrey<lb break="no"/>nos de Castilla y de otros rreys
+                            <lb break="yes"/>y p<ex>r</ex><hi rend="superscript">i</hi>nçipes q<ex>ue</ex> ay por el
+                        mu<ex>n</ex>do.</hi>
+                </head>
+                <p><lb break="yes"/><hi rend="initiale" n="5">I</hi>nçitado o
+                        desperta<lb break="no"/>do co<ex>n</ex> verdadero deseo
+                        <lb break="yes"/>de hazer algund fru<lb break="no"/>to
+                    mas q<ex>ue</ex> jatançia <lb break="yes"/>o de uanaglorya
+                        <lb break="yes"/>tocado <g ref="#calderon1"/> en my
+                    maginaçion <lb break="yes"/>fue co<ex>n</ex>çebydo de ocupar
+                    algund <lb break="yes"/>t<ex>ien</ex>po en escrevyr los
+                    blasones de <lb break="yes"/>las armas q<ex>ue</ex> los
+                    nobles y hijos<lb break="no"/>dalgo de Castilla traen en sus
+                        es<lb break="no"/>cudos por sus antepasados ga<lb break="no"/>nadas. <g ref="#calderon1"/> A lo
+                        q<ex>u</ex><hi rend="superscript">a</hi>l fuy movydo
+                        por<lb break="no"/>q<ex>ue</ex> los q<ex>ue</ex>l
+                    presente proçeso vyeren <lb break="yes"/>ovyesen por
+                        aq<ex>ue</ex>llas myradas sus <lb break="yes"/>pinturas
+                        <add hand="#self">ayan</add> conoçimj<ex>ento</ex> de
+                    sus sen<ex>n</ex>eras <lb break="yes"/><g ref="#calderon1"/>
+                    do avn porq<ex>ue</ex> asaz ay q<ex>ue</ex> puesto <pb n="7v"/>
+                    <cb type="single-column"/><lb break="yes"/>q<ex>ue</ex>
+                        trae<ex>n</ex> aq<ex>ue</ex>llas no sabrya<ex>n</ex> dar
+                        rra<lb break="no"/>zon como o por que. <g ref="#calderon1"/> &amp; lo q<ex>ue</ex> es <lb break="yes"/>mas graue muchos o por <choice>
+                        <corr>ca</corr>
+                        <sic/>
+                    </choice>ssa<lb break="no"/>mjentos o por here<ex>n</ex>çias
+                    o por <lb break="yes"/>otras opinjones o casos
+                        troca<ex>n</ex>
+                    <lb break="yes"/>sus propias armas o las mes<lb break="no"/>clan co<ex>n</ex> otras <g ref="#calderon1"/> por vya
+                        q<ex>ue</ex> los <lb break="yes"/>deçendientes trayendo
+                    el ape<lb break="no"/>llydo no trae<ex>n</ex> las armas de
+                        aq<ex>ue</ex>l <lb break="yes"/><g ref="#calderon1"/>
+                    &amp; sy fuesen pregu<ex>n</ex>tados dudo <lb break="yes"/>sy sopiesen dar rrazo<ex>n</ex> dello. <g ref="#calderon1"/> &amp; <lb break="yes"/>mas ay algunos q<ex>ue</ex> sy son
+                        peregu<ex>n</ex><lb break="no"/>tados q<ex>u</ex><hi rend="superscript">a</hi>les son sus armas no lo <lb break="yes"/>saben por njglige<ex>n</ex>çia suya de lo
+                    no <lb break="yes"/>aver enq<ex>ue</ex>rydo y asy mesmo de
+                    sus <lb break="yes"/>padres en los no aver dello avy<lb break="no"/>sado. <g ref="#calderon1"/> E yo por evytar
+                    estos <lb break="yes"/>errores q<ex>u</ex><hi rend="superscript">i</hi>se tomar el tal afan el <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>l
+                    no peq<ex>ue</ex>no se me aya hecho <lb break="yes"/>lo vno
+                    por my poca sabydurya <lb break="yes"/>y lo otro por aver no
+                    leydo tan<lb break="no"/>to como rreq<ex>u</ex><hi rend="superscript">i</hi>ere a la tal materya <lb break="yes"/><g ref="#calderon1"/> &amp; mas
+                        porq<ex>ue</ex> en las semejantes <fw type="réclame">cosas</fw>
+                    <pb n="8r"/>
+                    <cb type="single-column"/><lb break="yes"/>cosas en pocas
+                    coronjcas y de po<lb break="no"/>cas personas se escryven.
+                        <g ref="#calderon1"/> &amp; mas <lb break="yes"/>rreq<ex>u</ex><hi rend="superscript">i</hi>ere sotil
+                        ynq<ex>u</ex><hi rend="superscript">i</hi>syçion
+                        q<ex>ue</ex> demasy<lb break="no"/>ado estudyo <g ref="#calderon1"/> lo q<ex>u</ex><hi rend="superscript">a</hi>l traer en efe<lb break="no"/>cto he çesado por
+                    algunas rrazo<lb break="no"/>nes hasta agora las
+                        q<ex>u</ex><hi rend="superscript">a</hi>les son estas.
+                        <lb break="yes"/><g ref="#calderon1"/> Primero temjendo
+                        q<ex>ue</ex> q<ex>u</ex><hi rend="superscript">i</hi>en
+                    la en<lb break="no"/>formaçion por muy avyda de las ta<lb break="no"/>les cosas no ser en perfeçion vera <lb break="yes"/>y otros q<ex>ue</ex> mas dello sopiesen
+                        tacha<ex>n</ex><lb break="no"/>do lo
+                        rredarguyrya<ex>n</ex>
+                    <g ref="#calderon1"/> &amp; como esta <lb break="yes"/>sea
+                    la cosa mas p<ex>r</ex><hi rend="superscript">i</hi>nçipal
+                    tocante a la <lb break="yes"/>honrra de la nobleza sera ya a
+                    my <lb break="yes"/>dado gra<ex>n</ex>d cargo en no aver
+                        escry<lb break="no"/>to lo çierto. <g ref="#calderon1"/>
+                    La otra rrazo<ex>n</ex> por q<ex>ue</ex>
+                    <lb break="yes"/>se ha detenjdo asy es por esto ser o<lb break="no"/>fiçio mas perteneçie<ex>n</ex>te a los rreys
+                        <lb break="yes"/>darmas harautos y
+                        perseu<ex>er</ex>a<ex>n</ex>tes <lb break="yes"/>q<ex>ue</ex> no a los q<ex>ue</ex> somos no elegidos
+                    njn <lb break="yes"/>ysperyme<ex>n</ex>tados p<ex>ar</ex>a
+                    la tal determy<lb break="no"/>naçio<ex>n</ex> y
+                        temye<ex>n</ex>do ser rreprochado <lb break="yes"/>de
+                    los tales y de mayores he enco<lb break="no"/>gydo <pb n="8v"/>
+                    <cb type="single-column"/><lb break="yes"/>la mano. <g ref="#calderon1"/> La vltima y final <lb break="yes"/>causa o rrespecto de my tarda<ex>n</ex>ça <lb break="yes"/>ha causado el pe<ex>n</ex>sar a q<ex>u</ex><hi rend="superscript">i</hi>en diry<lb break="no"/>gyese el
+                    semejante proçeso por<lb break="no"/>q<ex>ue</ex> por
+                    autorydad de aq<ex>ue</ex>l ovyese <lb break="yes"/>mayor
+                    cabyda entre la noble ge<ex>n</ex><lb break="no"/>te. <g ref="#calderon1"/> &amp; como ya por n<ex>uest</ex>ros
+                    pecados <lb break="yes"/>la vyrtud sea tan encoguyda
+                        q<ex>ue</ex>
+                    <lb break="yes"/>casy como el caracol o como el ery<lb break="no"/>zo se mete debaxo de su defensa
+                        q<ex>u</ex><hi rend="superscript">a</hi>n<lb break="no"/>do algund agravyo de fuera sye<ex>n</ex><lb break="no"/>te
+                        <g ref="#calderon1"/> asy aq<ex>ue</ex>lla como sea poco
+                        pla<lb break="no"/>ticada sy alguno se esfuerça a la <lb break="yes"/>vsar vysto el agravyo del poco <lb break="yes"/>fauor o menospreçio q<ex>ue</ex> de
+                        aq<ex>ue</ex>lla <lb break="yes"/>se haze hase encogido
+                    debaxo del <lb break="yes"/>sylençio el q<ex>u</ex><hi rend="superscript">a</hi>l bueno y malo pa<lb break="no"/>sa de vn<ex>a</ex> forma. <g ref="#calderon1"/> &amp; por
+                    tanto yo <lb break="yes"/>temeroso de no ser my deseo
+                        fauo<lb break="no"/>ryzado segund el motiuo o movy<lb break="no"/>mje<ex>n</ex>to q<ex>ue</ex> a lo tal me
+                    llamo dexo de <lb break="yes"/>atrybuyr a nj<ex>n</ex>guno
+                    la presente <fw type="réclame">obra</fw>
+                    <pb n="9r"/>
+                    <cb type="single-column"/><lb break="yes"/>obra <g ref="#calderon1"/> saluo q<ex>ue</ex> asy como peli<lb break="no"/>gryna pase su vya. El q<ex>ue</ex> della
+                        q<ex>u</ex><hi rend="superscript">i</hi>sy<lb break="no"/>ere tomar alguna parte ella ve<lb break="no"/>njname<ex>n</ex>te ge la dara. <g ref="#calderon1"/>
+                    &amp; sy por <lb break="yes"/>el co<ex>n</ex>traryo dexela
+                    en su ser. Di<lb break="no"/>ze la forma q<ex>ue</ex>
+                        q<ex>u</ex><hi rend="superscript">i</hi>ere seguyr en
+                        <seg ana="#addendum"><add hand="#self">su
+                        obra.</add></seg></p>
+                <p>
+                    <lb break="yes"/><hi rend="initiale" n="3">P</hi>orq<ex>ue</ex>l presente <lb break="yes"/>tratado
+                    mejor se pueda <lb break="yes"/>entender y avn haga mas <lb break="yes"/>digno fruto pense de le antepo<lb break="no"/>ner q<ex>u</ex><hi rend="superscript">a</hi>tro preanbolos <g ref="#calderon1"/> en los <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>les
+                    seran las cosas perteneçi<lb break="no"/>entes y neçesaryas
+                        p<ex>ar</ex>a q<ex>ue</ex> los leto<lb break="no"/>res
+                        enterame<ex>n</ex>te ayan conoçimj<ex>ento</ex>
+                    <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>l
+                    fue la causa movedora de la <lb break="yes"/>mano mya a tal
+                    exerçiçio. <g ref="#calderon1"/> &amp; en p<ex>r</ex><hi rend="superscript">i</hi>n<lb break="no"/>çipio de todo
+                    suplico aq<ex>ue</ex>llos q<ex>ue</ex> les <lb break="yes"/>tocare alguna parte q<ex>ue</ex> aq<ex>u</ex><hi rend="superscript">i</hi> les <lb break="yes"/>paresca
+                    yr errada y mas çierta <lb break="yes"/>sabydurya de
+                        aq<ex>ue</ex>lla alcançan <lb break="yes"/>lo
+                        q<ex>u</ex><hi rend="superscript">i</hi>era<ex>n</ex>
+                    emendar. <g ref="#calderon1"/> &amp; p<ex>ar</ex>a esto <lb break="yes"/>he pensado de p<ex>r</ex><hi rend="superscript">i</hi>mero escrevyr <lb break="yes"/>los blasones de las armas y como <lb break="yes"/>los
+                    rreys darmas las diujsan <pb n="9v"/>
+                    <cb type="single-column"/><lb break="yes"/>y q<ex>u</ex><hi rend="superscript">a</hi>les son las colores y metales
+                        <lb break="yes"/>q<ex>ue</ex> son en el armerya y como
+                    han <lb break="yes"/>no<ex>n</ex>bre los colores y asy mesmo
+                        <lb break="yes"/>los escudos como son partidos <lb break="yes"/>y como se llama<ex>n</ex> los
+                        partimje<ex>n</ex>tos <lb break="yes"/>dellos. </p>
+            </div>
+            <div type="prologue" n="pr">
+                <head><hi rend="rubrique">Prehanbulo p<ex>r</ex><hi rend="superscript">i</hi>mero.</hi>
+                </head>
+                <p><lb break="yes"/><hi rend="initiale" n="3">S</hi>on los
+                    metales q<ex>ue</ex> syrue<ex>n</ex>
+                    <lb break="yes"/>en las armas <g ref="#calderon1"/> oro y
+                        <lb break="yes"/>plata y las colores son es<lb break="no"/>tas llamadas por tales no<ex>n</ex>bres: <lb break="yes"/>azur por azul. Por lo colora<lb break="no"/>do golas. Por lo verde synoble y <lb break="yes"/>por lo
+                    negro sabla. <g ref="#calderon1"/> Ay otra co<lb break="no"/>lor q<ex>ue</ex> se pone estrema o apartada <lb break="yes"/>destas q<ex>u</ex><hi rend="superscript">a</hi>tro la q<ex>u</ex><hi rend="superscript">a</hi>l
+                    cabe en pocos lu<lb break="no"/>gares porq<ex>ue</ex> es de
+                    mas exçelençia <lb break="yes"/>y alteza q<ex>ue</ex>
+                        nj<ex>n</ex>guna de las otras <lb break="yes"/><g ref="#calderon1"/> &amp; a esta dizen purpuro
+                        q<ex>ue</ex> es <lb break="yes"/>lo morado. <g ref="#calderon1"/> Son eso mesmo es<lb break="no"/>tos
+                    dos metales conparados a <lb break="yes"/>dos
+                    v<ex>ir</ex>tudes o sonle aq<ex>ue</ex>llas atry<lb break="no"/>buydas. Y asy mesmo las colores <lb break="yes"/>cada vn<ex>a</ex> tyene la suya <g ref="#calderon1"/> ca por <lb break="yes"/>el oro dizen
+                    nobleza y por la <fw type="réclame">plata</fw>
+                    <pb n="10r"/>
+                    <cb type="single-column"/><lb break="yes"/>plata
+                        rriq<ex>ue</ex>za <g ref="#calderon1"/> &amp; por lo
+                    azul <lb break="yes"/>lealtad por lo colorado ardide<lb break="no"/>za por lo verde espera<ex>n</ex>ça por lo
+                        <lb break="yes"/>negro onestad otros dizen fyr<lb break="no"/>meza. <g ref="#calderon1"/> Estos
+                        no<ex>n</ex>bres asy dy<lb break="no"/>uersos o
+                        q<ex>ue</ex> pareçen agenos de <lb break="yes"/>n<ex>uest</ex>ra lengua q<ex>ue</ex> son de suso
+                    dichos <lb break="yes"/>son claros y çiertos en todas <lb break="yes"/>las naçiones en el blason de las <lb break="yes"/>armas <g ref="#calderon1"/> asy
+                        q<ex>ue</ex> me<ex>n</ex>tando las co<lb break="no"/>lores co<ex>n</ex> q<ex>u</ex><hi rend="superscript">a</hi>lquiera naçio<ex>n</ex> o lengoa<lb break="no"/>je co<ex>n</ex> personas q<ex>ue</ex> de lo tal saben <lb break="yes"/>por aq<ex>ue</ex>llos no<ex>n</ex>bres son
+                    conosçidas <lb break="yes"/>porq<ex>ue</ex> aq<ex>ue</ex>l
+                    es su propio no<ex>n</ex>bre. <lb break="yes"/><g ref="#calderon1"/> Suelense las armas y es com<lb break="no"/>un rregla de blasonar por ped<lb break="no"/>rerya y destos dos metales y <lb break="yes"/>çinco
+                    colores son estas las piedras: <lb break="yes"/><g ref="#calderon1"/> por el oro la topaçia por la <lb break="yes"/>plata el aljofar o perla por el <lb break="yes"/>azul el çafyro por las golas q<ex>ue</ex>
+                    <lb break="yes"/>es lo colorado el rruby por el sy<lb break="no"/>noble q<ex>ue</ex> es lo verde esmeralda <pb n="10v"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> por la sabla q<ex>ue</ex> es lo negro
+                        dia<lb break="no"/>mante por lo purpuro q<ex>ue</ex> es
+                    lo <lb break="yes"/>morado pone<ex>n</ex> vna piedra
+                        q<ex>ue</ex> se lla<lb break="no"/>ma amatista. <g ref="#calderon1"/> E avn suelen los <lb break="yes"/>reys darmas y aq<ex>ue</ex>llos q<ex>ue</ex>n esta çi<lb break="no"/>ençia o harte se entremete<ex>n</ex>
+                        blaso<lb break="no"/>nar las armas por los
+                        eleme<ex>n</ex>tos <lb break="yes"/><g ref="#calderon1"/> tomando el azul por el ayre <lb break="yes"/>y las gulas
+                    por el huego y el sy<lb break="no"/>noble por el agua y por
+                    la sabla <lb break="yes"/>la t<ex>ie</ex>rra. <g ref="#calderon1"/> Los metales no los a<lb break="no"/>propia<ex>n</ex> los eleme<ex>n</ex>tos pero sy <lb break="yes"/>apropiar ovyesen apropiary<lb break="no"/>an el oro al huego por el ençendi<lb break="no"/>mj<ex>ento</ex> q<ex>ue</ex> tyene <g ref="#calderon1"/> &amp; la plata al agua <lb break="yes"/>por la clarydad
+                    suya y lo mora<lb break="no"/>do apropiarlo al natural suyo
+                        <lb break="yes"/>q<ex>ue</ex> es el huego. <g ref="#calderon1"/> &amp; las piedras <lb break="yes"/>q<ex>ue</ex> syrue<ex>n</ex> en el armerya son
+                        aq<ex>ue</ex>llas <lb break="yes"/>q<ex>ue</ex> son de
+                    ylustrar q<ex>ue</ex> haze<ex>n</ex> admjra<lb break="no"/>çion &amp; rreçiben oja o tinta. <g ref="#calderon1"/> E
+                    las <lb break="yes"/>q<ex>ue</ex> la hoja rreçiben son estas
+                    çinco es <lb break="yes"/>a saber rruby çafir y la esmer<lb break="no"/>alda &amp; amatista y la topaçia:
+                        q<ex>ue</ex>l <fw type="réclame">diama<ex>n</ex>te</fw>
+                    <pb n="11r"/>
+                    <cb type="single-column"/><lb break="yes"/>diama<ex>n</ex>te
+                    reçibe tynta. <g ref="#calderon1"/> La per<lb break="no"/>la
+                    y el aljofar de sy mesmo re<lb break="no"/>çibe y lustror.
+                        <g ref="#calderon1"/> Como dicho es <lb break="yes"/>vengo al departimj<ex>ento</ex> de los escu<lb break="no"/>dos porq<ex>ue</ex> sera neçesaryo en el <lb break="yes"/>escrevyr de las armas de los ly<lb break="no"/>najes aver
+                    de devysar en q<ex>ue</ex> form<ex>a</ex>
+                    <lb break="yes"/>son partidos los escudos. <g ref="#calderon1"/> E por<lb break="no"/>q<ex>ue</ex> los
+                        q<ex>ue</ex> vyere<ex>n</ex> aq<ex>ue</ex>llas mudanças
+                        <lb break="yes"/>de los escudos sepa<ex>n</ex> como son
+                        par<lb break="no"/>tidos y porq<ex>ue</ex> mejor se
+                    puedan co<lb break="no"/>noçer <g ref="#calderon1"/>
+                        pe<ex>n</ex>se de los poner aq<ex>u</ex><hi rend="superscript">i</hi> segun <lb break="yes"/>veras:
+                        <cb type="triple-column"/><lb break="yes"/>Quartel <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>partido e<ex>n</ex> pal <lb break="yes"/><figure type="diagramme"/>
+                    <cb type="triple-column"/><lb break="yes"/>Quartel <lb break="yes"/>partido e<ex>n</ex> pal <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>partido e<ex>n</ex>
+                    <lb break="yes"/>pal el p<ex>r</ex><hi rend="superscript">i</hi>mer q<ex>u</ex><hi rend="superscript">a</hi>rtel
+                        <lb break="yes"/><figure type="diagramme"/>
+                    <cb type="triple-column"/><lb break="yes"/>partido <lb break="yes"/>en va<ex>n</ex>da <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>partido <lb break="yes"/>en faysa <lb break="yes"/><figure type="diagramme"/>
+                    <pb n="11v"/>
+                    <cb type="triple-column"/><lb break="yes"/>cabeça en faysa
+                        <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/><del hand="#self">tres</del> en paly<lb break="no"/>ent <del hand="#self">y dos en faysa</del>
+                    <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>tres en pal <lb break="yes"/>y dos en faysa
+                        <lb break="yes"/><figure type="diagramme"/>
+                    <cb type="triple-column"/><lb break="yes"/>ma<ex>n</ex>tel
+                        <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>en me<ex>n</ex>gua<ex>n</ex>te <lb break="yes"/>luna en <lb break="yes"/><del hand="#self">creçiente</del>
+                    <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>sebtor <lb break="yes"/>aspe <lb break="yes"/><figure type="diagramme"/>
+                    <cb type="triple-column"/><lb break="yes"/>fange <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>Ante q<ex>u</ex><hi rend="superscript">i</hi>ere <lb break="yes"/>dezir en<lb break="no"/>xerydo <lb break="yes"/><figure type="diagramme"/>
+                    <lb break="yes"/>luna en <lb break="yes"/>creçiente <lb break="yes"/><figure type="diagramme"/>
+                    <cb type="single-column"/><lb break="yes"/><hi rend="initiale" n="3">O</hi>tras muchas maneras <lb break="yes"/>ay descudos departidos <lb break="yes"/>en
+                    diuersas formas los <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>les dexo agora por
+                        q<ex>u</ex><hi rend="superscript">a</hi>nto lo sena<lb break="no"/>lado asaz cunple. <g ref="#calderon1"/>
+                    &amp; eso mysmo <lb break="yes"/>me pareçe ser cosa sobrada
+                    por q<ex>u</ex><hi rend="superscript">a</hi>n<lb break="no"/>to en el proçeder de my escrytura <fw type="réclame">dire</fw>
+                    <pb n="12r"/>
+                    <cb type="single-column"/><lb break="yes"/>dire en cada
+                    blason de armas en <lb break="yes"/>la man<ex>er</ex>a
+                        q<ex>ue</ex> se pinta <g ref="#calderon1"/> por
+                        q<ex>ue</ex> aq<ex>ue</ex>l q<ex>ue</ex>
+                    <lb break="yes"/>q<ex>u</ex><hi rend="superscript">i</hi>era
+                    por ally lo podra conoçer. Ma<lb break="no"/>yorme<ex>n</ex>te q<ex>ue</ex> serya jnvtil afan pues <lb break="yes"/>q<ex>ue</ex> las armas q<ex>ue</ex> presumo
+                    descrevyr <lb break="yes"/>todos los mas de los q<ex>ue</ex>
+                    lo presente <lb break="yes"/>vyere<ex>n</ex> las
+                        conoçera<ex>n</ex> por no ser age<lb break="no"/>nas de
+                        n<ex>uest</ex>ro rreyno y casy a todos <lb break="yes"/>son famjliares y no ynotas. <g ref="#calderon1"/> Pe<lb break="no"/>ro q<ex>u</ex><hi rend="superscript">i</hi>ero dezir como nel blasonar <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>lq<ex>u</ex><hi rend="superscript">i</hi>era cosa
+                    rredonda sy fuere de <lb break="yes"/>metal se llama
+                        besan<ex>a</ex>s q<ex>ue</ex> quiere de<lb break="no"/>zir moneda <g ref="#calderon1"/> &amp; sy fuere de color
+                        <lb break="yes"/>son rroeles. Y mas toda vanda ha <lb break="yes"/>destar de rreves la pu<ex>n</ex>ta
+                        esq<ex>u</ex><hi rend="superscript">i</hi>erda <lb break="yes"/>y baxa la otra co<ex>n</ex>tra la parte
+                        dere<lb break="no"/>cha <g ref="#calderon1"/> que sy
+                        otrame<ex>n</ex>te estudie<lb break="no"/>se o serya por
+                    bastardya o porq<ex>ue</ex> la <lb break="yes"/>aya tomado
+                    por cryança o por y<lb break="no"/>erro del pintor. <g ref="#calderon1"/> E heso mesmo <lb break="yes"/>las
+                    armas q<ex>ue</ex> son byuas han destar <lb break="yes"/>lo
+                    mas feroçe q<ex>ue</ex> puedan asy como <lb break="yes"/>el
+                        leo<ex>n</ex> rranpante y el lobo andan<lb break="no"/>te y la boca abyerta y el çieruo la <lb break="yes"/>cabeça levantada y las aves las <pb n="12v"/>
+                    <cb type="single-column"/><lb break="yes"/>alas abyertas y
+                    los cuellos altos. <lb break="yes"/><g ref="#calderon1"/> Es
+                    vna rregla en el blason de las <lb break="yes"/>armas
+                        q<ex>ue</ex> dize q<ex>ue</ex> color sobre color no <lb break="yes"/>se deue poner nj<ex>n</ex> metal sobre
+                    metal <lb break="yes"/>nj<ex>n</ex> avn las tales no se
+                        deue<ex>n</ex> llamar <lb break="yes"/>armas mas senales
+                        avnq<ex>ue</ex> en algu<lb break="no"/>nos lugares esta
+                    rregla no es gu<lb break="no"/>ardada. <g ref="#calderon1"/>
+                    Es de notar q<ex>ue</ex> en Alema<lb break="no"/>na y en
+                    Françia se guarda mucho <lb break="yes"/>todas las
+                    çirymonjas de las armas <lb break="yes"/><g ref="#calderon1"/> ca do ay sen<ex>n</ex>oryo de djnjdad <lb break="yes"/>o
+                    de mayoradgo nj<ex>n</ex>guno de los hi<lb break="no"/>jos
+                    del sen<ex>n</ex>or trae las armas derechas <lb break="yes"/>saluo el q<ex>ue</ex> hereda el sen<ex>n</ex>oryo o ma<lb break="no"/>yoradgo. <g ref="#calderon1"/> Que los otros
+                        her<lb break="no"/>manos puesto q<ex>ue</ex>
+                        tome<ex>n</ex> las armas <lb break="yes"/>pone<ex>n</ex>
+                    en ellas algunas difere<ex>n</ex>çias <lb break="yes"/>e
+                        buelue<ex>n</ex>las co<ex>n</ex> las de las madres. <lb break="yes"/></p>
+            </div>
+            <div type="prologue" n="pr">
+                <head><hi rend="rubrique">Preanbolo segundo.</hi>
+                </head>
+                <p><lb break="yes"/><hi rend="initiale" n="3">P</hi>ues
+                        q<ex>ue</ex> avemos notado la <lb break="yes"/>man<ex>er</ex>a suso escryta es byen <lb break="yes"/>q<ex>ue</ex> sepamos q<ex>u</ex><hi rend="superscript">a</hi>l aya seydo el <lb break="yes"/>p<ex>r</ex><hi rend="superscript">i</hi>mero q<ex>ue</ex> aya traydo
+                    armas en es<lb break="no"/>cudo o en vandera o por
+                        q<ex>ue</ex> vya <lb break="yes"/>fue hallada la tal
+                    ynvençion. <g ref="#calderon1"/> La <fw type="réclame">causa</fw>
+                    <pb n="13r"/>
+                    <cb type="single-column"/><lb break="yes"/>causa segund
+                    escryuen algun<lb break="no"/>os autores fue asy: <g ref="#calderon1"/> que Satur<lb break="no"/>no rrey de
+                    Creta caso co<ex>n</ex> Apes hija <lb break="yes"/>del rey
+                    Baryano el q<ex>u</ex><hi rend="superscript">a</hi>l Saturno
+                        <lb break="yes"/>por su magica ovo sabjdurya <lb break="yes"/>q<ex>ue</ex> avya de moryr o ser desterrado
+                        <lb break="yes"/>por vn hijo suyo. <g ref="#calderon1"/>
+                    Pensando <lb break="yes"/>de asegurar su vyda syendo la <lb break="yes"/>rreyna çerca del primero parto <lb break="yes"/>el fyngyo desygual tristeza de <lb break="yes"/><del hand="#self">cuydo</del> cuyo dolor la
+                    muger apa<lb break="no"/>syonada le pregu<ex>n</ex>ta la fyn
+                    de <lb break="yes"/>su co<ex>n</ex>goxa <g ref="#calderon1"/> a cuyas preçes casy <lb break="yes"/>mostrandose forçado
+                    dixo: <g ref="#calderon1"/> sa<lb break="no"/>bras
+                        q<ex>ue</ex> los dioses me han çertify<lb break="no"/>cado q<ex>ue</ex> no aya de ser el mas pode<lb break="no"/>roso rrey de los byvye<ex>n</ex>tes y ave<lb break="no"/>remos vn hijo el q<ex>u</ex><hi rend="superscript">a</hi>l
+                    senoreara <lb break="yes"/>las q<ex>u</ex><hi rend="superscript">a</hi>tro partes del mundo <g ref="#calderon1"/> pe<lb break="no"/>ro q<ex>u</ex><hi rend="superscript">i</hi>eren los dioses q<ex>ue</ex>
+                    los primeros <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>tro partos tuyos sean
+                        sacrify<lb break="no"/>cados <g ref="#calderon1"/> el
+                        p<ex>r</ex><hi rend="superscript">i</hi>mero al huego y
+                        <lb break="yes"/>el segundo al ayre y el terçero al <lb break="yes"/>agua y el q<ex>u</ex><hi rend="superscript">a</hi>rto a la t<ex>ie</ex>rra. <g ref="#calderon1"/> E
+                    de a<lb break="no"/>lly adelante asaz de hijos averemos <pb n="13v"/>
+                    <cb type="single-column"/><lb break="yes"/>por do ynfinitas
+                        ge<ex>n</ex>tes se<lb break="no"/>ran gozosos. <g ref="#calderon1"/> E yo pungido <lb break="yes"/>de
+                    paternal sentimj<ex>ento</ex> vyendo <lb break="yes"/>no
+                    poder co<ex>n</ex>tradezir los diui<lb break="no"/>nos
+                        ma<ex>n</ex>damje<ex>n</ex>tos soy asy afligy<lb break="no"/>do. <g ref="#calderon1"/> La rreyna como
+                        q<ex>u</ex><hi rend="superscript">i</hi>era co<lb break="no"/>mo madre creyendo la encubyer<lb break="no"/>ta maldad le dixo q<ex>ue</ex> no se dolye<lb break="no"/>se q<ex>ue</ex> ella era co<ex>n</ex>tenta de la deyfi<lb break="no"/>ca voluntad. <g ref="#calderon1"/> &amp; en
+                    efecto el p<ex>r</ex><hi rend="superscript">i</hi>me<lb break="no"/>ro sacrifico al ayre despeñando<lb break="no"/>lo de vna altura y este dize ser <lb break="yes"/>Heolo dios de los ayres. <g ref="#calderon1"/> &amp; vy<lb break="no"/>njendo el
+                    segundo naçido anego<lb break="no"/>lo en la mar
+                        q<ex>ue</ex> es el segundo elem<lb break="no"/>ento y
+                    este dize ser Neptuno di<lb break="no"/>os de las aguas. <g ref="#calderon1"/> Syendo el ter<lb break="no"/>çero
+                    venjdo al mu<ex>n</ex>do fue ofreçido <lb break="yes"/>a
+                    muerte al terçero eleme<ex>n</ex>to sepul<lb break="no"/>tandolo byuo so la t<ex>ie</ex>rra <g ref="#calderon1"/>
+                    el q<ex>u</ex><hi rend="superscript">a</hi>l di<lb break="no"/>zen q<ex>ue</ex> sea Pluto dios de los
+                        ynfier<lb break="no"/>nos. <g ref="#calderon1"/> Venjdo
+                    el q<ex>u</ex><hi rend="superscript">a</hi>rto parto de <lb break="yes"/>la rreyna ella fue muy dolorosa <lb break="yes"/>dolyendose de tan gra<ex>n</ex>de mal de
+                        <fw type="réclame">aver</fw>
+                    <pb n="14r"/>
+                    <cb type="single-column"/><lb break="yes"/>aver de perder
+                    sus hijos. <g ref="#calderon1"/> E <lb break="yes"/>acordo
+                        secretame<ex>n</ex>te de mandar <lb break="yes"/>hazer
+                    vna ymage<ex>n</ex> de cryatura <lb break="yes"/>de
+                    alabrastro y avyendo escondi<lb break="no"/>da habla
+                        co<ex>n</ex> la partera y co<ex>n</ex> su fyel <lb break="yes"/>escudero q<ex>ue</ex> al t<ex>ien</ex>po
+                    del parto toma<lb break="no"/>sen lo q<ex>ue</ex> paryese y
+                        hurtibleme<ex>n</ex>te <lb break="yes"/>el escudero lo
+                    leuase donde cryar <lb break="yes"/>se pudiese <g ref="#calderon1"/> &amp; la ymage<ex>n</ex> de pie<lb break="no"/>dra fuese puesta en lugar daq<ex>ue</ex>l
+                        <lb break="yes"/>lo q<ex>u</ex><hi rend="superscript">a</hi>l amaestradame<ex>n</ex>te fue he<lb break="no"/>cho. <g ref="#calderon1"/> Como el rrey syenpre en <lb break="yes"/>aq<ex>ue</ex>llos t<ex>ien</ex>pos era
+                    çerca de ally lue<lb break="no"/>go vyno en demanda de lo
+                        q<ex>ue</ex> era <lb break="yes"/>nacido al
+                        q<ex>u</ex><hi rend="superscript">a</hi>l
+                        mostraro<ex>n</ex> la ymage<ex>n</ex>
+                    <lb break="yes"/>de alabrastro toda tinta en sangre <lb break="yes"/><g ref="#calderon1"/> en cuyo
+                        mostramje<ex>n</ex>to la rreyna <lb break="yes"/>fingyendo gra<ex>n</ex>d llanto dezia q<ex>ue</ex>
+                    <lb break="yes"/>por el pecado de la muerte de los <lb break="yes"/>otros hijos los dioses le causaro<ex>n</ex>
+                    <lb break="yes"/>paryr aq<ex>ue</ex>lla fygura jnsensyble
+                        <lb break="yes"/><g ref="#calderon1"/> lo q<ex>u</ex><hi rend="superscript">a</hi>l como fuesen gentes de po<lb break="no"/>ca fe el no dudo dello. <g ref="#calderon1"/> &amp; el yn<lb break="no"/>fante <pb n="14v"/>
+                    <cb type="single-column"/><lb break="yes"/>criado
+                        escondidame<ex>n</ex>te y sygiendo <lb break="yes"/>el
+                    curso de su planeta q<ex>ue</ex> era sen<ex>n</ex>ore<lb break="no"/>ar grandes provinçias y sabyendo <lb break="yes"/>de quales padres proçedia y co<lb break="no"/>mo sus hermanos syendo yncul<lb break="no"/>pables tan cruelme<ex>n</ex>te muryeran <lb break="yes"/>allego a sy gra<ex>n</ex>d suma de gentes. <lb break="yes"/><g ref="#calderon1"/> El padre Saturno como lo sso<lb break="no"/>piese conoçiendo el engan<ex>n</ex>o
+                        ma<ex>n</ex>do <lb break="yes"/>a la madre de
+                        aq<ex>ue</ex>l q<ex>ue</ex> Joue se llama<lb break="no"/>va q<ex>ue</ex> fuese a el y lo traxese a su ca<lb break="no"/>sa <g ref="#calderon1"/> &amp;
+                    aq<ex>ue</ex>l yendo no solo le rro<lb break="no"/>go
+                        q<ex>ue</ex> fuese mas le amonesto q<ex>ue</ex>
+                    <lb break="yes"/>se guardase del ayrado padre çer<lb break="no"/>tificandole su muerte ser çerca<lb break="no"/>na en su vysta. <g ref="#calderon1"/> El
+                    temerosso <lb break="yes"/>de la tal nueva allego mas
+                        ge<ex>n</ex>te <lb break="yes"/>y sabydo por el padre su
+                        rrebelyo<ex>n</ex>
+                    <lb break="yes"/>pensando co<ex>m</ex>plir su voluntad
+                        cre<lb break="no"/>yendo aq<ex>ue</ex>llo ser su salud y
+                    fuele <lb break="yes"/>al co<ex>n</ex>tra y pusose en hueste
+                    con <lb break="yes"/>mucha gente do el hijo por
+                        co<ex>n</ex><lb break="no"/>sygiente vyene a la batalla
+                        <fw type="réclame">y al t<ex>ien</ex>po</fw>
+                    <pb n="15r"/>
+                    <cb type="single-column"/><lb break="yes"/>y al
+                        t<ex>ien</ex>po q<ex>ue</ex> las huestes fuero<ex>n</ex>
+                        çer<lb break="no"/>ca vnas dotras <g ref="#calderon1"/>
+                    Joue q<ex>ue</ex> Jupiter <lb break="yes"/>despues se llamo
+                    dixo q<ex>ue</ex>l no yva co<ex>n</ex><lb break="no"/>tra el
+                    rrey su padre saluo en venga<ex>n</ex><lb break="no"/>ça de
+                    la sangre de sus hermanos <lb break="yes"/><g ref="#calderon1"/> en sen<ex>n</ex>al de lo
+                        q<ex>u</ex><hi rend="superscript">a</hi>l hizo
+                    sacrefiçio <lb break="yes"/>de vn carnero en cuya sangre
+                        ba<lb break="no"/>no vna tela blanca de lyno y pues<lb break="no"/>ta en vna asta hizo q<ex>ue</ex> toda la
+                        hu<lb break="no"/>este sygujese aq<ex>ue</ex>lla. <g ref="#calderon1"/> Donde almj<lb break="no"/>na<ex>n</ex>do en somo de la lança y tela se <lb break="yes"/>asento vn agyla lo q<ex>u</ex><hi rend="superscript">a</hi>l toda la hues<lb break="no"/>te ovo por sen<ex>n</ex>al de vytorya. <g ref="#calderon1"/> Vy<lb break="no"/>njendo a la batalla en
+                        rro<ex>n</ex>pimje<ex>n</ex><lb break="no"/>to Jupiter
+                    fue vençedor y Saturno <lb break="yes"/>su padre vençido. <g ref="#calderon1"/> Donde de a<lb break="no"/>lly
+                    adelante Jupiter traxo por ar<lb break="no"/>mas
+                        vn<ex>a</ex> agila negra en canpo <lb break="yes"/>de
+                    oro. <g ref="#calderon1"/> &amp; asy mesmo el rroma<lb break="no"/>no ynperyo traya las tales ar<lb break="no"/>mas y dende ally todos los rreys <lb break="yes"/>y los
+                        sen<ex>n</ex>ores tomaro<ex>n</ex> armas sseg<lb break="no"/>und les plugo. <g ref="#calderon1"/>
+                        Avnq<ex>ue</ex> otros dize<ex>n</ex>
+                    <pb n="15v"/>
+                    <cb type="single-column"/><lb break="yes"/>q<ex>ue</ex>l
+                        gra<ex>n</ex>d Alixandre fue el p<ex>r</ex><hi rend="superscript">i</hi>mero <lb break="yes"/>q<ex>ue</ex> a los nobles de su hueste dyo a ca<lb break="no"/>da vno armas q<ex>ue</ex> trayesen por do
+                        <lb break="yes"/>fuesen conoçidos. <g ref="#calderon1"/>
+                    Como q<ex>u</ex><hi rend="superscript">i</hi>era <lb break="yes"/>q<ex>ue</ex> este caso de Jupiter Mosen
+                    Diego <lb break="yes"/>de Ualera lo escryue de otra
+                        man<ex>er</ex>a <lb break="yes"/>en vn tratado
+                        q<ex>ue</ex> hizo al rey don Alon<lb break="no"/>so de
+                    Portogal <g ref="#calderon1"/> diziendo q<ex>ue</ex> Ju<lb break="no"/>piter sabyendo de la hermosura <lb break="yes"/>y gentileza de Ganimedes hijo de <lb break="yes"/>Trous rrey de Troya q<ex>ue</ex> ge lo
+                    enbyo <lb break="yes"/>a dema<ex>n</ex>dar el q<ex>u</ex><hi rend="superscript">a</hi>l negando su dema<ex>n</ex><lb break="no"/>da vyno en hueste contra el do aca<lb break="no"/>eçio el agila asentarse sobre la sse<lb break="no"/>n<ex>n</ex>a q<ex>ue</ex> levaua. <g ref="#calderon1"/> Leomarte y otros <lb break="yes"/>autores lo cue<ex>n</ex>ta<ex>n</ex> de otra
+                        man<ex>er</ex>a &amp; <lb break="yes"/>yo por evytar
+                        co<ex>n</ex>tienda pense de <lb break="yes"/>escrevyr lo
+                    vno y lo otro. <g ref="#calderon1"/> &amp; pues<lb break="no"/>to q<ex>ue</ex> cada vno lo noto de su forma
+                    lo vno <lb break="yes"/>y lo otro todo sastifaze al
+                        proposy<lb break="no"/>to el q<ex>u</ex><hi rend="superscript">a</hi>l se escryue asy por Leomarte.
+                        <lb break="yes"/><g ref="#calderon1"/> Menbrot
+                        aq<ex>ue</ex>l q<ex>ue</ex> hizo la torre en <lb break="yes"/>Babylonja ovo vn hijo q<ex>ue</ex> dixeron
+                        <fw type="réclame">Bello</fw>
+                    <pb n="16r"/>
+                    <cb type="single-column"/><lb break="yes"/>Bello
+                        q<ex>ue</ex> caso co<ex>n</ex> Semeramjs y este <lb break="yes"/>ovo della vn hijo q<ex>ue</ex>
+                        dixero<ex>n</ex> Njno <lb break="yes"/><g ref="#calderon1"/> el q<ex>u</ex><hi rend="superscript">a</hi>l despues de la muerte de <lb break="yes"/>su
+                    padre Bello se caso co<ex>n</ex> su madre <lb break="yes"/>Semeramys. <g ref="#calderon1"/> E este fue el
+                        p<ex>r</ex><hi rend="superscript">i</hi>m<lb break="no"/>ero q<ex>ue</ex> hizo ydolo y lo hizo ado<lb break="no"/>rar a todos sus suditos. <g ref="#calderon1"/> E este <lb break="yes"/>co<ex>n</ex>q<ex>u</ex><hi rend="superscript">i</hi>sto a Creta &amp; en ella moro
+                    el <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>l ovo en su madre vn hijo &amp; vn<ex>a</ex>
+                    <lb break="yes"/>hija: <g ref="#calderon1"/> al hijo
+                        dixero<ex>n</ex> Cosue y a la <lb break="yes"/>hija
+                    Juno. <g ref="#calderon1"/> E este Bello senamo<lb break="no"/>ro duna donzella y a la rreyn<ex>a</ex>
+                    <lb break="yes"/>y madre y muger y avn al hijo <lb break="yes"/>desterro del rreyno de Creta. <g ref="#calderon1"/> &amp; <lb break="yes"/>como el rrey
+                    fuese desamado de los <lb break="yes"/>suyos el hijo ayunto
+                    muchas ge<ex>n</ex><lb break="no"/>tes y peleo co<ex>n</ex>
+                    su padre y el rrey <lb break="yes"/>fue vençido y huyo en
+                    Ytalya <lb break="yes"/>&amp; Joue tomo toda la casa de su
+                        pa<lb break="no"/>dre y caso co<ex>n</ex> su hermana
+                    Juno <lb break="yes"/>y a este dixero<ex>n</ex> despues
+                    Jupiter <lb break="yes"/>el q<ex>u</ex><hi rend="superscript">a</hi>l fue el p<ex>r</ex><hi rend="superscript">i</hi>mero q<ex>ue</ex> hizo armas
+                        <lb break="yes"/>p<ex>ar</ex>a pelear. <g ref="#calderon1"/> Asy q<ex>ue</ex> ya es vysto de <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>ntas formas se escryve este casso. <pb n="16v"/>
+                    <cb type="single-column"/><lb break="yes"/><g ref="#calderon1"/> Pero como q<ex>u</ex><hi rend="superscript">i</hi>era q<ex>ue</ex> sea Jupi<lb break="no"/>ter fue el p<ex>r</ex><hi rend="superscript">i</hi>mero q<ex>ue</ex> aq<ex>ue</ex>llas armas <lb break="yes"/>tomo ora sea el caso de vna for<lb break="no"/>ma o de otra. </p>
+            </div>
+            <div type="prologue" n="pr">
+                <head><hi rend="rubrique">Preanbolo terçe-ro.</hi>
+                </head>
+                <p><lb break="yes"/><hi rend="initiale" n="3">T</hi>orna<ex>n</ex>do al my tema <lb break="yes"/>p<ex>ar</ex>a aver de rrecontar de <lb break="yes"/>las armas q<ex>ue</ex> los nobles y <lb break="yes"/>hijosdalgo de Castilla trae<ex>n</ex>
+                    <g ref="#calderon1"/> se<lb break="no"/>ra neçesaryo
+                        q<ex>ue</ex> aya algu<ex>n</ex> funda<lb break="no"/>mj<ex>ento</ex> la obra y por tanto sera<ex>n</ex>
+                        es<lb break="no"/>crytas algunas cosas hazaino<lb break="no"/>sas q<ex>ue</ex> algunos hiziero<ex>n</ex>
+                    al t<ex>ien</ex>po q<ex>ue</ex>
+                    <lb break="yes"/>alcançaron aq<ex>ue</ex>llas armas <g ref="#calderon1"/> por <lb break="yes"/>q<ex>ue</ex> los
+                        q<ex>ue</ex> no saben sepa<ex>n</ex> como fuer<lb break="no"/>on ganadas. <g ref="#calderon1"/> Como
+                        q<ex>u</ex><hi rend="superscript">i</hi>era q<ex>ue</ex>
+                    las <lb break="yes"/>armas vyene<ex>n</ex> por tres
+                        man<ex>er</ex>as: o <lb break="yes"/>por las ganar o
+                        q<ex>ue</ex> le sean dadas <lb break="yes"/>por los
+                        p<ex>r</ex><hi rend="superscript">i</hi>nçipes o
+                        sen<ex>n</ex>ores de aq<ex>ue</ex><lb break="no"/>llas o
+                    tomadas por sy pero no las <lb break="yes"/>agenas hurtando
+                        <g ref="#calderon1"/> como ponj<lb break="no"/>endo las
+                        q<ex>ue</ex> no son suyas en su es<lb break="no"/>cudo
+                    syn ge las dar el sen<ex>n</ex>or de aq<ex>ue</ex><lb break="no"/>llas. <g ref="#calderon1"/> Mas hazer como
+                    algunos <lb break="yes"/>hazen asy como los de Herrera <fw type="réclame">de Madrid</fw>
+                    <pb n="17r"/>
+                    <cb type="single-column"/><lb break="yes"/><choice>
+                        <corr>de</corr>
+                        <sic/>
+                    </choice> Madryd q<ex>ue</ex> trae<ex>n</ex> por armas hu<lb break="no"/>nas herraduras y otros q<ex>ue</ex> se
+                        lla<lb break="no"/>ma<ex>n</ex> de la Puerta vna puerta
+                        <g ref="#calderon1"/> &amp; <lb break="yes"/>los Cotas
+                    de Toledo vn cota y los <lb break="yes"/>Q<ex>u</ex><hi rend="superscript">i</hi>xadas de Huepte vn<ex>a</ex>
+                        q<ex>u</ex><hi rend="superscript">i</hi>xada de <lb break="yes"/>bestia y los de Mula vna mue<lb break="no"/>la de molyno como q<ex>u</ex><hi rend="superscript">i</hi>era q<ex>ue</ex> sson <lb break="yes"/>las armas de
+                    la villa de Molyna; <lb break="yes"/>&amp; asy estos
+                        toma<ex>n</ex> las armas <lb break="yes"/>segu<ex>n</ex>
+                    los rreno<ex>n</ex>bres lo q<ex>u</ex><hi rend="superscript">a</hi>l en algu<lb break="no"/>na man<ex>er</ex>a
+                    pareçe q<ex>ue</ex> aya bue<ex>n</ex> cono<lb break="no"/>cimj<ex>ento</ex> aq<ex>ue</ex>stos <g ref="#calderon1"/> avnq<ex>ue</ex> otros no lo <lb break="yes"/>haze<ex>n</ex> asy saluo tomar apellidos
+                        <lb break="yes"/>y armas no les aq<ex>ue</ex>llo
+                        perteneçien<lb break="no"/>do. <g ref="#calderon1"/> E
+                    esto causa q<ex>ue</ex> ya la nobleza <lb break="yes"/>y
+                    virtud estante corro<ex>n</ex>pida q<ex>ue</ex>
+                        aq<ex>ue</ex>l <lb break="yes"/>q<ex>ue</ex> tyene puede
+                    y haze lo q<ex>ue</ex> le plaze <lb break="yes"/><g ref="#calderon1"/> &amp; los q<ex>ue</ex> deue<ex>n</ex>
+                    rrentar lo semejan<lb break="no"/>te no ay caudal
+                        p<ex>ar</ex>a lo poder rre<lb break="no"/>prehender o sy
+                        tiene<ex>n</ex> no se cura. <lb break="yes"/><g ref="#calderon1"/> El muy noble rrey Don Ioha<ex>n</ex>
+                    el <lb break="yes"/>segundo de loable memorya en es<lb break="no"/>to mucho myraba <g ref="#calderon1"/> ca en
+                    Burgos <lb break="yes"/>ay vn linaje de mercaderes dichos
+                        <lb break="yes"/>los rricos y como vno de aquellos <pb n="17v"/>
+                    <cb type="single-column"/><lb break="yes"/>hizo vna capilla
+                    en sant Fran<lb break="no"/>çisco daq<ex>ue</ex>lla çibdad
+                    donde puso <lb break="yes"/>dos bultos de piedra muy altos
+                        <lb break="yes"/><g ref="#calderon1"/> &amp; en la pared
+                    a su cabeçera hizo <lb break="yes"/>pintar vna
+                    sen<ex>n</ex>a co<ex>n</ex> sus armas y <lb break="yes"/>el
+                    asta de la q<ex>u</ex><hi rend="superscript">a</hi>l vn
+                        leo<ex>n</ex> tenja <g ref="#calderon1"/> &amp; co<lb break="no"/>mo el sen<ex>n</ex>or aq<ex>ue</ex>llo vyese
+                    mandolo <lb break="yes"/>rraher diziendo q<ex>ue</ex>
+                    semejantes on<lb break="no"/>bres no podian tener
+                        sen<ex>n</ex>a de tela <lb break="yes"/>nj<ex>n</ex>
+                    pintada nj<ex>n</ex> le plazia q<ex>ue</ex>l leon <lb break="yes"/>q<ex>ue</ex> es tan noble cosa y syendo sus
+                        <lb break="yes"/>armas semejante onbre lo hizie<lb break="no"/>se su alferez <g ref="#calderon1"/> oy en
+                    dia se pare<lb break="no"/>çe ally la senal do era la sena y
+                        leo<ex>n</ex>
+                    <lb break="yes"/>pintado. <g ref="#calderon1"/> E yo dirya
+                        q<ex>ue</ex> aq<ex>ue</ex>llos <lb break="yes"/>de suso
+                    escrytos q<ex>ue</ex> consygue<ex>n</ex> sus arm<lb break="no"/>as co<ex>n</ex> los no<ex>n</ex>bres
+                        q<ex>ue</ex> las tales no<ex>n</ex> de<lb break="no"/>ven ser llamadas armas saluo se<lb break="no"/>nales <g ref="#calderon1"/> que antiguame<ex>n</ex>te
+                        nj<ex>n</ex>gu<lb break="no"/>no podya traer armas en
+                    escudo <lb break="yes"/>sy no hera hijodalgo <g ref="#calderon1"/> &amp; de aq<ex>u</ex><hi rend="superscript">i</hi>
+                    <lb break="yes"/>toma<ex>n</ex> los escuderos este
+                        no<ex>n</ex>bre q<ex>ue</ex> a<lb break="no"/>quel era
+                    llamado escudero q<ex>ue</ex> podia <lb break="yes"/>traer
+                    armas en escudo q<ex>ue</ex> era como <lb break="yes"/>perrogatyva y sen<ex>n</ex>al q<ex>ue</ex> venja de <fw type="réclame">noble</fw>
+                    <pb n="18r"/>
+                    <cb type="single-column"/><lb break="yes"/>noble sangre. <g ref="#calderon1"/> Avn tanbye<ex>n</ex> lla<lb break="no"/>mavan antiguame<ex>n</ex>te escudero <lb break="yes"/>aq<ex>ue</ex>l q<ex>ue</ex> traya el escudo
+                    de su sen<ex>n</ex>or <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>ndo camjnava armado como a<lb break="no"/>gora los pajes trae<ex>n</ex> el elmete y
+                        <lb break="yes"/>la lança <g ref="#calderon1"/> lo
+                        q<ex>u</ex><hi rend="superscript">a</hi>l se prueva por
+                        <lb break="yes"/>la coronja del magno rrey don <lb break="yes"/>Herna<ex>n</ex>do ally do habla de don
+                        Gar<lb break="no"/>çi Perez de Vargas en el çerco de <lb break="yes"/>Sevylla. <g ref="#calderon1"/> &amp; avn en
+                        aq<ex>ue</ex>l t<ex>ien</ex>po avn<lb break="no"/>q<ex>ue</ex> fuese gra<ex>n</ex>d sen<ex>n</ex>or sy
+                    no era arma<lb break="no"/>do cavall<ex>er</ex>o se llamava
+                    escudero y <lb break="yes"/>agora el q<ex>ue</ex> algund
+                    poco alcança ha <lb break="yes"/>por grand mengua
+                        q<ex>ue</ex> le llame es<lb break="no"/>cudero sy no
+                        cavall<ex>er</ex>o no lo syendo <lb break="yes"/>nj<ex>n</ex> avyendo rreçebydo la tal horde<ex>n</ex>
+                    <lb break="yes"/><g ref="#calderon1"/> nin menos sy el rrey
+                    no la rre<lb break="no"/>çibyo no la puede dar ca vn lego
+                        <lb break="yes"/>no puede dar hordenes a vn cle<lb break="no"/>rygo nj<ex>n</ex> tanpoco nj<ex>n</ex>guno
+                        aq<ex>ue</ex>llo q<ex>ue</ex>
+                    <lb break="yes"/>no<ex>n</ex> ha <g ref="#calderon1"/> ca
+                    los antigos rreys y gra<ex>n</ex><lb break="no"/>des
+                        sen<ex>n</ex>ores buscavan los nobles <lb break="yes"/>p<ex>r</ex><hi rend="superscript">i</hi>nçipes
+                        q<ex>ue</ex> les diesen horden de cava<lb break="no"/>llerya <g ref="#calderon1"/> quel rrey don Alonso de <lb break="yes"/>Castilla q<ex>ue</ex> vençio la de las
+                    Navas <pb n="18v"/>
+                    <cb type="single-column"/><lb break="yes"/>y gano la çibdad
+                    de Cue<ex>n</ex>ca vyni<lb break="no"/>eron a el a
+                        q<ex>ue</ex> los armase cavall<ex>er</ex>os <lb break="yes"/>muchos altos om<ex>n</ex>es entre los
+                        q<ex>u</ex><hi rend="superscript">a</hi>les <lb break="yes"/>vyniero<ex>n</ex> estos: el hijo del
+                    enperador <lb break="yes"/>Enrriq<ex>ue</ex> de Rroma <g ref="#calderon1"/> &amp; Baldoyga <lb break="yes"/>enperador de Costantinopla y Rre<lb break="no"/>mon
+                    Folcada co<ex>n</ex>de de Tolosa <g ref="#calderon1"/> &amp;
+                    eso <lb break="yes"/>mysmo Luys co<ex>n</ex>de de
+                        Tarq<ex>u</ex><hi rend="superscript">i</hi>s y el rrey
+                        <lb break="yes"/>don Alonso de Portogal. <g ref="#calderon1"/> Asy q<ex>ue</ex> de<lb break="no"/>xado esto vengo al fyn por q<ex>u</ex><hi rend="superscript">a</hi>nto <lb break="yes"/>es de
+                    saber q<ex>ue</ex> los nobles de Casti<lb break="no"/>lla y
+                    hijosdalgo al t<ex>ien</ex>po de la destr<lb break="no"/>uyçion dEspan<ex>n</ex>a aq<ex>ue</ex>llos q<ex>ue</ex> de
+                    la tr<lb break="no"/>yste batalla del rrey don Rrodrigo <lb break="yes"/>escaparo<ex>n</ex> se huero<ex>n</ex> a las
+                        mo<ex>n</ex>tanas <lb break="yes"/>donde
+                        edificaro<ex>n</ex> casas fuertes p<ex>ar</ex>a <lb break="yes"/>su defendimj<ex>ento</ex>. <g ref="#calderon1"/> E los q<ex>ue</ex> de
+                    aq<ex>ue</ex>llos <lb break="yes"/>deçendiero<ex>n</ex>
+                        tomaro<ex>n</ex> el apellido de <lb break="yes"/>aq<ex>ue</ex>llas casas y solares segund ago<lb break="no"/>ra se llama<ex>n</ex> solares conoçidos. <g ref="#calderon1"/> &amp; <lb break="yes"/>como la
+                        t<ex>ie</ex>rra fuese cobrandose y los <lb break="yes"/>enemjgos perdiendola dellos <lb break="yes"/>abitaron aca
+                    en lo llano pero aq<ex>ue</ex>llos <lb break="yes"/>solares
+                    syenpre los de aq<ex>ue</ex>llos lyna<lb break="no"/>jes los
+                        poseyero<ex>n</ex>. <g ref="#calderon1"/> Algunos dellos
+                        <fw type="réclame">destruyo</fw>
+                    <pb n="19r"/>
+                    <cb type="single-column"/><lb break="yes"/>destruyo el
+                    antiguedad pero to<lb break="no"/>davja q<ex>ue</ex>do el
+                    rrenonbre de sus ape<lb break="no"/>llidos &amp; cada
+                    apellido de aq<ex>ue</ex>llos <lb break="yes"/>tiene sus
+                    armas connoçidas de las <lb break="yes"/>q<ex>u</ex><hi rend="superscript">a</hi>les entiendo aq<ex>u</ex><hi rend="superscript">i</hi> escrevyr. <g ref="#calderon1"/> &amp; a<lb break="no"/>sy mesmo como este rreyno aya <lb break="yes"/>sydo casy todo tornado a ganar <lb break="yes"/>por el espada muchos nobles va<lb break="no"/>rones estrangeros asy griegos <lb break="yes"/>como alemanes françeses yngle<lb break="no"/>ses y de otras naçiones vynjeron <lb break="yes"/>a la
+                        co<ex>n</ex>q<ex>u</ex><hi rend="superscript">i</hi>sta
+                        <g ref="#calderon1"/> e muchos de aq<ex>ue</ex>llos <lb break="yes"/>por la manjfiçençia de los
+                    m<ex>onarc</ex>as <lb break="yes"/>rreys y por la fertinjdad
+                    de la t<ex>ie</ex>rra <lb break="yes"/>q<ex>ue</ex>daro<ex>n</ex> en ella <g ref="#calderon1"/> asy q<ex>ue</ex> de los q<ex>ue</ex> a my <lb break="yes"/>sabydurya son venjdos tratare. <lb break="yes"/></p>
+            </div>
+            </body>
+    </text>
+</TEI>

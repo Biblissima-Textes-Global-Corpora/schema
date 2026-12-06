@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Ἔλεγχος κατὰ τῶν ἀπαιδεύτως χρωμένων τοῖς λόγοις</title>
+            <author>
+               <persName>Theodorus Metochites</persName>
+            </author><editor>Ioannis Polemis</editor><editor>Eleni Kaltsogianni</editor>
+            <respStmt>
+               <orgName>Corpus Liberatum Linguae Graecae</orgName>
+               <resp>
+                  Conversion to XML-TEI of the text layer of a printed critical edition (apparatus criticus, introduction and indices not encoded)
+                  <name resp="#cllg-transformation">Thibault Clérice</name>
+               </resp>
+            </respStmt>
+            <principal>
+               <name>Thibault Clérice</name>
+               <orgName>Inria</orgName>
+            </principal>
+            <funder>
+               <orgName>Agence Nationale de la Recherche</orgName>
+               <orgName>Programme Inria Quadrant</orgName>
+               <note>Ce travail a bénéficié d'une aide de l'État gérée par l'Agence Nationale de la Recherche au titre de France 2030 portant la référence «ANR-24-RRII-0002».</note>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <p>
+               This file has been released by the Corpus Liberatum Linguae Graecae (dir. Thibault Clérice)
+               which added citeStructure information, bibliographical metadata and the edition and physical citation systems.
+            </p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>
+               <author>Theodorus Metochites</author>
+               <title level="m">Theodori Metochitae Orationes</title>
+               <editor role="editor">Ioannis Polemis</editor>
+               <editor role="editor">Eleni Kaltsogianni</editor>
+               <publisher>De Gruyter</publisher>
+               <pubPlace>Berlin/Boston</pubPlace>
+               <date when="2019">2019</date>
+               <series>
+                  <title>Bibliotheca scriptorum Graecorum et Romanorum Teubneriana</title>
+               </series>
+               <idno type="TLG">3191.021</idno>
+               <biblScope unit="page">577-588</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+        <refsDecl n="default">
+          <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='section']" use="@n" unit="section">
+            <citeStructure match=".//dap:self-closing(milestone[@unit='line'])" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+        <refsDecl n="physical">
+          <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='TB'])" use="@n" unit="page">
+            <citeStructure match=".//dap:self-closing(lb)" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Texte du document en grec ancien</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Thibault Clérice" when="2026-11-04">Text layer of the PDF extracted, apparatus criticus dropped, pb/lb (lb recounted per page), word breaks joined, sections as div, line milestones counted per section, manuscript folios (V) as pb.</change>
+      <change who="Thibault Clérice" when="2026-11-05">Leiden sigla encoded: lost / omitted / surplus / deleted text, lacunae, uncertain letters and cruces as supplied, surplus, del, gap, unclear and sic; the signs are removed from the text.</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+<div type="edition">
+<pb ed="TB" n="577"/><head><lb n="1"/>Ἔλεγχος κατὰ τῶν ἀπαιδεύτως χρωμένων τοῖς λόγοις
+</head>
+<div type="section" n="1">
+<p><lb n="2"/><milestone unit="line" n="1"/>Ἔνιοί μοι δοκοῦσι πάνυ τοι δοξοσοφοῦντες· καὶ ἃ μὴ δύναν<lb n="3" break="no"/><milestone unit="line" n="2"/>ται μὴ δ’ ἔχουσιν ἑαυτῶν ποιούμενοι· καὶ τοὺς ἄλλους πειρώμενοι
+<lb n="4"/><milestone unit="line" n="3"/>πείθειν καὶ σοφίζεσθαι περὶ ἑαυτῶν ὡς ἄρα τῶν πολλῶν εἰσιν
+<lb n="5"/><milestone unit="line" n="4"/>ὑπέρτεροι· καὶ γίγαντες τὴν σοφίαν καὶ βαθύπλουτοι τῶν αὐτῆς
+<lb n="6"/><milestone unit="line" n="5"/>ἱερῶν τε καὶ κειμηλίων, κακῶς ἔπειτ’ ἀπαλλάττειν· καὶ μὴ δὲ
+<lb n="7"/><milestone unit="line" n="6"/>τοσοῦτο μόνον ἑαυτοῖς γίνεσθαι χρήσιμοι, ὥστε λανθάνειν οἰκονο<lb n="8" break="no"/><milestone unit="line" n="7"/>μεῖν· ἀλλὰ μεγάλῳ θάρσει καθάπαξ ἐκτρεπόμενοι καὶ ὑβρίζοντες
+<lb n="9"/><milestone unit="line" n="8"/>ἀπρονόητοι τῆς κατ’ αὐτοὺς ἀμαθίας, γέλωτα μὲν μάλιστ’
+<lb n="10"/><milestone unit="line" n="9"/>ὄφλουσι πλατὺν τοῖς νοῦν ἔχουσι· βιάζονται δ’ ὅμως καὶ κινοῦσι
+<lb n="11"/><milestone unit="line" n="10"/>καὶ τοὺς ἐλέγχους ἐφ’ ἑαυτούς. κἂν μέν γε ἦν ὁπῃοῦν χώρα φιλαν<lb n="12" break="no"/><milestone unit="line" n="11"/>θρωπίας πρὸς αὐτοὺς καὶ παρεῖχον ὦτα τοῖς βουλομένοις βοηθεῖν,
+<lb n="13"/><milestone unit="line" n="12"/>σωφρονικῶς ἂν ἐχρῶντο· καὶ τάχα τινὲς τῶν σπουδαίων ἀνθρώ<lb n="14" break="no"/><milestone unit="line" n="13"/>πους ἄνθρωποι τῆς ἀμαθίας οἰκτείροντες, μεταπείθειν ἠξίουν
+<lb n="15"/><milestone unit="line" n="14"/>αὐτοὺς τὰ βέλτιστα· καὶ ὥστε τῶν μὴ προσηκόντων αὐτοῖς ἀπέχε<lb n="16" break="no"/><milestone unit="line" n="15"/>σθαι. νυνί δ’ οὐκ ἔστι πρὸς αὐτοὺς ὁτιοῦν φιλάνθρωπον ἐπιχειρεῖν,
+<lb n="17"/><milestone unit="line" n="16"/>ὡς ἄρα μέχρι παντὸς χρῶνται. καὶ τοίνυν ἐξ ἀνάγκης λείπεται
+<lb n="18"/><milestone unit="line" n="17"/>κατελέγχειν τῆς αὐθαδείας τοὺς ἄνδρας· ἀκαίρῳ τοιαύτῃ δὴ ῥύμῃ
+<lb n="19"/><milestone unit="line" n="18"/>φερομένους, περὶ τὰ σοφίας πράγματα. τάχ’ ἂν, ταῖς ἐπιπλήξεσιν,
+<lb n="20"/><milestone unit="line" n="19"/>ἑαυτῶν ὁπῃοῦν γενόμενοι, ἀμείνους εἶεν τουλοιποῦ· κἂν εἰ μηδὲν
+<lb n="21"/><milestone unit="line" n="20"/>ἄλλο πλέον κτήσαιντο, τοσοῦτο δὴ ξυνορῶντες, ὡς οὐκ ἀγνοοῦνται
+<lb n="22"/><milestone unit="line" n="21"/>τὰ μὴ ὄντα προσποιούμενοι· καὶ πειρώμενοι μὲν ἀπατᾶν τοὺς
+<lb n="23"/><milestone unit="line" n="22"/>πολλοὺς· μάλιστα δ’ ἑαυτοὺς πρώτους ἀπατῶντες.
+</p>
+</div>
+<div type="section" n="2">
+<p><lb n="24"/><milestone unit="line" n="1"/>Πόθεν γὰρ ὑμῖν ἐπῆλθε φαίη τις ἂν, ἀδίδακτον ἢ αὐτοδίδα<lb n="25" break="no"/><milestone unit="line" n="2"/>κτον ὑμῶν αὐτῶν, ἐπιδείκνυσθαι τοσαύτην σοφίαν; οὐ γὰρ ἴσμεν
+<lb n="26"/><milestone unit="line" n="3"/>γε, μήτε μεμαθηκότας ὁτουοῦν τῶν παιδεύειν δυναμένων· μήτε
+<lb n="27"/><milestone unit="line" n="4"/>πλεῖστον δὴ πονοῦντας, ἢ πονήσαντας, ἐπὶ τῇ κτήσει τῆς σοφίας.
+<lb n="28"/><milestone unit="line" n="5"/>οὐκ ἔστι δὲ κτήσασθαι μὴ πονήσαντας· μὴ δὲ προστυχόντας
+<pb ed="TB" n="578"/><lb n="1"/><milestone unit="line" n="6"/>παιδευταῖς· μὴ δὲ μαθεῖν φθάσαντας, ὁτὲ, τῶν καιρῶν ἑλομένους.
+<lb n="2"/><milestone unit="line" n="7"/>ἀλλ’ ὑμεῖς γε μόνον ὡρμηκότες, καὶ πλησθέντες αὐτόθεν πνεύμα<lb n="3" break="no"/><milestone unit="line" n="8"/>τος· καὶ πεφυσσημένοι θράσους ἀσχέτου, τῆς ὑμετέρας ἀμαθίας
+<lb n="4"/><milestone unit="line" n="9"/>οὐκ ἐπιστρέφεσθε, ἀλλ’ αὐτοσχεδιάζετε, ὅσα καὶ ἐκ χρηστηρίων
+<lb n="5"/><milestone unit="line" n="10"/>ἀναδιδόντες καὶ ὀργιάζοντες, ἃ μήποτ’ ἄλλως ἔστιν, ὅτι μὴ πόνου
+<lb n="6"/><milestone unit="line" n="11"/>καὶ ἀσκήσεως ἐπιμελοῦς ἔργα.
+</p>
+</div>
+<div type="section" n="3">
+<p><lb n="7"/><milestone unit="line" n="1"/>Τοιγαροῦν βραχέαττα ῥησείδια τῶν Ἀριστοτέλους· ἢ
+<lb n="8"/><milestone unit="line" n="2"/>Πλάτωνος ἁρπάσαντες περὶ τῶν ὄντων· ἢ περὶ φύσεως· ἢ ὕλης· ἢ
+<lb n="9"/><milestone unit="line" n="3"/>κινήσεως, αὐτόθεν ἐπανίστασθαι τοῖς σοφοῖς ἐκείνοις, ἀκαιρίᾳ
+<lb n="10"/><milestone unit="line" n="4"/>πάσῃ· καὶ ἰταμῶς, ἀξιοῦτε· καὶ <pb ed="V" n="316"/>πάντα κρεῖττον· ἢ κατ’ ἐκείνους
+<lb n="11"/><milestone unit="line" n="5"/>εἰδέναι, τά τ’ ἐόντα· τά τ’ ἐσόμενα· πρό τ’ ἐόντα· καὶ πομπεύετε
+<lb n="12"/><milestone unit="line" n="6"/>κατὰ τῆς ἀγνοίας· καὶ ἀβελτηρίας ἐνίων οὐκ οἶδ’ ὧντινων· οὐδ’
+<lb n="13"/><milestone unit="line" n="7"/>ὅσων· τοῖς πλείστοις ἀμέλει· καὶ ὧν ὁτιοῦν ὄφελος ἐγγελώμενοι·
+<lb n="14"/><milestone unit="line" n="8"/>οἷς ὅτι μέτρι’ ὡς ἔφην δὴ ῥημάτια τῶν σοφῶν ἐκείνων ἀνδρῶν
+<lb n="15"/><milestone unit="line" n="9"/>ἀποσυλήσαντες· καὶ μὴ δὲ ταῦτ’ ἐν τῷ καθεστῶτι τῆς διανοίας
+<lb n="16"/><milestone unit="line" n="10"/>πήξαντες· ἀλλ’ ὥσπερ ἐν ἀγγείῳ δή τινι κενῷ περιδινούμενα
+<lb n="17"/><milestone unit="line" n="11"/>φέροντες καὶ πλανώμενα παντάπασιν ἀνιδρύτως, ἔπειτα τὸ πᾶν
+<lb n="18"/><milestone unit="line" n="12"/>ἔχειν τῆς κατὰ τῶν ὄντων γνώσεως, ἑαυτοὺς τὲ πείθετε· καὶ τοὺς
+<lb n="19"/><milestone unit="line" n="13"/>ἄλλους πείθειν πειρᾶσθε. καὶ τὰ ἐκείνων τῶν ἀνδρῶν λαμβάνοντες
+<lb n="20"/><milestone unit="line" n="14"/>καὶ λαμπρυνόμενοι τοῖς ἐκείνων ἃ καταθλᾶτε καὶ σπαράττετε· ἢ
+<lb n="21"/><milestone unit="line" n="15"/>μᾶλλον ἐρεῖν ἄλλ’ ἄλλοις συγκολλᾶτε φαύλως ἀκαιρίᾳ πάσῃ,
+<lb n="22"/><milestone unit="line" n="16"/>παλαίειν λοιπὸν κατ’ αὐτῶν ἐπιχειρεῖτε· καὶ τὴν νικῶσαν ἑαυτοῖς
+<lb n="23"/><milestone unit="line" n="17"/>ψηφίζεσθε· ἀγνοοῦντες τοῖς ἀκροωμένοις καταμωκώμενοι· καὶ
+<lb n="24"/><milestone unit="line" n="18"/>ἀσελγαίνοντες ὑπ’ ἐσχάτης ἀμαθίας, ἥδιστα ὑμῖν αὐτοῖς· καὶ διὰ
+<lb n="25"/><milestone unit="line" n="19"/>τὴν ἀσχήμονα βακχείαν, πάσης ἀηδίας τοὺς προστυγχάνοντας
+<lb n="26"/><milestone unit="line" n="20"/>πληροῦντες. καὶ μέγα ὄντως ὅστις ὁρῶν καὶ ἀκούων αὐτόθεν οὐ
+<lb n="27"/><milestone unit="line" n="21"/>ναυτιᾷ.
+</p>
+</div>
+<div type="section" n="4">
+<p><lb n="28"/><milestone unit="line" n="1"/>Ἀλλ’ ἡμεῖς γε ὦ βέλτιστοι καὶ ἄνδρες ἥρωες ὑμεῖς, ὀλίγους
+<lb n="29"/><milestone unit="line" n="2"/>ὥς γε φαίητ’ ἂν, ἡμᾶς αὐτοὺς εἰδότες, καὶ σωφρονεῖν δυνάμενοι,
+<lb n="30"/><milestone unit="line" n="3"/>μέγα τιθέμεθα τὰ περὶ τὴν φιλοσοφίαν σπουδάσματα τῶν ἀνδρῶν
+<pb ed="TB" n="579"/><lb n="1"/><milestone unit="line" n="4"/>ἐκείνων, εἰς τὸ ἀκριβέστατον ἀσκῆσαι· αὐτοί τε ἀκροαταὶ περὶ
+<lb n="2"/><milestone unit="line" n="5"/>αὐτῶν διδασκόντων ἄλλων γενόμενοι καὶ αὐτοὶ πλεῖστον δὴ
+<lb n="3"/><milestone unit="line" n="6"/>φιλοπονήσαντες τῇ πρὸς αὐτὰ μελέτῃ, ὥστε καὶ θαρρεῖν ἀμέλει
+<lb n="4"/><milestone unit="line" n="7"/>βοηθεῖν οἷοι τ’ εἶναι πρὸς τὴν αὐτῶν κατάληψιν ἄλλοις τῶν
+<lb n="5"/><milestone unit="line" n="8"/>ἐλλογίμων· καὶ περὶ φιλοσοφίαν σπουδαζόντων· τὴν μὲν περίνοιαν
+<lb n="6"/><milestone unit="line" n="9"/>τῶν σοφῶν ἐκείνων ἀνδρῶν ἐν τῇ τῶν ὄντων θεωρίᾳ καὶ ζητήσει
+<lb n="7"/><milestone unit="line" n="10"/>καὶ βασάνῳ τῆς φύσεως καὶ τῶν τῆς φύσεως εὖ μάλ’ ἀξιοῦντες
+<lb n="8"/><milestone unit="line" n="11"/>θαυμάζειν· οὐκ ὀλίγα δὲ τῶν δογμάτων εὐεκτούσῃ προλήψει τῆς
+<lb n="9"/><milestone unit="line" n="12"/>καθ’ ἡμᾶς χριστιανικῆς θεοσεβείας ἀποτρεπόμενοι καὶ μυσαττό<lb n="10" break="no"/><milestone unit="line" n="13"/>μενοι ταῖς ἀληθείαις ἐναντίως ἔχοντα. οὐκ ὠθοῦμεν δ’ αὐτοὺς
+<lb n="11"/><milestone unit="line" n="14"/>ἀσχημόνως· οὐδ’ ἐπὶ κόρρης ῥαπίζομεν· οὐδὲ περιφέρομεν ὡς
+<lb n="12"/><milestone unit="line" n="15"/>Ἀρχιλόχου πιθήκους κατὰ τὸν λόγον· ὡς ἄρ’ ὑμεῖς οἱ πάντα
+<lb n="13"/><milestone unit="line" n="16"/>γενναῖοι· καὶ πάντων τῶν ἀπ’ αἰῶνος ὑπέρτεροι τῇ πλάνῃ τῆς
+<lb n="14"/><milestone unit="line" n="17"/>ἀμαθίας. οἵ γε τοσούτῳ δὴ πόρρω τοῦ κατεπιχειρεῖν ἐκείνων ἐστὲ
+<lb n="15"/><milestone unit="line" n="18"/>ὥστε καὶ πολλοῦ γε ὑμῖν δεῖ, πρὸς τὸ πάντα τὰ ἐκείνων εἰδέναι.
+<lb n="16"/><milestone unit="line" n="19"/>καὶ ὡς τοῦθ’ οὕτως ἔχει· καὶ ἀκριβῶς εἰδότες φαμὲν ὃ φαμὲν, εὖ
+<lb n="17"/><milestone unit="line" n="20"/>μάλ’ ὑμῖν συντιθέμεθα· καὶ παρρησί’ ἐν πολλοῖς ἐπόπταις καὶ
+<lb n="18"/><milestone unit="line" n="21"/>μάρτυσιν, ὡς εἰ ἄρ’ ἀκριβῶς εἰδότας ὑμᾶς αὐτοὺς ἀποδείξετε· τὸν
+<lb n="19"/><milestone unit="line" n="22"/>ἀριθμὸν αὐτὸν μόνον, τῶν συνταγμάτων, ἃ τοῖς σοφοῖς ἐκείνοις
+<lb n="20"/><milestone unit="line" n="23"/>ἀνδράσιν ἐπενοήθη· καὶ ἥτις ἑκάστῳ πρόθεσις· καὶ τί βούλεται·
+<lb n="21"/><milestone unit="line" n="24"/>καὶ τί περαίνει (καὶ τί λέγω πλέον;), εἰ ἄρ’ ὑμῖν ἐξέσται τὰ τῆς
+<lb n="22"/><milestone unit="line" n="25"/>λογικῆς Ἀριστοτέλους βιβλία· κατ’ ὄνομα διελθεῖν αὐτόθεν πυνθα<lb n="23" break="no"/><milestone unit="line" n="26"/>νομένοις· καὶ τἀπιγράμματ’ αὐτῶν μόνα διερμηνεῦσαι τί δηλοῦν
+<lb n="24"/><milestone unit="line" n="27"/>ἔχει, ἕτοιμοι πάσης ἡμεῖς αὐτίκα αὐτόθεν ὑμῖν <pb ed="V" n="316v"/>ἐξίστασθαι
+<lb n="25"/><milestone unit="line" n="28"/>σοφίας· καὶ πάντα μόνους κρίνειν ὑμᾶς εἰδέναι· καὶ οὐ τῶν νῦν
+<lb n="26"/><milestone unit="line" n="29"/>μόνων σπουδαίων, ἀλλὰ καὶ εἴ τις τὸν ἀεὶ χρόνον κατὰ σοφίαν
+<lb n="27"/><milestone unit="line" n="30"/>ἐκλόγιμος ἀνὴρ, ἁπάντων ὑμᾶς ἀγορεύειν ταπρῶτα φέρεσθαι.
+</p>
+</div>
+</div>
+      </body></text>
+</TEI>

@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+    schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Homélie 8 (sur Zachée)</title>
+            <author>
+               <persName>Amphiloque d'Iconium</persName>
+            </author>
+            <respStmt>
+               <orgName>Corpus Liberatum Linguae Graecae</orgName>
+               <resp>
+                  Refined conversion to XML-TEI
+                  <name resp="#cllg-transformation">Thibault Clérice</name>
+                  <name resp="#cllg-transformation">Nicolas Angleraud</name>
+                  <name resp="#cllg-transformation">Antonia Karamolegkou</name>
+                  <name resp="#cllg-transformation">Maïna Laurent</name>
+                  <name resp="#cllg-transformation">Benoît Sagot</name>
+               </resp>
+            </respStmt>
+            <principal>
+               <name>Thibault Clérice</name>
+               <orgName>Inria</orgName>
+            </principal>
+            <funder>
+               <orgName>Agence Nationale de la Recherche</orgName>
+               <orgName>Programme Inria Quadrant</orgName>
+               <note>Ce travail a bénéficié d'une aide de l'État gérée par l'Agence Nationale de la Recherche au titre de France 2030 portant la référence «ANR-24-RRII-0002».</note>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <p>
+               This file has then been released by the Corpus Liberatum Linguae Graecae (dir. Thibault Clérice)
+               which added citeStructure information, bibliographical metadata and reworked, where applicable, the
+               citation structure to follow editions rather than physical citation systems.
+            </p>
+         </publicationStmt>
+         <sourceDesc>
+            <bibl>
+               <author>Amphiloque d'Iconium</author>
+               <title level="m">Homélie 8 (sur Zachée)</title>
+               <editor role="editor">Michel Bonnet</editor>
+               <editor role="translator">Michel Bonnet</editor>
+               <editor role="collaborator">Sever J. Voicu</editor>
+               <publisher>Les Éditions du Cerf</publisher>
+               <pubPlace ref="geonames:2988506">Paris</pubPlace>
+               <date when="2012">2012</date>
+               <series>
+                  <title>Sources chrétiennes</title>
+                  <biblScope unit="volume">553</biblScope>
+               </series>
+               <idno type="ISBN">978-2-204-09980-6</idno>
+               <biblScope unit="page">128-150</biblScope>
+            </bibl>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+        <refsDecl n="default">
+          <citeStructure match="/TEI/text/body/div[@type='edition']/div[@subtype='section']" use="@n" unit="section">
+          </citeStructure>
+        </refsDecl>
+        <refsDecl n="physical">
+          <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='SC'])" use="@n" unit="page">
+            <citeStructure match=".//dap:self-closing(lb)" use="@n" unit="line" delim="."/>
+          </citeStructure>
+        </refsDecl>
+      </encodingDesc>
+      <profileDesc>
+         <langUsage>
+            <language ident="grc">Texte du document en grec ancien</language>
+         </langUsage>
+      </profileDesc>
+      <revisionDesc>
+        <change who="Thibault Clérice" when="2026-10-10">Title rows as head, sections (bold numbers removed -&gt; @n), editorial signs, lacuna rows as gap, provenance notes as note, italics as quote, paragraphs from the blank rows, pb/lb (lb recounted per page), word breaks joined.</change>
+      </revisionDesc>
+   </teiHeader>
+
+<text>
+<body>
+
+<div type="edition" n="urn:cts:greekLit:tlg2112.tlg009.sc-cllg-grc1" xml:lang="grc">
+  <pb ed="SC" n="128"/>
+  <head><lb n="1"/>ORATIO 8
+    <lb n="2"/>Ἀμφιλοχίου ἐπισκόπου Ἰκονίου λόγος εἰς τὸν
+    <lb n="3"/>Ζακχαῖον</head>
+  <div type="textpart" subtype="section" n="1">
+    <p><lb n="4"/>Οὐδὲν οὕτως τὴν ψυχὴν πρὸς εὐφροσύνην διανίστη<lb n="5" break="no"/>σιν ὡς φόβος θεοῦ καὶ κακῶν ἀποχὴ καὶ μετανοίας δρόμος
+      <lb n="6"/>καὶ ἐξομολογήσεως τρόπος. Ὅθεν καὶ σήμερον Δαυὶδ
+      <lb n="7"/>τοὺς τῆς ἀφέσεως τῶν ἁμαρτιῶν τυχόντας ἐμακάριζεν
+      <lb n="8"/>ἅμα <supplied>μ</supplied>ὲν τὴν φιλανθρωπίαν <supplied>τοῦ</supplied> Χριστοῦ παριστῶν,
+      <lb n="9"/>ἅμα δὲ <supplied>καὶ</supplied> τοὺς ἁμαρτωλοὺς <supplied>προ</supplied>σδραμεῖν τῇ
+      <lb n="10"/>μετα<supplied>νοίᾳ π</supplied>αρασκευάζων <supplied>…μα</supplied>κάριοι, φησίν, <quote><supplied>ὧν
+      <lb n="11"/>ἀφέθησα</supplied>ν αἱ ἀνομίαι <supplied>καὶ ὧν ἐπεκ</supplied>αλύφθησαν <supplied>αἱ
+      <lb n="12"/>ἁμαρτίαι…</supplied></quote> τις οὖν <supplied>10</supplied>η πόρνος <supplied>10</supplied> τελώνης <supplied>εἰς
+      <lb n="13"/>τὰς ἀκ</supplied>ενώτους τῆς <supplied>σωτη</supplied>ρίας τους Χριστοῦ τρεχέτω
+      <lb n="14"/><supplied>πη</supplied>γάς. Οὐκ ἔστιν ἄνευ <supplied>α</supplied>ὐτῆς οὐ κακῶν λύσιν
+      <lb n="15"/>λαβεῖν, οὐ τοῦ μακαρι<supplied>σμ</supplied>οῦ τυχεῖν, κἂν προφήτας κἂν
+      <lb n="16"/>ἀποστόλους κἂν εὐαγγελιστὰς εἴπῃς. Πάντες γὰρ ἐκ
+      <lb n="17"/>τῆς αὐτῆς ἤντλησαν πηγῆς. Ἐν προφήταις μὲν αὐτὸς ὁ
+      <pb ed="SC" n="130"/>
+      <lb n="1"/>Δαυὶδ μετὰ μοιχείαν ἔτι καὶ νῦν προφήτης ὢν διὰ τὴν
+      <lb n="2"/>τοῦ συγχωρήσαντος χάριν. Ἐν ἀποστόλοις δὲ Πέτρος
+      <lb n="3"/>καὶ Παῦλος, ὁ μὲν γὰρ μετὰ τὴν ἄρνησιν τὰς κλεῖς
+      <lb n="4"/>τῆς βασιλείας ἔχει, ὁ δὲ μετὰ τὴν δίωξιν τῶν ἐθνῶν
+      <lb n="5"/>κατέστη ἀπόστολος τὸν ἰουδαϊκὸν ζῆλον εἰς εὐαγγε<lb n="6" break="no"/>λικὸν μεταθεὶς τρόπον. Ἐν γὰρ τοῖς εὐαγγελίοις οὐ
+      <lb n="7"/><supplied>Ματθαῖον</supplied> μόνον σῳζόμενον ἐκ τελωνῶν οἶδα, ἀλλὰ
+      <lb n="8"/>καὶ ἑτέρους σὺν αὐτῷ δύο · ὧν εἷς μὲν προσευχόμενος
+      <lb n="9"/>ἐκ τοῦ τὸ στῆθος τύπτειν, τὸν θησαυρὸν τῶν κακῶν,
+      <lb n="10"/>ἐκ τοῦ μὴ τολμᾶν ἐπᾶραι τὰς χεῖρας εἰς τὰ ἅγια, ἐκ
+      <lb n="11"/>τοῦ κάτω νεύειν οὐ μόνον ἐδικαιώθη, ἀλλὰ καὶ παρὰ
+      <lb n="12"/>φαρισαίου ἐστεφανώθη. Ζακχαῖος δὲ ἀνελθὼν ἐπὶ τὸ
+      <lb n="13"/>δένδρον ἐν ᾧ πολλάκις ἑστὼς κατεσκόπει μὴ πού τις τῶν
+      <lb n="14"/>ἐμπόρων λαθὼν παρέλθῃ ὅπως μὴ ἀζήμιος μείνῃ, ἐτήρει
+      <lb n="15"/>μὴ λάθῃ αὐτὸν παραδραμὼν ὁ οὐρανους καὶ γῆς ἔμπορος,
+      <lb n="16"/>ὁ τὸν ἄσυλον τῆς βασιλείας ἐπιφερόμενος θησαυρόν.</p>
+  </div>
+  <div type="textpart" subtype="section" n="2">
+    <p><lb n="17"/>Ἵνα δὲ μὴ ὅλως ὁμοῦ τῶν τελωνῶν συγχέωμεν τὰς
+      <lb n="18"/>ἱστορίας, εἰ δοκεῖ, σήμερον τὸν Ζακχαῖον μόνον λαβόντες
+      <lb n="19"/>εἰς ὑπόθεσιν πραγματείας τὸν λόγον εὐρύνωμεν.</p>
+    <p><lb n="20"/>Ἐξελθών, φησίν, ὁ Ἰησοῦς <quote>διήρχετο τὴν Ἰεριχὼ καὶ
+      <lb n="21"/>ἰδοὺ ἀνὴρ ὀνόματι καλούμενος Ζακχαῖος καὶ οὗτος ἦν
+      <lb n="22"/>ἀρχιτελώνης</quote>. Οὐχ ἁπλῶς δὲ τῆς Ἰεριχὼ μέμνηται ὁ εὐαγ<lb n="23" break="no"/>γελιστής, ἀλλ' ἐπειδὴ τελώνην οἴκοι φιλοφρονησάμενον
+      <lb n="24"/>θεὸν <supplied>λέγει</supplied>. Ἄπιστον δὲ ἦν τὸ πρᾶγμα. Προτίθησιν
+      <lb n="25"/>αὐτοῦ τὴν πατρίδα, ἵνα τῆς πόρνης ὑπομνησθέντες
+      <lb n="26"/>Ῥαὰ<supplied>β</supplied> μὴ ξενισθῶμεν πρὸς τὴ<supplied>ν</supplied> ξένην Ζακχαίου
+      <lb n="27"/>παλινῳδίαν. Διὰ τοῦτο οὖν ἐμνήσθη τῆς Ἰεριχώ, ἵνα ἐν
+      <pb ed="SC" n="132"/>
+      <lb n="1"/>νῷ λαβόντες Ῥαὰβ τὴν πόρνην συγκρίνωμεν ἀμφοτέρων
+      <lb n="2"/>τῆς σωτηρίας τὸν τρόπον. Ὥσπερ γὰρ Ῥαὰβ ἡ πόρνη
+      <lb n="3"/>Ἰησοῦν τὸν τοῦ Ναυὴ ὡς κατάσκοπον δεξαμένη ἔκρυψεν,
+      <lb n="4"/>οὕτω καὶ Ζακχαῖος ὁ τελώνης τὸν ἀληθινὸν Ἰησοῦν τὸν
+      <lb n="5"/>κατασκοπεύοντα ἡμῶν τὴν διάνοιαν οἴκοι δεξάμενος
+      <lb n="6"/>ἔθρεψεν. Ἐκείνη Ἰησοῦν τὸν τοῦ Ναυὴ ἐδέξατο τὸν εἰς
+      <lb n="7"/>τὴν γῆν τῆς ἐ<supplied>παγ</supplied>γελίας τὸν λαὸν εἰ<supplied>σα</supplied>γαγόντα ·
+      <lb n="8"/>οὗτος <supplied>τὸν ἀλη</supplied>θινὸν Ἰησοῦν δέχε<supplied>ται τὸν εἰς</supplied> τὴν
+      <lb n="9"/>βασ<supplied>ιλείαν τῶν οὐ</supplied>ρανῶ<supplied>ν 12</supplied> κατ <supplied>10</supplied>. <supplied>Ἐκεί</supplied>νη
+      <lb n="10"/><supplied>Ἰησοῦν ἐδέξατο τὸν</supplied> φ</p>
+    <ab type="lacuna" xml:lang="la"><lb n="11"/><gap reason="lacuna" unit="line"/>&lt;lacuna septem linearum&gt;</ab>
+    <p><lb n="12"/><supplied>Οὗτος τὸν ἀληθινὸν Ἰησοῦν ἐδέξατο τὸν</supplied> τῶν ἰου<lb n="13" break="no"/>δαίων ἐδαφίσαντα ναόν · <quote>Οὐ μὴ</quote> γάρ, φησί, <quote>μείνῃ ὧδε
+      <lb n="14"/>λίθος ἐπὶ λίθον ὃς οὐ μὴ καταλυθήσεται</quote>. Ἐκείνη Ἰησοῦν
+      <lb n="15"/>ἐδέξατο τὸν διὰ τοῦ Ἰορδάνου τὸν λαὸν <quote>εἰς γῆν ῥέου<lb n="16" break="no"/>σαν γάλα καὶ μέλι εἰσαγαγόντα</quote> · οὗτος τὸν ἀληθινὸν
+      <lb n="17"/>Ἰησοῦν ἐδέξατο τὸν διὰ τοῦ βαπτίσματος εἰσαγαγόντα
+      <lb n="18"/>τοὺς πιστοὺς ὅπου <quote>ὀφθαλμὸς οὐκ εἶδεν καὶ οὖς οὐκ
+      <lb n="19"/>ἤκουσεν καὶ ἐπὶ καρδίαν ἀνθρώπου οὐκ ἀνέβη</quote>. Ἐκείνη
+      <lb n="20"/>Ἰησοῦν <supplied>ἐ</supplied>δέξατο τὸν τὸν βότρυν <supplied>ἐπ</supplied>ὶ ξύλου ἐκ τῆς
+      <lb n="21"/>γῆς <supplied>ἐξαγ</supplied>αγόντα · οὗτος <supplied>τὸν ἀληθ</supplied>ινὸν Ἰησοῦν
+      <lb n="22"/>ὑπε<supplied>δέξατο τὸν</supplied> τὸν λῃστὴν <supplied>εἰς τὸν παράδ</supplied>εισον
+      <lb n="23"/>εἰσα<supplied>γαγόντα 5</supplied>ου διὰ <supplied>15</supplied>ς <supplied>16</supplied>λώ <supplied>16</supplied>οι</p>
+    <ab type="lacuna" xml:lang="la"><lb n="24"/><gap reason="lacuna" unit="line"/>&lt;lacuna quinque linearum&gt;</ab>
+  </div>
+  <pb ed="SC" n="134"/>
+  <div type="textpart" subtype="section" n="3">
+    <p><lb n="1"/><supplied>Ἡ πηγὴ τῆς Ἰεριχὼ ἦν πρό</supplied>τερον ἀγονίας μήτηρ,
+      <lb n="2"/>ἀκαρπίας τροφός, ἀτελὲς τὸ ὕδωρ ἔχουσα. Τὸ μὲν γὰρ
+      <lb n="3"/>ῥεῖθρον ἀχανὲς εἶχεν, οἷον ἔλαιον ἀψοφητὶ ῥέουσα, ἡ
+      <lb n="4"/>δὲ τῶν ὑδάτων θέα διψῶντας τοὺς θεωμένους ἀπέλυεν ·
+      <lb n="5"/>οὐ γὰρ ἀκίνδυνος ἦν τοῖς δεομένοις ἡ πόσις · ὀλέθριον
+      <lb n="6"/>γὰρ εἶχε τὸ νᾶμα. Τὸ μὲν γὰρ κάλλος τῆς πηγῆς πρὸς
+      <lb n="7"/>δρόμον ἐκίνει τοὺς παριόντας, ὁ δὲ φόβος τῆς βλάβης τὴν
+      <lb n="8"/>προθυμίαν ἀνέκοπτεν. Ὅθεν ἐπειδὴ μάτην τὸ ὕδωρ κατὰ
+      <lb n="9"/>τὴν πηγὴν ἔρρει, πολλάκις οἱ πρόσοικοι παρεστῶτες
+      <lb n="10"/>ἔστενον οὐχ ὑπὸ τῆς ἀνυδρίας ἀλλ' ὑπὸ τῆς θέας τῶν
+      <lb n="11"/>ἀνωφελῶν ὑδάτων εἰς δίψαν παρελκόμενοι. Οὐκ εἶχον
+      <lb n="12"/>θεραπεῦσαι τῆς δίψης τὸ πάθος ὡ<supplied>ς</supplied> σχετλιάζοντας
+      <lb n="13"/>αὐτοὺς πρὸς αὐτὴν λέγειν · « Τί μάτην ῥεῖς, ὦ πηγή ;
+      <lb n="14"/>Βέλτιον ἦσθα μὴ φαινομένη, ἀλλ' ἐν ὄρεσι καὶ ψάμμοις
+      <lb n="15"/>καὶ ἐν ἐρημίαις ῥέουσα ἔνθα μὴ πολλοὺς μάρτυρας τοῦ
+      <lb n="16"/>κακοῦ εἶχες. »</p>
+    <p><lb n="17"/>Διὰ τί δὲ ἄποτον ἦν τὸ ὕδωρ ; Ἐπειδὴ ἐνέκρου τῶν
+      <lb n="18"/>πινόντων τὰ σώματα · ἄν τε γὰρ ἀνὴρ ἐξ αὐτοῦ ἔπιεν,
+      <lb n="19"/>οὐκ ἐγίνετο πατὴρ οὔτε γυνὴ ἐγίνετο μήτηρ τὴν τῶν
+      <lb n="20"/>μητέρων ἀπολέσασα χάριν. Καὶ οὐ μόνον τοῦτο, ἀλλὰ
+      <lb n="21"/>καὶ γῆ δεξαμένη τὸ ῥεῖθρον ἠρνεῖτο τὴν συνήθη τῶν
+      <lb n="22"/>σταχύων φορὰν καὶ φοινίκων εὔσκιοι χάριτες τὴν τῶν
+      <lb n="23"/>φύλλων ἀπεδύοντο τὴν στολὴν καὶ συλλήβδην εἰπεῖν
+      <lb n="24"/>ἔρημα πάντα ἐγίνετο ὡς ἀδίκως περιπεσόντα τῷ νάματι.</p>
+    <p><lb n="25"/>Τοιαύτη ἡ πηγὴ τὸ παλαιὸν τὴν Ἰεριχὼ περιήρχετο,
+      <lb n="26"/>ἕως ἐλθὼν Ἐλισσαῖος ὁ προφήτης καὶ λαβὼν ἅλας καὶ
+      <lb n="27"/>ἐπιβαλὼν τῇ πηγῇ ἐζώωσε τὰ νάματα. <quote>Τάδε</quote> γάρ, φησί,
+      <lb n="28"/><quote>λέγει κύριος · ἴαμαι τὰ ὕδατα ταῦτα</quote>. Τάδε λέγει ὁ ἀεὶ
+      <pb ed="SC" n="136"/>
+      <lb n="1"/>λέγων καὶ τὸν λόγον εἰς ἔργον ἄγων · <quote>Μηκέτι ἐξ ὑμῶν
+      <lb n="2"/>ἄγονος ἔστω καὶ στεῖρα</quote>. Εἶπεν καὶ τὸ ὕδωρ μετεβλήθη
+      <lb n="3"/>καὶ γαστέρες ὤδινον καὶ ἡ γῆ στάχυας ἐξεδίδου καὶ οἱ
+      <lb n="4"/>βότρυες ἀνέθαλλον καὶ ἡ ἐλαία τὴν οἰκείαν ἐπεδείκνυε
+      <lb n="5"/>χάριν. Καὶ οἱ πρόσοικοι τῇ συνήθει διηλλάσσοντο πηγῇ,
+      <lb n="6"/>πάλαι μὲν πολεμοῦντες καὶ πολεμούμενοι, ὕστερον δὲ
+      <lb n="7"/>ποθοῦντες καὶ γειτνιάζοντες.</p>
+  </div>
+  <div type="textpart" subtype="section" n="4">
+    <p><lb n="8"/>Τί δὲ βούλεται τὸ αἴνιγμα τῆς πηγῆς ἀναγκαῖον
+      <lb n="9"/>εἰπεῖν ; Ἡ πηγὴ αὕτη ἡ ἀφθόνως ῥέουσα, ἄχρηστον δὲ
+      <lb n="10"/>καὶ ἄγονον προχέουσα ῥεῖθρον τὸ παλαιὸν τὸ<supplied>ν</supplied> τῆς
+      <lb n="11"/>ἐκκλησίας ἀπ<supplied>ο</supplied>σῴζει λόγον. Π<supplied>ρὸ γὰρ</supplied> τοῦ Χριστοῦ
+      <lb n="12"/>οὕτως <supplied>ἦν ἀσε</supplied>βὴς ὅτι κἀ<supplied>νὴρ πιὼν ἐκ</supplied> τῆς τοῦ
+      <lb n="13"/>νάμ<supplied>ατος πηγῆς</supplied> αὐτὸ τὸ εἶναι ἄνθρωπος <supplied>ἀπό</supplied>λωλεν
+      <lb n="14"/>καὶ τῇ συμ<supplied>πλο</supplied>κῇ τῶν εἰδώλων τ<supplied>ῆς</supplied> λογικῆς ψυχῆς
+      <lb n="15"/>τὴν <supplied>φύσιν</supplied> ἀρνούμενος καὶ γυνὴ μήτηρ ἀρετῶν οὐκ
+      <lb n="16"/>ἐγίνετο οὐδὲ ἔτικτεν σωφροσύνης βλαστήματα ἢ τὸ
+      <lb n="17"/>λευκὸν τῆς εὐσεβείας ἔβλυζε γάλα. Ἀλλ' οὕτως αὐτῆς
+      <lb n="18"/>διακειμένης ἐλθὼν ὁ κύριος τοὺς ἀποστόλους ὡς ἅλας
+      <lb n="19"/>ἐμβαλὼν ἤρτυσεν αὐτὴν καὶ πότιμον ἐποίησεν. Καὶ ὅτι
+      <lb n="20"/>ἅλας ἦσαν οἱ ἀπόστολοι, ἄκουσον τοῦ Χριστοῦ λέγον<lb n="21" break="no"/>τος πρὸς αὐτούς · <quote>Ὑμεῖς ἐστε τὸ ἅλας τῆς γῆς</quote> · ὅτι δὲ ἡ
+      <lb n="22"/>στεῖρα καὶ ἄγονος πολύγονος γέγονεν τῶν ἀποστολικῶν
+      <lb n="23"/>μεταλαβοῦσα ἁλῶν, ὁ προφήτης λέγει · <quote>Εὐφράνθητι</quote>,
+      <lb n="24"/>φησίν, <quote>στεῖρα ἡ οὐ τίκτουσα, ῥῆξον καὶ βό<supplied>ησ</supplied>ον, ἡ οὐκ
+      <lb n="25"/>ὠδίνουσα, <supplied>ὅτι</supplied> πολλὰ τὰ τέκνα <supplied>τῆς ἐρή</supplied>μου μᾶλλον
+      <lb n="26"/>ἢ <supplied>τῆς ἐχούσ</supplied>ης τὸν ἄνδρα</quote>.</p>
+  </div>
+  <pb ed="SC" n="138"/>
+  </div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,531 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="../../schemata/out/ODD_gold.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Grisel y Mirabella</title>
+                <respStmt>
+                    <resp>Transcrit par</resp>
+                    <name><surname>Taylor</surname><forename>Aaron
+                        C.</forename></name>
+                </respStmt>
+                <respStmt>
+                    <resp>Textes édités et rassemblés par </resp>
+                    <name>
+                        <forename>Francisco</forename>
+                        <surname>Gago Jover</surname>
+                    </name>
+                    <name>
+                        <forename>Javier</forename>
+                        <surname>Pueyo Mena</surname>
+                    </name>
+                </respStmt>
+                <respStmt>
+                    <resp>Modélisation, encodage et structuration XML-TEI
+                        par</resp>
+                    <name xml:id="mgl">
+                        <forename>Matthias</forename>
+                        <surname>Gille Levenson</surname>
+                    </name>
+                </respStmt>
+                <respStmt>
+                    <resp>Responsabilité du projet Biblissima-Textes: </resp>
+                    <name>
+                        <forename>Thibault</forename>
+                        <surname>Clérice</surname>
+                    </name>
+                    <name>
+                        <forename>Olivier</forename>
+                        <surname>Brisville-Fertin</surname>
+                    </name>
+                    <name>
+                        <forename>Ariane</forename>
+                        <surname>Pinche</surname>
+                    </name>
+                    <name>
+                        <forename>Marianne</forename>
+                        <surname>Reboul</surname>
+                    </name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Publié dans le cadre de Biblissima-textes à partir de
+                    matériaux publiés auparavant.</publisher>
+                <availability status="restricted">
+                    <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike
+                        4.0 International</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <!--La source premi&#232;re: le projet OSTA-->
+                <bibl xml:id="TVZ" type="source-transcription">
+                    <title>TEXT.TVZ.txt</title>
+                    <editor>
+                        <forename>Francisco</forename>
+                        <surname>Gago Jover</surname>
+                    </editor>
+                    <editor>
+                        <forename>Javier</forename>
+                        <surname>Pueyo Mena</surname>
+                    </editor>
+                    <publisher>Hispanic Seminary of Medieval Studies</publisher>
+                    <date when="2026-03-07"/>
+                    <availability status="restricted">
+                        <licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share
+                            Alike 4.0 International</licence>
+                    </availability>
+                    <note>Projet OSTA (Old Spanish Textual Archive). Source des
+                        données: <ptr target="https://raw.githubusercontent.com/hispanicseminary/OSTA/refs/heads/main/transcriptions/TEXT.TVZ.txt"/>, v 1.0.</note>
+                </bibl>
+                <!--La source premi&#232;re: le projet OSTA-->
+
+                <!--L'oeuvre abstraite = work-->
+                <!--On va cat&#233;goriser la classe frbr et la forme<-->
+                <bibl ana="#frbr.work" type="work">
+                    <title>Grisel y Mirabella</title>
+                    <author corresp="https://database.factgrid.de/entity/Q1075966"><surname>de
+                            Flores</surname><forename>Juan</forename></author><date cert="medium" notBefore-iso="1480" notAfter-iso="1485">1480 ca. - 1485 ca.</date>
+                    <idno type="HSMS-WORK">HSMS-0200-0001</idno>
+                    <idno type="beta-texid">1520</idno>
+                    <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1083792">Q1083792</idno>
+                    <idno type="biblissima-id"/>
+                    <idno type="BNF-id"/>
+                    <idno type="BNE-id"/>
+                    <idno type="VIAF-id"/>
+                </bibl>
+                <!--L'oeuvre abstraite-->
+
+                <!--Exemplaire / manuscrit = frbr.item (imprim&#233;) ou frbr.manifestation_singleton (manuscrit). Attribut ajout&#233; automatiquement.-->
+                <msDesc ana="#frbr.manifestation_singleton">
+                    <msIdentifier>
+                        <settlement>Milán</settlement>
+                        <!--Un identifiant de biblioth&#232;que id&#233;alement-->
+                        <repository corresp="https://database.factgrid.de/entity/Q1061187">Biblioteca Trivulziana dell’Archivio
+                            Storico-Civico</repository>
+                        <!--Un identifiant de biblioth&#232;que id&#233;alement-->
+                        <idno type="cote">Cod. Triv. 940</idno>
+                        <idno type="HSMS-ID">HSMS-0200</idno>
+                        <idno type="factgrid-id" corresp="https://database.factgrid.de/entity/Q1040395">Q1040395</idno>
+                        <idno type="biblissima-id"/>
+                        <!--Manuscrit-->
+                        <idno type="beta-manid" corresp="https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?source=/unified/Display/2696BETA.MsEd.xml&amp;style=MsEd.xsl">2696</idno>
+                        <!--Manuscrit-->
+                        <!--Imprim&#233;-->
+                        <!--Imprim&#233;-->
+                        <msName>MS: Milano: Trivulziana, Cod. Triv. 940. 1512 a
+                            quo - 1546-06-13 ad quem. Colectivo… Cancionero de
+                            la Trivulziana (MT1), compilado 1546-06-13 ad
+                            quem.</msName>
+                    </msIdentifier>
+                    <history>
+                        <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique, dans le cas de recueils organis&#233;s-->
+                        <origin>
+                            <origDate corresp="#HSMS-0200-0001" notBefore-iso="1512" notAfter-iso="1546-06-13">1512 a quo- 1546-06-13 ad quem</origDate>
+                        </origin>
+                        <!--Le corresp permet de lier la date &#224; l'unit&#233; codicologique -->
+                    </history>
+
+                    <msContents>
+                        <msItem xml:id="HSMS-0200-0001">
+                            <locus>1r-76v</locus>
+                            <idno type="beta-cnum">2992</idno>
+                            <idno type="factgrid-cnum" corresp="https://database.factgrid.de/entity/Q1046626">Q1046626</idno>
+                            <incipit>Dize que enel Reyno de escozia oue vno
+                                excelente Rey en todas uirtudes muy
+                                entero</incipit>
+                            <explicit>su venganza mayor plazer les diese asy que
+                                la grand malicia de torre|llas dio alas damas
+                                vitoria y ya | el pago de su merescido
+                                fin</explicit>
+                            <colophon/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+                <!--Exemplaire-->
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="osp-x-med">castellano</language>
+            </langUsage>
+            <textClass>
+                <catRef target="#prose #narrativa #ficcion #sentimental"/>
+            </textClass>
+        </profileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Ce document est le fruit d'une conversion automatisée de la
+                    transcription originale, qui utilise des normes d'encodages
+                    propres au projet OSTA (Old Spanish Textual Archive).</p>
+                <p>Transcription de type graphématique: réduction des
+                    allographes au graphème. Tous les graphèmes sont conservés
+                    excepté pour les abréviations qui sont développées sans
+                    conservation de la graphie originale, en indiquant cependant
+                    qu'il s'agit d'une expansion. Les transcriptions ne sont ni
+                    ponctuées, ni accentuées selon les normes actuelles. La
+                    césure à la ligne est indiquée.</p>
+                <p>La description des phénomènes matériels et/ou non textuels
+                    est conservée: sauts de ligne, changements de colonne,
+                    espaces en blanc, miniatures, illustrations, diagrammes,
+                    etc.</p>
+                <p>Le texte est structuré en divisions minimales, en fonction de
+                    son genre. La division en paragraphes, pour la prose, n'est
+                    pas réalisée.</p>
+                <p>Pour plus d'informations, voir l'ODD.</p>
+            </editorialDecl>
+            <refsDecl n="physical">
+                <citeStructure unit="page" match="//body//pb" use="@n">
+                    <citeStructure unit="column" match="dap:self-closing(cb)" use="@n" delim=".">
+                        <citeStructure unit="line" match="dap:self-closing(lb)" use="@n" delim="."/>
+                    </citeStructure>
+                </citeStructure>
+            </refsDecl><refsDecl n="default">
+                <citeStructure match="/TEI/text/body/div" use="@n" unit="chapter">
+                    <citeStructure match=".//milestone[@unit='section']" use="@n" unit="section" delim="."/>
+                </citeStructure>
+            </refsDecl>
+            <classDecl>
+                <taxonomy>
+                    <bibl>
+                        <title>Catégories de segments annotés</title>
+                    </bibl>
+                    <category xml:id="glose">
+                        <catDesc>Segment glosé</catDesc>
+                    </category>
+                    <category xml:id="addendum">
+                        <catDesc>Ajout intellectuel</catDesc>
+                    </category>
+                </taxonomy>
+                <!--Merci &#224; Morgane PICA pour son aide sur l'adaptation &#224; la mod&#233;lisation FRBR-->
+                <taxonomy xml:id="frbr" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/">
+                    <bibl>
+                        <title>Catégories FRBRoo</title>
+                    </bibl>
+                    <category xml:id="frbr.work" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F1">
+                        <catDesc>Work</catDesc>
+                    </category>
+                    <category xml:id="frbr.expression" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F2">
+                        <catDesc>Expression</catDesc>
+                    </category>
+                    <category xml:id="frbr.manifestation" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F3">
+                        <catDesc>Manifestation</catDesc>
+                    </category>
+                    <category xml:id="frbr.manifestation_singleton" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F4">
+                        <catDesc>Manifestation Singleton</catDesc>
+                    </category>
+                    <category xml:id="frbr.item" sameAs="http://iflastandards.info/ns/fr/frbr/frbroo/F5">
+                        <catDesc>Item</catDesc>
+                    </category>
+                </taxonomy>
+                </classDecl>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <head><cb type="single-column"/><hi rend="rubrique">Nouela de Grisel
+                    y Mirabella</hi></head>
+            <div type="prologue" n="pr">
+                <p>
+                    <lb break="yes"/>Como el fin de mis
+                        pe<ex>n</ex>samie<ex>n</ex>tos <lb break="yes"/>Co<ex>n</ex>cluye en q<ex>ue</ex> mejor seruir os <lb break="yes"/>pueda mi uolu<ex>n</ex>tad busca en <lb break="yes"/>q<ex>ue</ex> trabaje co<ex>n</ex> desseo de
+                    mas ha<lb break="no"/>zerme v<ex>uest</ex>ro / y no me
+                        c<ex>on</ex>te<ex>n</ex>to en <lb break="yes"/>seruir os
+                    en las cosas a mi c<ex>on</ex>ue<lb break="no"/>nibles mas
+                        ahu<ex>n</ex> en aq<ex>ue</ex>llas que <lb break="yes"/>mas ajenas q<ex>ue</ex> mias puedo lla<lb break="no"/>mar
+                    / esto por q<ex>ue</ex> sin autoritad <lb break="yes"/>de
+                        scie<ex>n</ex>zia de q<ex>ue</ex> yo Caresco
+                        p<ex>re</ex>su<lb break="no"/>mo hazer Cosa a mi
+                        bie<ex>n</ex> escusa<lb break="no"/>da y no mire a
+                        q<ex>ue</ex> daua causa <lb break="yes"/>a q<ex>ue</ex>
+                        q<ex>u</ex><hi rend="superscript">i</hi>en no sabe la
+                    falta de mi <lb break="yes"/>flaco juzio la sepa / Asy
+                        q<ex>ue</ex> sin <lb break="yes"/>mas determinar en ello
+                    saluo <lb break="yes"/>Señor q<ex>ue</ex> v<ex>uest</ex>ro
+                    fauor pueda dispe<ex>n</ex><lb break="no"/>sar en mi osadia
+                    por ser yo ta<ex>n</ex><lb break="no"/>to v<ex>uest</ex>ro
+                        co<ex>n</ex> lo q<ex>u</ex><hi rend="superscript">a</hi>l yo me hare de <lb break="yes"/>v<ex>uest</ex>ro
+                    esfuerzo / y si temor y v<ex>er</ex>gue<ex>n</ex>za <pb n="1v"/>
+                    <cb type="single-column"/><lb break="yes"/>puse en obra esta
+                    mal c<ex>on</ex>puesta <lb break="yes"/>letra y no cure de
+                    la buscar a<lb break="no"/>q<ex>ue</ex>lla ta<ex>n</ex>
+                        gra<ex>n</ex>de habla como para <lb break="yes"/>tal
+                    Caso c<ex>on</ex>uenia / y si ella no es <lb break="yes"/>tal q<ex>ue</ex> de oyr sea / vos señor me<lb break="no"/>reszeys la pena de mi culpa <lb break="yes"/>pues esta
+                    claro q<ex>ue</ex> sin v<ex>uest</ex>ro esfuer<lb break="no"/>zo yo no osara atreuerme a ta<ex>n</ex>
+                    <lb break="yes"/>loco Ensayo / y si por ve<ex>n</ex>tura lo
+                        <lb break="yes"/>q<ex>ue</ex> no creo de bie<ex>n</ex>
+                    hauer algo en <lb break="yes"/>ello a uos se den las gracias
+                    / pues <lb break="yes"/>yo p<choice>
+                        <corr><ex>or</ex></corr>
+                        <sic><ex>or</ex></sic>
+                    </choice> la comunicacion de v<ex>uest</ex>ra ca<lb break="no"/>usa me he trabajado por hazer <lb break="yes"/>alguna parte de la sobra de
+                    v<ex>uest</ex>ra <lb break="yes"/>discrecion para me
+                        ap<ex>ro</ex>uechar <lb break="yes"/>en esta neceszidad
+                    dellas / por lo <lb break="yes"/>qual ahu<ex>n</ex>
+                        q<ex>ue</ex> esta mi obra no q<ex>ue</ex>p<del hand="#self"><ex>re</ex></del>a <lb break="yes"/>en el
+                    numero de las loadas / y pie<ex>n</ex><lb break="no"/>so
+                        q<ex>ue</ex> ahu<ex>n</ex> no ta<ex>n</ex> buena se crea
+                        <pb n="2r"/>
+                    <cb type="single-column"/><lb break="yes"/>de mi / y si
+                    alguno <del hand="#self">d</del>a mi fauo<lb break="no"/>rable lo dexare pasar en disi<lb break="no"/>mulacio<ex>n</ex> sin loar ni reutar <lb break="yes"/>bie<ex>n</ex> paresze q<ex>ue</ex> sin
+                    v<ex>uest</ex>ra aiuda yo <lb break="yes"/>no podria hazer
+                    Cosa q<ex>ue</ex> rasona<lb break="no"/>ble fuesse / y si
+                        v<ex>uest</ex>ro fauor en esto <lb break="yes"/>no me
+                    ayudara a mi obra die<lb break="no"/>ra gra<ex>n</ex>de
+                    ocasion ala risa y ma<lb break="no"/>licia de los oyentes /
+                    por esto lo <lb break="yes"/>Enbio a vos Señor como a
+                        p<ex>er</ex>sona <lb break="yes"/>q<ex>ue</ex> encubrira
+                    lo malo y lo Comu<lb break="no"/>nal sera por mas de bueno
+                        teni<lb break="no"/>do / y se q<ex>ue</ex>
+                    qua<ex>n</ex>do del todo fuesse <lb break="yes"/>Inutil<choice>
+                        <sic>e</sic>
+                        <corr/>
+                    </choice> q<ex>ue</ex> le dariades la pena <lb break="yes"/>q<ex>ue</ex> merezce<ex>n</ex> mis simples trabajos
+                        <lb break="yes"/>por q<ex>ue</ex> no mas de a vos
+                    fuessen <lb break="yes"/>publicos mis defectos pues es
+                        razo<ex>n</ex>
+                    <lb break="yes"/>q<ex>ue</ex> asi como haueys / sido
+                        c<ex>aus</ex>a de me <lb break="yes"/>dar s<choice>
+                        <corr>o</corr>
+                        <sic/>
+                    </choice>uerbia q<ex>ue</ex> seays reparo para la cura dello
+                </p>
+            </div>
+
+            <pb n="2v"/>
+            <cb type="single-column"/>
+            <lb break="yes"/>
+            <div type="texte">
+                <head><hi rend="rubrique">Comenza la obra</hi></head>
+                <div type="chapitre" n="1">
+                    <p><lb break="yes"/>Dize q<ex>ue</ex> enel Reyno de escozia
+                            <lb break="yes"/>oue vno excelente Rey en todas <lb break="yes"/>uirtudes muy ent<choice>
+                            <corr>e</corr>
+                            <sic>e</sic>
+                        </choice>ro p<ex>r</ex><hi rend="superscript">i</hi>ncipal<lb break="no"/>me<ex>n</ex>te en ser
+                        justiziero era ta<ex>n</ex>to <lb break="yes"/>justo
+                        como la misma justicia Es<lb break="no"/>te en su <del hand="#self">p<ex>r</ex><hi rend="superscript">i</hi>mera etad</del> postrimera <lb break="yes"/>etad oue vna hija en q<ex>ue</ex>
+                        despues <lb break="yes"/>de sus dias suszedia el Reynado
+                        / <lb break="yes"/>y a esta llamaro<ex>n</ex> Mirabella
+                        / y <lb break="yes"/>fue de ta<ex>n</ex>ta
+                            p<ex>er</ex>fecio<ex>n</ex> y gra<ex>cia</ex>s
+                        acabada <lb break="yes"/>q<ex>ue</ex> ni<ex>n</ex>gun
+                        tanto loar lo podria q<ex>ue</ex> al <lb break="yes"/>Cabo de<del hand="#self">l</del> su mereszer
+                            cu<ex>n</ex>tar pudi<lb break="no"/>esse /
+                            q<ex>ue</ex> como ella fuesse
+                        h<ex>e</ex>r<ex>e</ex>dera <lb break="yes"/>de la
+                        Señoria del padre / no ha<lb break="no"/>uia
+                            ne<ex>n</ex>guno emperador ni pode<lb break="no"/>roso p<ex>r</ex><hi rend="superscript">i</hi>ncipe
+                            q<ex>ue</ex> en su Casamiento <lb break="yes"/>no la
+                            dema<ex>n</ex>dase / ahu<ex>n</ex> q<ex>ue</ex> ella
+                            fu<lb break="no"/>esse de peq<ex>ue</ex>ño estado
+                        Solo sus be<lb break="no"/>lezas y valer la hiziera del
+                        nu-mero <pb n="3r"/>
+                        <cb type="single-column"/><lb break="yes"/>de las
+                        Señoras gra<ex>n</ex>des / <lb break="yes"/>y el Rey su
+                        padre por no tener <lb break="yes"/>hijos y por lo mucho
+                            q<ex>ue</ex> ella valia <lb break="yes"/>era
+                            ta<ex>n</ex> amada q<ex>ue</ex> a ninguno de <lb break="yes"/>los ya memorados la q<ex>ue</ex>ria dar
+                            <lb break="yes"/>y asi mismo en su tierra no ha<lb break="no"/>uia ta<ex>n</ex> gra<ex>n</ex> señor a
+                            q<ex>u</ex><hi rend="superscript">i</hi>en la diese
+                            <lb break="yes"/>saluo a gra<ex>n</ex>
+                        me<ex>n</ex>gua suya / de <lb break="yes"/>mañera
+                            q<ex>ue</ex> el grand amor suyo <lb break="yes"/>era
+                        a ella mucho enemigo co<lb break="no"/>mo ya muchas
+                        uezes acaesze <lb break="yes"/>qua<ex>n</ex>do ay
+                        dilaciones enel Casa<lb break="no"/>mie<ex>n</ex>to de
+                        las mujeres ser causa <lb break="yes"/>de caer en
+                            vergue<ex>n</ex>zas y yerros <lb break="yes"/>como a
+                        esta despues acaeszio <lb break="yes"/>q<ex>ue</ex> en
+                        estos comedios asi como su <lb break="yes"/>edad creszia
+                            multiplicaua<ex>n</ex> las <lb break="yes"/>muchas
+                            gra<ex>cia</ex>s y su beltad en ta<ex>n</ex>to <lb break="yes"/>grado q<ex>ue</ex> qualq<ex>u</ex><hi rend="superscript">i</hi>er ho<ex>n</ex>bre que
+                        dis-puesto <pb n="3v"/>
+                        <cb type="single-column"/><lb break="yes"/>fuesse a amar
+                        asy co<lb break="no"/>mo la mirase era forzado fue<lb break="no"/>se p<ex>re</ex>so de su amor / y
+                            ta<ex>n</ex> estremo <lb break="yes"/>l<choice>
+                            <corr> </corr>
+                            <sic/>
+                        </choice>amaua<ex>n</ex> q<ex>ue</ex> por su causa
+                            venia<ex>n</ex>
+                        <lb break="yes"/>en tal enfermedad de p<ex>er</ex>der
+                            <lb break="yes"/>las uidas ta<ex>n</ex>to
+                            q<ex>ue</ex> la flor de La <lb break="yes"/>Cauallaria del la casa del Rey <lb break="yes"/>feneszia<ex>n</ex> sus dias en esta batalla<lb break="no"/>dora guerra de mañera q<ex>ue</ex> el
+                            <lb break="yes"/>Rey la fizo tener encerrada <lb break="yes"/>q<ex>ue</ex> ni<ex>n</ex>guno
+                            varo<ex>n</ex> ver la pudiese <lb break="yes"/>por
+                        ser su uista muy peligrosa <lb break="yes"/>Ella ansi
+                        retrayda en lugar se<lb break="no"/>creto Dos caualleros
+                            q<ex>ue</ex> hauia<ex>n</ex>
+                        <lb break="yes"/>q<ex>ue</ex>dado de aq<ex>ue</ex>llos
+                        muchos q<ex>ue</ex> ya <lb break="yes"/>era<ex>n</ex>
+                        muertos en a<choice>
+                            <sic> </sic>
+                            <corr/>
+                        </choice>q<ex>ue</ex>lla enp<ex>re</ex>s<choice>
+                            <corr>a</corr>
+                            <sic>a</sic>
+                        </choice> / <lb break="yes"/>estos era<ex>n</ex> puestos
+                        en estrecha Amis<lb break="no"/>tad lo q<ex>u</ex><hi rend="superscript">a</hi>l no dio lugar q<ex>ue</ex>
+                        enel <lb break="yes"/>secreto Amor de Mirabella el <pb n="4r"/>
+                        <cb type="single-column"/><lb break="yes"/>uno de l<choice>
+                            <corr> </corr>
+                            <sic/>
+                        </choice>otro sopiese por ser su <lb break="yes"/>Caso
+                        muy peligroso y ahun de <lb break="yes"/>si mismos se
+                            encelaua<ex>n</ex> de se fiar <lb break="yes"/>pero
+                        cadauno dellos buscaua man<ex>er</ex>a <lb break="yes"/>como uer la pudiese / y el re<lb break="no"/>medio de
+                        los quales era la secre<lb break="no"/>ta noche en la
+                            q<ex>u</ex><hi rend="superscript">a</hi>l
+                            co<ex>n</ex> deli<del hand="#self"><ex>n</ex></del>gente <lb break="yes"/>deseo cadauno
+                        dellos anscia<lb break="no"/>ua venir y traer
+                            co<ex>n</ex> sigo vna <lb break="yes"/>escala por do
+                        subian a vna red <lb break="yes"/>de fierro por ver
+                            aq<ex>ue</ex>lla do<ex>n</ex>ze<lb break="no"/>lla
+                        la vista de la qual c<ex>on</ex>seruaua <lb break="yes"/>sus passiones y assi como ellos ca<lb break="no"/>dauno por sy c<ex>on</ex>tinuaua<ex>n</ex> aquella <lb break="yes"/>peligrosa vista Acaescio q<ex>ue</ex>
+                            esta<ex>n</ex>do <lb break="yes"/>el uno
+                            harta<ex>n</ex>do la uoluntad <lb break="yes"/>en la
+                        uista de Mirabella el otro <lb break="yes"/>uenia por se
+                        reparar co<ex>n</ex> la mis<lb break="no"/>ma
+                            c<ex>on</ex>solacio<ex>n</ex> y como allegase ha<lb break="no"/>bla<choice>
+                            <sic><ex>n</ex></sic>
+                            <corr/>
+                        </choice>ron se el vno a l<choice>
+                            <corr> </corr>
+                            <sic/>
+                        </choice>otro y si fie-rame<ex>n</ex>te <pb n="4v"/>
+                        <cb type="single-column"/><lb break="yes"/>se
+                            ueniero<ex>n</ex> los ma<ex>n</ex>tos <lb break="yes"/>e<ex>n</ex>brazados las espadas sacadas
+                            <lb break="yes"/>y come<ex>n</ex>zaro<ex>n</ex>se a
+                            c<ex>on</ex>batir mas ya <lb break="yes"/>q<ex>ue</ex> en las aq<ex>ue</ex>xadas y secretas
+                            bo<lb break="no"/>zes se aconosciero<ex>n</ex>
+                        acordaron <lb break="yes"/>se de su amistad estrecha y
+                            ahu<ex>n</ex>
+                        <lb break="yes"/>por no ser de los de la Casa co<lb break="no"/>noscidos estouiero<ex>n</ex>
+                            q<ex>ue</ex>dos retra<lb break="no"/>ye<ex>n</ex>dose a vn lugar apartado <lb break="yes"/>do<ex>n</ex>de el uno al otro tales raxo<lb break="no"/>nes dixe / <lb break="yes"/>No fallo yo
+                        causo q<ex>ue</ex> ta<ex>n</ex> justa sea <lb break="yes"/>por q<ex>ue</ex> yo de vos ni vos de mi
+                            q<ex>ue</ex><lb break="no"/>xar nos podamos por
+                            q<ex>ue</ex> cadau<lb break="no"/>no por si es mas
+                        obligado al <lb break="yes"/>amor de Mirabella
+                            q<ex>ue</ex> a ni<ex>n</ex>guna <lb break="yes"/>estrecha amistad y por este no <lb break="yes"/>me
+                        paresce q<ex>ue</ex> yo por respecto <lb break="yes"/>u<ex>uest</ex>ro ni uos por el mio nos apar<lb break="no"/>tasemos de seguir la famosa en-presa <pb n="5r"/>
+                        <cb type="single-column"/><lb break="yes"/>ya por
+                        cadauno de nos <lb break="yes"/>come<ex>n</ex>zada ni
+                        asy mesmo seria <lb break="yes"/>uirtud q<ex>ue</ex>
+                        amos en vn lugar A<lb break="no"/>masemos ca seria
+                            gra<ex>n</ex>d me<ex>n</ex>gua <lb break="yes"/>a
+                            ta<ex>n</ex> Amicables herma<ex>n</ex>das como <lb break="yes"/>la n<ex>uest</ex>ra de manera
+                            q<ex>ue</ex> no ze mas <lb break="yes"/>de vn solo
+                        remedio / y es q<ex>ue</ex> echa<ex>n</ex><lb break="no"/>do suertes entre nos se parta <lb break="yes"/>n<ex>uest</ex>ra c<ex>on</ex>tienda y a el
+                            q<ex>ue</ex> por dicha <lb break="yes"/>Sopiera el
+                            seguimie<ex>n</ex>to desta do<ex>n</ex><lb break="no"/>zella aq<ex>ue</ex>l segua sus amores y
+                            <lb break="yes"/>el otro se retraya dellos <lb break="yes"/></p>
+                </div>
+                <div type="chapitre" n="2">
+                    <head><hi rend="rubrique">Respuesta de grisel</hi>
+                    </head>
+                    <p><lb break="yes"/>Grisamo<ex>n</ex> v<ex>uest</ex>ras
+                        palabras traen <lb break="yes"/>co<ex>n</ex> sigo prueua
+                        del poco amor <lb break="yes"/>q<ex>ue</ex> co<ex>n</ex>
+                        Mirabella tenes por q<ex>ue</ex> q<ex>u</ex><hi rend="superscript">i</hi>en <lb break="yes"/>uerdaderame<ex>n</ex>te ama no se <lb break="yes"/>po<ex>n</ex>dria al peligro de no le caber <pb n="5v"/>
+                        <cb type="single-column"/><lb break="yes"/>la suerte /
+                        mas vos q<ex>ue</ex> a eso os <lb break="yes"/>offresceys paresce q<ex>ue</ex> no temistes <lb break="yes"/>la c<ex>on</ex>traria ve<ex>n</ex>tura
+                            q<ex>ue</ex> q<ex>ue</ex>dar os <lb break="yes"/>de
+                        fuera y el q<ex>ue</ex> no teme no A<lb break="no"/>ma /
+                        Mas yo v<ex>er</ex>daderamente <lb break="yes"/>muero no
+                        me plaze poner mi <lb break="yes"/>uida ala dicha de las
+                        suertes <lb break="yes"/>por q<ex>ue</ex>
+                        q<ex>ue</ex>sto q<ex>ue</ex> me Copiese el apar<lb break="no"/>tarme de amar no seria en <lb break="yes"/>mi mano por q<ex>ue</ex> ya mi uolun<lb break="no"/>tad no daria lugar a mi liber<lb break="no"/>tad q<ex>ue</ex> ajena Señoria la posea
+                        / <lb break="yes"/>mas uos q<ex>ue</ex> lo osays tomar
+                            Li<lb break="no"/>jero seria q<ex>ue</ex>daros de
+                        fuera y <lb break="yes"/>esta es verdadera suerte y
+                            prue<lb break="no"/>ua por do<ex>n</ex>de vos
+                        meresceys p<ex>er</ex><lb break="no"/>der
+                        aq<ex>ue</ex>lla q<ex>ue</ex> agora fyngida<lb break="no"/>me<ex>n</ex>te seguys / y yo no
+                            q<ex>u</ex><hi rend="superscript">i</hi>ero
+                            co<ex>n</ex>
+                        <pb n="6r"/>
+                        <cb type="single-column"/><lb break="yes"/>uos
+                            ningu<ex>n</ex>d partido pues q<ex>ue</ex> mas <lb break="yes"/>amo mas digname<ex>n</ex>te lo meresco
+                            <lb break="yes"/></p>
+                </div>
+                <div type="chapitre" n="3">
+                    <head><hi rend="rubrique">Responde grisamon</hi>
+                    </head>
+                    <p><lb break="yes"/>No creays ser ta<ex>n</ex> poco
+                            c<ex>on</ex>stante <lb break="yes"/>q<ex>ue</ex> se
+                        no me conosciese por mas <lb break="yes"/>dichoso
+                            q<ex>ue</ex> otro no me offresce<lb break="no"/>ria
+                        ala ue<ex>n</ex>tura de las suertes <lb break="yes"/>mas
+                            ta<ex>n</ex> cierto conoscia de mi <lb break="yes"/>q<ex>ue</ex>dar co<ex>n</ex> ella q<ex>ue</ex>
+                            ni<ex>n</ex>guna Cosa du<lb break="no"/>daua por
+                            q<ex>ue</ex> de mi dicha te<ex>n</ex>go <lb break="yes"/>tal seguridad de nu<ex>n</ex>ca me ser
+                            <lb break="yes"/>c<ex>on</ex>traria q<ex>ue</ex> por
+                        muchas y muchas <lb break="yes"/>La he fallado buena / y
+                            mayor<lb break="no"/>me<ex>n</ex>t<choice>
+                            <corr>e</corr>
+                            <sic/>
+                        </choice> lo fuera en esta en q<ex>ue</ex>
+                        ta<ex>n</ex>to <lb break="yes"/>me yua asy q<ex>ue</ex>
+                        conoscida ve<ex>n</ex>tu<lb break="no"/>ra yo pedia las
+                        suertes como q<ex>u</ex><hi rend="superscript">i</hi><lb break="no"/>en la tenia de su mano <pb n="6v"/>
+                        <cb type="single-column"/><lb break="yes"/></p>
+                </div>
+                <div type="chapitre" n="4">
+                    <head><hi rend="rubrique">Responde Grisel</hi>
+                    </head>
+                    <p><lb break="yes"/>Pues ahu<ex>n</ex> la razo<ex>n</ex>
+                            q<ex>ue</ex> agora po<lb break="no"/>neys por escusa
+                        de v<ex>uest</ex>ro yerro <lb break="yes"/>uos haze mas
+                            c<ex>on</ex>denado / por q<ex>ue</ex>
+                        <lb break="yes"/>todo ho<ex>n</ex>bre q<ex>ue</ex>
+                            uerdaderame<ex>n</ex>te <lb break="yes"/>ama es
+                        desdichado q<ex>ue</ex> todas ue<ex>n</ex><lb break="no"/>turas c<ex>on</ex>trarias lo enpez<subst hand="#self">
+                            <del>a</del>
+                            <add>e</add>
+                        </subst><ex>n</ex> / sie<ex>n</ex><lb break="no"/>pre
+                        alos menos dignos Amor <lb break="yes"/>les es fauorable
+                        / q<ex>ue</ex> no lo sabie<ex>n</ex><lb break="no"/>do
+                        dezir amar seguir sus fechos <lb break="yes"/>se
+                            haze<ex>n</ex> mejor q<ex>ue</ex> lo pyden / mas <lb break="yes"/>los q<ex>ue</ex>
+                            v<ex>er</ex>daderame<ex>n</ex>te mueren <lb break="yes"/>Ama<ex>n</ex>do el padescer
+                            lieua<ex>n</ex> por <lb break="yes"/>galardo<ex>n</ex> q<ex>ue</ex> amor no
+                            tie<ex>n</ex>ta a <lb break="yes"/>cadauno de los
+                            q<ex>ue</ex> siguen en mas <lb break="yes"/>de lo
+                            q<ex>ue</ex> pude<ex>n</ex> sufrir y alos
+                            q<ex>ue</ex> son <lb break="yes"/>de
+                        v<ex>uest</ex>ra calidad no les c<ex>on</ex>siente <lb break="yes"/>q<ex>ue</ex> pene<ex>n</ex> mucho por
+                            q<ex>ue</ex> los tales p<ex>re</ex>sto <pb n="7r"/>
+                        <cb type="single-column"/><lb break="yes"/>se retrahen
+                        de seguir en lugar <lb break="yes"/>do<ex>n</ex>de Caro
+                        se uende<ex>n</ex> / q<ex>ue</ex> los tales <lb break="yes"/>no lo podria<ex>n</ex> sufrir nin
+                            dispo<lb break="no"/>ner se alas passiones
+                            q<ex>ue</ex> yo y <lb break="yes"/>otros semejantes
+                        se disponen <lb break="yes"/>y por esto les
+                        c<ex>on</ex>uiene q<ex>ue</ex> sean di<lb break="no"/>chosos q<ex>ue</ex> ahu<ex>n</ex> no lo
+                            pedie<ex>n</ex>do les <lb break="yes"/>digan
+                            plaz<add hand="#self">e</add>me mas alos
+                            q<ex>ue</ex>l Co<lb break="no"/>nosce por muy
+                            co<ex>n</ex>sta<ex>n</ex>tes / y ta<ex>n</ex>to <lb break="yes"/>q<ex>ue</ex> donde aman muere<ex>n</ex>
+                        o ve<ex>n</ex>ze<ex>n</ex>
+                        <lb break="yes"/>a estos tales / o /
+                        disue<ex>n</ex>turas los <lb break="yes"/>sigue<ex>n</ex> / por q<ex>ue</ex> co<ex>n</ex> la
+                        grauedad <lb break="yes"/>de sus males conosce<ex>n</ex>
+                            q<ex>u</ex><hi rend="superscript">a</hi>nto basta
+                            <lb break="yes"/>la fuerza de su virtud / y a los
+                            <lb break="yes"/>q<ex>ue</ex> sin pena ama<ex>n</ex>
+                        no es menes<lb break="no"/>ter de p<ex>ro</ex>uar su
+                        poca pacie<ex>n</ex>cia <lb break="yes"/>q<ex>ue</ex>
+                            co<ex>n</ex> la menor fatiga q<ex>ue</ex> en los <lb break="yes"/>tales tra<ex>n</ex>zes les ueniesse
+                        luego <pb n="7v"/>
+                        <cb type="single-column"/><lb break="yes"/>se
+                            retraheria<ex>n</ex> del Campo sin <lb break="yes"/>v<ex>er</ex>gue<ex>n</ex>za y ta<ex>n</ex> alegres
+                        venzidos <lb break="yes"/>como ve<ex>n</ex>zedores asy
+                            q<ex>ue</ex> lo q<ex>ue</ex> yo <lb break="yes"/>por
+                        Caro p<ex>re</ex>cio he c<ex>on</ex>prado no
+                            q<ex>ue</ex><lb break="no"/>ro ponerle en aventura
+                        de suertes <lb break="yes"/></p>
+                </div>
+                </div>
+            <trailer>Fyn /</trailer>
+        </body>
+    </text>
+</TEI>

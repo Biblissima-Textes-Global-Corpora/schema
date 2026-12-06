@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.stoa.org/epidoc/schema/8.22/tei-epidoc.rng"
+  schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.stoa.org/epidoc/schema/8.22/tei-epidoc.rng"
+  schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Divus Claudius from De Vita Caesarum</title>
+        <title type="sub">Machine readable text</title>
+        <author>C. Suetonius Tranquillus</author>
+        <editor role="editor">Maximilian Ihm</editor>
+        <sponsor>Perseus Project, Tufts University</sponsor>
+        <principal>Gregory Crane</principal>
+        <respStmt>
+          <resp>Prepared under the supervision of</resp>
+          <name>Bridget Almas</name>
+          <name>Lisa Cerrato</name>
+          <name>William Merrill</name>
+          <name>David Smith</name>
+        </respStmt>
+        <funder n="org:FIPSE">Fund for the Improvement of Postsecondary Education</funder> 
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Trustees of Tufts University</publisher>
+        <pubPlace>Medford, MA</pubPlace>
+        <authority>Perseus Project</authority>
+        <date type="release">2000-08-01</date>
+      </publicationStmt>
+      
+
+      <sourceDesc>
+        <bibl><idno type="ISBN">3519018276</idno></bibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc><refsDecl n="CTS"><cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"><p>This pointer pattern extracts chapter</p></cRefPattern></refsDecl><refsDecl>
+        <!--<refState delim=" " unit="life"/>-->
+        <refState delim="." unit="chapter"/>
+        <refState unit="section"/>
+      </refsDecl>
+      
+    </encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+        <language ident="lat">Latin</language>
+        <language ident="grc">Greek</language>
+      </langUsage>
+    </profileDesc>
+
+    <revisionDesc>
+<change when="2016-11-18" who="Thibault Clérice">Capitains, CTS and Bump</change>
+      <change when="2014-10-01" who="Stella Dee">edited markup</change>
+      <change when="2014-07-01" who="Stella Dee">split speeches and converted to unicode</change>
+<change who="balmas01" when="2013-09-13">reverting texts back to pre_cts_reorg tagged version</change>
+<change who="gcrane" when="2011-01-17">start file</change>
+<change who="rsingh04" when="2009-12-08">moved more xml files around based on copyright status</change>
+<change who="packel" when="2005-07-25">Converted to XML</change>
+<change who="amahoney" when="2004-07-19">mark spaced type as quotes in Nero, more abbreviations</change>
+<change who="amahoney" when="2004-07-16">be consistent about abbreviation for Caius</change>
+<change who="amahoney" when="2004-04-22">for readability, remove editorial brackets within words</change>
+<change who="dbrooks" when="2004-04-03">Trying to fix the "book 1" error in ToC</change>
+<change who="amahoney" when="2004-04-02">turn books into milestones so they needn't show up in the short toc</change>
+<change who="yorkc" when="2003-07-01">Updated texts to TEI P4 and Perseus P4 extensions; minor cleanup (esp. character encodings and typos.)</change>
+<change who="amahoney" when="2000-03-07">fix section breaks, especially those in mid-word!</change>
+<change who="amahoney" when="2000-03-06">remove header so books show up in short toc (probably won't getthe actual lives)</change>
+
+<change who="dasmith" when="2000-03-04">Added separate funder entity to TEI header.</change>
+<change who="amahoney" when="2000-02-25">mark up a few features as examples of what can be done</change>
+<change who="amahoney" when="2000-02-22">fix refsdecl and divs for citation scheme, add n to "life" forabbreviation lookup</change>
+
+<change who="dasmith" when="2000-01-28">Sorry to have led the IDNO astray.</change>
+<change who="amahoney" when="1999-11-01">remove consecutive paragraph breaks at start of chapter</change>
+<change who="amahoney" when="1999-10-29">Add to repository;  SGML syntax minimally correct. </change>
+</revisionDesc>
+  </teiHeader>
+  <text xml:lang="lat">
+    <body><div xml:lang="lat" type="edition" n="urn:cts:latinLit:phi1348.abo015.perseus-lat2">
+      <div type="textpart" n="1" subtype="chapter">
+        <milestone n="1" unit="section"/>
+        <p>Patrem Claudi Caesaris Drusum, olim Decimum mox Neronem praenomine, Liuia, cum Augusto
+          grauida nupsisset, intra mensem tertium peperit, fuitque suspicio ex uitrico per adulterii
+          consuetudinem procreatum. statim certe uulgatus est uersus:</p>
+        <l><foreign xml:lang="grc">τοῖσ εὐτυχοῦσι καὶ τρίμηνα παιδία.</foreign>
+          <milestone n="2" unit="section"/> is Drusus in quaesturae praeturaeque honore dux Raetici,
+          deinde Germanici belli Oceanum septemtrionalem primus Romanorum ducum nauigauit transque
+          Rhenum fossas naui et immensi operis effecit, quae nunc adhuc Drusinae uocantur. hostem
+          etiam frequenter caesum ac penitus in intimas solitudines actum non prius destitit
+          insequi, quam species barbarae mulieris humana amplior uictorem tendere ultra sermone
+          Latino prohibuisset. <milestone n="3" unit="section"/> quas ob res ouandi ius et
+          triumphalia ornamenta percepit; ac post praeturam confestim inito consulatu atque
+          expeditione repetita supremum diem morbo obiit in aestiuis castris, quae ex eo Scelerata
+          sunt appellata. corpus eius per municipiorum coloniarumque primores suscipientibus obuiis
+          scribarum decuriis ad urbem deuectum sepultumque est in campo Martio. ceterum exercitus
+          honorarium ei tumulum excitauit, circa quem deinceps stato die quotannis miles decurreret
+          Galliarumque ciuitates publice supplicarent. praeterea senatus inter alia complura
+          marmoreum arcum cum tropaeis uia Appia decreuit et Germanici cognomen ipsi posterisque
+          eius. <milestone n="4" unit="section"/> fuisse autem creditur non minus gloriosi quam
+          ciuilis animi; nam ex hoste super uictorias opima quoque spolia captasse summoque saepius
+          discrimine duces Germanorum tota acie insectatus; nec dissimulasse umquam pristinum se rei
+          p. statum, quandoque posset, restituturum. unde existimo nonnullos tradere ausos,
+          suspectum eum Augusto reuocatumque ex prouincia et quia cunctaretur, interceptum ueneno.
+            <milestone n="5" unit="section"/> quod equidem magis ne praetermitterem rettuli, quam
+          quia uerum aut ueri simile putem, cum Augustus tanto opere et uiuum dilexerit, ut
+          coheredem semper filiis instituerit, sicut quondam in senatu professus est, et defunctum
+          ita pro contione laudauerit, ut deos precatus sit, similes ei Caesares suos facerent
+          sibique tam honestum quandoque exitum darent quam illi dedissent. nec contentus elogium
+          tumulo eius uersibus a se compositis insculpsisse, etiam uitae memoriam prosa oratione
+          composuit. <milestone n="6" unit="section"/></l>
+        <p>Ex Antonia minore complures quidem liberos tulit, uerum tres omnino reliquit: Germanicum,
+          Liuillam, Claudium.</p>
+      </div>
+      <div type="textpart" n="2" subtype="chapter">
+        <milestone n="1" unit="section"/>
+        <p>Claudius natus est Iullo Antonio Fabio Africano conss. Kal. Aug. Luguduni eo ipso die quo
+          primum ara ibi Augusto dedicata est, appellatusque Tiberius Claudius Drusus. mox fratre
+          maiore in Iuliam familiam adoptato Germanici cognomen assumpsit. infans autem relictus a
+          patre ac per omne fere pueritiae atque adulescentiae tempus uariis et tenacibus morbis
+          conflictatus est, adeo ut animo simul et corpore hebetato ne progressa quidem aetate ulli
+          publico priuatoque muneri habilis existimaretur. <milestone n="2" unit="section"/> diu
+          atque etiam post tutelam receptam alieni arbitrii et sub paedagogo fuit; quem barbarum et
+          olim superiumentarium ex industria sibi appositum, ut se quibuscumque de causis quam
+          saeuissime coerceret, ipse quodam libello conqueritur. ob hanc eandem ualitudinem et
+          gladiatorio munere, quod simul cum fratre memoriae patris edebat, palliolatus nouo more
+          praesedit; et togae uirilis die circa mediam noctem sine sollemni officio lectica in
+          Capitolium latus est.</p>
+      </div>
+      <div type="textpart" n="3" subtype="chapter">
+        <milestone n="1" unit="section"/>
+        <p>disciplinis tamen liberalibus ab aetate prima non mediocrem operam dedit ac saepe
+          experimenta cuiusque etiam publicauit. uerum ne sic quidem quicquam dignitatis assequi aut
+          spem de se commodiorem in posterum facere potuit. <milestone n="2" unit="section"/></p>
+        <p>Mater Antonia portentum eum hominis dictitabat, nec absolutum a natura, sed tantum
+          incohatum; ac si quem socordiae argueret, stultiorem aiebat filio suo Claudio. auia
+          Augusta pro despectissimo semper habuit, non affari nisi rarissime, non monere nisi acerbo
+          et breui scripto aut per internuntios solita. soror Liuilla cum audisset quandoque
+          imperaturum, tam iniquam et tam indignam sortem p. R. palam et clare detestata est. nam
+          auunculus maior Augustus quid de eo in utramque partem opinatus sit, quo certius
+          cognoscatur, capita ex ipsius epistulis posui.</p>
+      </div>
+      <div type="textpart" n="4" subtype="chapter">
+        <milestone n="1" unit="section"/>
+        <p>'Collocutus sum cum Tiberio, ut mandasti mea Liuia, quid nepoti tuo Tiberio faciendum
+          esset ludis Martialibus. consentit autem uterque nostrum, semel nobis esse statuendum,
+          quod consilium in illo sequamur. nam si est artius, ut ita dicam, holocleros, quid est
+          quod dubitemus, quin per eosdem articulos et gradus producendus sit, per quos frater eius
+          productus sit? <milestone n="2" unit="section"/> sin autem <foreign xml:lang="grc">ἠλαττῶσθαι</foreign> sentimus eum et <foreign xml:lang="grc">βεβλάφθαι καὶ εἰς            τὴν τοῦ σώματοσ καὶ εἰσ</foreign>
+          <foreign xml:lang="grc">τὴν τῆσ ψυχῆσ ἀρτιότητα</foreign>, praebenda materia
+          deridendi et illum et nos non est hominibus <foreign xml:lang="grc">τὰ</foreign>
+          <foreign xml:lang="grc">τοιαῦτα σκώπτειν καὶ μυκτηρίζειν εἰωθόσιν</foreign>. nam
+          semper aestuabimus, si de singulis articulis temporum deliberabimus, <foreign xml:lang="grc">μὴ προϋποκειμένου ἡμῖν</foreign> posse arbitremur eum gerere
+          honores necne. <milestone n="3" unit="section"/> in praesentia tamen quibus de rebus
+          consulis, curare eum ludis Martialibus triclinium sacerdotum non displicet nobis, si est
+          passurus se ab Siluani filio homine sibi affini admoneri, ne quid faciat quod conspici et
+          derideri possit. spectare eum circenses ex puluinari non placet nobis; expositus enim in
+          fronte prima spectaculorum conspicietur. in Albanum montem ire eum non placet nobis aut
+          esse Romae Latinarum diebus. cur enim non praeficitur urbi, si potest sequi fratrem suum
+          in montem? <milestone n="4" unit="section"/> habes nostras, mea Liuia, sententias, quibus
+          placet semel de tota re aliquid constitui, ne semper inter spem et metum fluctuemur.
+          licebit autem, si uoles, Antoniae quoque nostrae des hanc partem epistulae huius
+          legendam.' rursus alteris litteris: <milestone n="5" unit="section"/></p>
+        <p>'Tiberium adulescentem ego uero, dum tu aberis, cotidie inuitabo ad cenam, ne solus cenet
+          cum suo Sulpicio et Athenodoro. qui uellem diligentius et minus <foreign xml:lang="grc">μετεώρωσ</foreign> deligeret sibi aliquem, cuius motum et habitum et incessum
+          imitaretur. misellus <foreign xml:lang="grc">ἀτυχεῖ:</foreign> nam <foreign xml:lang="grc">ἐν τοῖσ</foreign>
+          <foreign xml:lang="grc">σπουδαίοισ</foreign>, ubi non aberrauit eius animus, satis
+          apparet <foreign xml:lang="grc">ἡ τῆσ ψυχῆσ αὐτοῦ εὐγένεια</foreign>.' item
+          tertiis litteris: <milestone n="6" unit="section"/></p>
+        <p>'Tiberium nepotem tuum placere mihi declamantem potuisse, peream nisi, mea Liuia,
+          admiror. nam qui tam <foreign xml:lang="grc">ἀσαφῶσ</foreign> loquatur, qui possit cum
+          declamat <foreign xml:lang="grc">σαφῶσ</foreign> dicere quae dicenda sunt, non uideo.'
+            <milestone n="7" unit="section"/></p>
+        <p>Nec dubium est, quid post haec Augustus constituerit et reliquerit eum nullo praeter
+          auguralis sacerdotii honore impertitum ac ne heredem quidem nisi inter tertios ac paene
+          extraneos <del>n</del>e parte sexta nuncuparet, legatoque non amplius quam octingentorum
+          sestertiorum prosecutus.</p>
+      </div>
+      <div type="textpart" n="5" subtype="chapter">
+        <milestone n="1" unit="section"/>
+        <p>Tiberius patruus petenti honores consularia ornamenta detulit; sed instantius legitimos
+          flagitanti id solum codicillis rescripsit, quadraginta aureos in Saturnalia et Sigillaria
+          misisse ei. tunc demum abiecta spe dignitatis ad otium concessit, modo in hortis et
+          suburbana domo, modo in Campaniae secessu delitescens, atque ex contubernio
+          sordidissimorum hominum super ueterem segnitiae notam ebrietatis quoque et aleae infamiam
+          subiit, cum interim, quanquam hoc modo agenti, numquam aut officium hominum aut reuerentia
+          publice defuit.</p>
+      </div>
+      </div></body>
+  </text>
+</TEI>

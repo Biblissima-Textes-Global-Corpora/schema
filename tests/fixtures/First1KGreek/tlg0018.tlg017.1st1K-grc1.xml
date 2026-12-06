@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="eng">
+
+    <fileDesc>
+  <titleStmt><title xml:lang="lat">De fuga et inventione</title>
+    <author xml:lang="lat">Philo Judaeus</author>
+  <editor>Paul Wendland</editor>
+    <funder>European Social Fund Saxony</funder>
+    <principal>Gregory Crane</principal>
+    <respStmt>
+      <persName xml:id="DDD">Digital Divide Data</persName>
+      <resp>Corrected and encoded the text</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Gregory Crane</persName>
+      <resp>Editor-in-Chief, Perseus Digital Library</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Matt Munson</persName>
+      <resp>Project Manager (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Annette Geßner</persName>
+      <resp>Project Assistant (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Thibault Clérice</persName>
+      <resp>Lead Developer (University of Leipzig)</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Bruce Robertson</persName>
+      <resp>Technical Advisor</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Greta Franzini</persName>
+      <resp>Project Manager (University of Leipzig), 2013-2014</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Frederik Baumgardt</persName>
+      <resp>Technical Manager (University of Leipzig), 2013-2015</resp>
+    </respStmt>
+    <respStmt>
+      <persName>Simona Stoyanova</persName>
+      <resp>Project Manager (University of Leipzig), 2015</resp>
+      <resp>Project Assistant (University of Leipzig), 2013-2014</resp>
+    </respStmt>
+      </titleStmt>
+      <publicationStmt>
+  <authority>University of Leipzig</authority>
+  <idno type="filename">tlg0018.tlg017.1st1K-grc1.xml</idno>
+  <availability>
+   <licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International
+   License</licence>
+  </availability>
+  <date>2014</date>
+  <publisher>University of Leipzig</publisher>
+  <pubPlace>Germany</pubPlace>
+  </publicationStmt>
+  <sourceDesc>
+  <listBibl>
+   <biblStruct>
+   <monogr>
+    <title xml:lang="lat">Philonis Alexandrini Opera Quae Supersunt</title>
+    <editor>
+    <persName>
+      <name>Paul Wendland</name>
+    </persName>
+    </editor>
+    <author xml:lang="lat">Philo Judaeus</author>
+    <imprint>
+    <publisher>Reimer</publisher>
+    <pubPlace>Berlin</pubPlace>
+    <date>1898</date>
+    </imprint>
+    <biblScope unit="volume">3</biblScope>
+   </monogr>
+     <ref target="https://babel.hathitrust.org/cgi/pt?id=hvd.32044054757612;view=2up;seq=146">Hathi Trust</ref>
+   </biblStruct>
+  </listBibl>
+  </sourceDesc>
+ </fileDesc>
+ <encodingDesc>
+  <p>Text encoded in accordance with the latest EpiDoc standards (January 2014)</p>
+     <refsDecl>
+        <citeStructure match="/TEI/text/body/div/div[@type='textpart'][@subtype='section']" use="@n" unit="section"/></refsDecl>
+    </encodingDesc>
+ <profileDesc>
+  <langUsage>
+  <language ident="grc">Greek</language>
+  <language ident="lat">Latin</language>
+  </langUsage>
+ </profileDesc>
+ <revisionDesc>
+  <change when="2026-06-16" who="Thibault Clérice">Adaptation to Dapytains format</change><change who="Gregory Crane" when="2023-08-01">Original text was generated with OCR in 2013 and many errors had crept in. GRC, through manual and automated methods, made more than 325 corrections. Markup was also refined and changed throughout.</change>
+  <change who="Lia H" when="2018-01-16">updated teiHeader</change>
+ </revisionDesc>
+ </teiHeader>
+  <text>
+    <body><div type="edition" n="urn:cts:greekLit:tlg0018.tlg017.1st1K-grc1" xml:lang="grc">
+
+
+<pb n="v.3.p.110"/>
+<head>ΦIΛΩNΟΣ</head>
+<head>ΠΕΡΙ ΦΥΓΗΣ ΚΑΙ ΕΥΡΕΣΕΩΣ</head>
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg017.1st1K-grc1" subtype="section" n="1">
+<p><milestone unit="altref" n="1"/> | „Καὶ ἐκάκωσεν αὐτὴν Σάρα, καὶ ἀπέδρα ἀπὸ προσώπου  <note xml:lang="lat" type="marginal">p.546 M.</note>
+αὐτῆς. εὗρε δὲ αὐτὴν ἄγγελος κυρίου ἐπὶ τῆς πηγῆς τοῦ ὕδατος ἐν
+τῇ ἐρήμῳ, ἐπὶ τῆς πηγῆς ἐν τῇ ὁδῷ Σούρ. καὶ εἶπεν αὐτῇ ὁ ἄγγελος
+κυρίου· παιδίσκη Σάρας, πόθεν ἔρχῃ, καὶ ποῦ πορεύῃ; καὶ εἶπεν·
+ἀπὸ προσώπου Σάρας τῆς κυρίας μου ἐγὼ ἀποδιδράσκω. εἶπε δὲ αὐτῇ <lb n="5"/>
+ὁ ἄγγελος κυρίου· ἀποστράφηθι πρὸς τὴν κυρίαν σου καὶ ταπεινώθητι
+ὑπὸ τὰς χεῖρας αὐτῆς. καὶ εἶπεν αὐτῇ ὁ ἄγγελος κυρίου· <add>ἰδοὺ</add> σὺ ἐν
+γαστρὶ ἔχεις, καὶ τέξῃ υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰσμαήλ, ὅτι
+ἐπήκουσε κύριος τῇ ταπεινώσει σου. οὗτος ἔσται ἀγροῖκος ἄνθρωπος·
+αἱ χεῖρες αὐτοῦ ἐπὶ πάντας καὶ αἱ χεῖρες πάντων ἐπ’ αὐτόν (Gen. 16, <lb n="10"/>
+ 6—12, ομ. 10).”</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg017.1st1K-grc1" subtype="section" n="2">
+<p>εἰρηκότες ἐν τῷ προτέρῳ τὰ πρέποντα περὶ τῶν
+προπαιδευμάτων καὶ περὶ κακώσεως, ἑξῆς τὸν περὶ φυγάδων ἀναγράψομεν
+τόπον. μέμνηται γὰρ πολλαχοῦ τῶν ἀποδιδρασκόντων, καθάπερ
+καὶ νῦν φάσκων ἐπὶ τῆς Ἄγαρ, ὅτι κακωθεῖσα „ἀπέδρα ἀπὸ προσώπου
+ τῆς κυρίας“.</p></div>
+
+<div type="textpart" xml:base="urn:cts:greekLit:tlg0018.tlg017.1st1K-grc1" subtype="section" n="3">
+<p>αἰτίας οὖν ἔγωγε τρεῖς εἶναι νομίζω φυγῆς, μῖσος, φόβον, <lb n="15"/>
+αἰδῶ. μίσει μὲν οὖν καὶ γυναῖκες ἄνδρας καὶ ἄνδρες γυναῖκας ἀπολείπουσι, φόβῳ δὲ τοὺς γονεῖς παῖδες καὶ δεσπότας οἰκέται, αἰδοῖ δὲ τοὺς
+ἑταίρους, ὁπότε μὴ καθ’ ἡδονήν τι πράξειαν αὐτοῖς, οἱ φίλοι· ἤδη δὲ
+<note xml:lang="mul" type="footnote">Φίλωνος . . . . . εὑρέσεως G, περὶ φυγάδων H
+<lb/>1 Σάρα H : Σάρρα G τοῦ προσώπου V
+<lb/>3 ἐν] τῆς ἐν v ὁδῶ om. G
+<lb/>4 #x003E; παιδίσκη ex LXX et quaest. in Gen. III §
+<lb/>28 conicio Σάρας H: Σάρρας G
+<lb/>5 Σάρας H: Σάρρας G
+<lb/>7 ἰδοὺ ex ἑ 204 et LXX addidi
+<lb/>8 τέξεις v 8.
+<lb/>9 ὅτι — σου om. H
+<lb/>11 προτέρῳ <add>βιβλίῳ</add> conicio 12.
+<lb/>13 ἀναγράψωμεν 
+<lb/>13 ὁ ἱερὸς λόγος addi vult Mang.
+<lb/>18 οἱ φίλοι αὐτοῖς H, sed β', α᾿ s. s.</note>  
+
+<pb n="v.3.p.111"/>
+καὶ πατέρας οἶδα διὰ τὸ ἁβροδίαιτον αὐστηρὸν καὶ φιλόσοφον βίον
+παίδων ἐκτραπομένους καὶ δι’ αἰδῶ τὸν ἀγρὸν πρὸ τῆς πόλεως οἰκεῖν
+ἑλομένους.</p></div>
+
+</div>  </body>   </text> </TEI>

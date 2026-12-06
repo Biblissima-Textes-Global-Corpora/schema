@@ -31,7 +31,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - name: Install
-        run: python -m venv .venv && .venv/bin/pip install pyyaml lxml saxonche pytest
+        run: python -m venv .venv && .venv/bin/pip install -r requirements.txt
       - name: Build the schema and the site   # everything the build needs is in vendor/
         run: make site
       - name: Tests

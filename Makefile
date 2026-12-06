@@ -5,7 +5,7 @@ PY = .venv/bin/python
 all: site
 
 venv:                ## once: python environment (also needs Java for jing, only for validation)
-	python3 -m venv .venv && .venv/bin/pip install -q saxonche pyyaml lxml pytest
+	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
 
 schema:              ## odd/biblissima.odd -> out/biblissima.rng, .sch (+ allow-lists for the adapters)
 	$(PY) scripts/build.py

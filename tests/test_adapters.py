@@ -89,5 +89,23 @@ def test_no_text_lost(f, adapted):
     """Adapters may drop apparatus readings and layout markers, never running text."""
     src = etree.parse(str(f)); _drop_excluded(src); _drop_excluded_seg(src); dst = etree.parse(str(adapted[f]))
     a = _text(src, ["rdg", "rdgGrp", "witDetail"])
+    for n in dst.xpath("//t:note[(@type='person' or @type='place') and @target]", namespaces={"t": TEI[1:-1]}):
+        n.getparent().remove(n) if n.tail is None else _remove_keep_tail(n)   # notes generated from header lists add text on purpose
     b = _text(dst, [])
     assert b == a, "text changed: %d vs %d chars" % (len(a), len(b))
+
+
+def test_lists_become_notes_next_to_names():
+    """Wauchier's header listPerson/listPlace -> a note at the first mention of each entry, no local #pointers left."""
+    import re
+    src = next((ROOT / "tests/fixtures/EditionLiSeintConfessor").glob("*.xml"))
+    dest = adapt.adapt("EditionLiSeintConfessor", src, ROOT / "out/_lists.xml")
+    tree = etree.parse(str(dest))
+    notes = tree.xpath("//t:note[@type='person' or @type='place']", namespaces={"t": TEI[1:-1]})
+    assert notes
+    for n in notes:
+        target = n.get("target")[1:]
+        assert tree.xpath("count(//t:name[@xml:id=$i])", i=target, namespaces={"t": TEI[1:-1]}) == 1
+    assert not tree.xpath("//t:name[starts-with(@ref,'#')]", namespaces={"t": TEI[1:-1]})
+    assert not tree.xpath("//t:listPerson|//t:listPlace", namespaces={"t": TEI[1:-1]})
+    assert not re.search(r"\(0\d", " ".join(notes[0].itertext()))

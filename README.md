@@ -31,6 +31,7 @@ Everything the build needs (TEI Stylesheets, TEI P5 source, Schematron XSLT, jin
 
 `xsl/common/normalize.xsl` turns a TEI file into the profile (header, closed lists, undeclared attributes removed, rules applied);
 `xsl/adapters/` has one stylesheet per corpus that adds what is specific to it. The website has a page that generates a starter adapter from a sample of your XML.
+Modules in `xsl/modules/` can be imported by an adapter: `lists-to-notes.xsl` turns header `listPerson` / `listPlace` (and `persName ref="#id"` mentions) into a note next to the first mention of each person or place.
 `xsl/common/allowed-elements.xsl` is generated from the ODD. HTML rendering: `xsl/common/biblissima-to-html.xsl` with the separate stylesheets in `css/`.
 
 ## Layout

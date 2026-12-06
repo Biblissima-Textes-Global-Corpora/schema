@@ -31,4 +31,5 @@ Tout ce dont la construction a besoin (feuilles TEI, source TEI P5, XSLT Schemat
 
 `xsl/common/normalize.xsl` transforme un fichier TEI vers le profil (en-tête, listes fermées, attributs non déclarés supprimés, règles appliquées) ;
 `xsl/adapters/` contient une feuille par corpus pour ce qui lui est propre. Le site a une page qui génère un adaptateur de départ à partir d'un échantillon de votre XML.
+Des modules dans `xsl/modules/` peuvent être importés par un adaptateur : `lists-to-notes.xsl` transforme les `listPerson` / `listPlace` de l'en-tête (et les mentions `persName ref="#id"`) en une note placée à côté de la première mention de chaque personne ou lieu.
 `xsl/common/allowed-elements.xsl` est généré depuis l'ODD. Rendu HTML : `xsl/common/biblissima-to-html.xsl` avec les feuilles séparées de `css/`.

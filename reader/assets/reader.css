@@ -84,7 +84,7 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-l { display: grid; grid-template-columns: 2.6em minmax(0, 1fr); column-gap: var(--bt-s2); max-width: 70ch; }
 .tx-l__n { font-family: var(--bt-font-ui); font-size: .6em; color: var(--bt-ink-faint); text-align: end; align-self: center; visibility: hidden; font-variant-numeric: tabular-nums; }
 .tx-l__n--5, .tx-l--n .tx-l__n, .all-lineno .tx-l__n { visibility: visible; }
-.tx-text { overflow-wrap: anywhere; }
+.tx-text { overflow-wrap: break-word; }
 .tx-l__t { text-indent: -1.2em; padding-inline-start: 1.2em; }
 .tx-p .tx-l, .tx-l:only-child { max-width: none; }
 

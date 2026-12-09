@@ -32,6 +32,15 @@ Everything the build needs (TEI Stylesheets, TEI P5 source, Schematron XSLT, jin
 `xsl/common/normalize.xsl` turns a TEI file into the profile (header, closed lists, undeclared attributes removed, rules applied);
 `xsl/adapters/` has one stylesheet per corpus that adds what is specific to it. The website has a page that generates a starter adapter from a sample of your XML.
 Modules in `xsl/modules/` can be imported by an adapter: `lists-to-notes.xsl` turns header `listPerson` / `listPlace` (and `persName ref="#id"` mentions) into a note next to the first mention of each person or place.
+
+The normaliser works in two passes: `common/normalize.xsl` (header, closed lists, attribute filtering, duets) then `common/repair.xsl` (content models: notes and line breaks that a place refuses move after their host, blocks inside `p` split it, loose text in a `div` goes in an `ab`, blocks after a `div` move into it). Duets keep one reading and its tag: `sic`+`corr` → `corr`, `orig`+`reg`/`norm` → `reg`, `abbr`+`expan` → `expan`. Citation schemes are kept equivalent for HookTest: every `refsDecl/citeStructure` is preserved, `cRefPattern` is converted to `citeStructure`, `xml:base` roots are dropped, and `@match`/`@use` follow any value the adapter normalises.
+
+Check a corpus end to end (adapter, RNG, Schematron, HookTest equivalence; needs [HookTest v2](https://github.com/cllg-project/hooktest) in `../hooktest2/env` or `$HOOKTEST_ENV`):
+
+```
+.venv/bin/python scripts/check_corpus.py <corpus> --n 30     # sample;  --all for every file
+.venv/bin/python scripts/hooktest_equiv.py before.xml after.xml
+```
 `xsl/common/allowed-elements.xsl` is generated from the ODD. HTML rendering: `xsl/common/biblissima-to-html.xsl` with the separate stylesheets in `css/`.
 
 ## Layout

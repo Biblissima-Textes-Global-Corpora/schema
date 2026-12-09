@@ -17,7 +17,10 @@
   Use it in an adapter, AFTER importing normalize.xsl (later imports win):
       <xsl:import href="../common/normalize.xsl"/>
       <xsl:import href="../modules/lists-to-notes.xsl"/>
-  Parameters: $note-lang-dates (separator text) can be left alone.
+  - speakers: a list of speakers (listPerson type="speakers", or entries only pointed to by sp/@who) has no mention to
+    carry a note: an sp that has no <speaker> gets one with the entry's name, and the dangling @who is dropped.
+  - listPerson / listPlace / listOrg that describe the edition itself (editors in sourceDesc) are not text: the header
+    is rebuilt by normalize.xsl, so they simply disappear.
 -->
 <xsl:stylesheet version="3.0"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -83,11 +86,22 @@
     <xsl:next-match/>
     <xsl:for-each select="descendant-or-self::*[lton:is-first(.)][lton:anchor(.) is current()]">
       <xsl:variable name="entry" select="key('entry', substring(@ref, 2))[1]"/>
-      <note type="{if (self::tei:placeName) then 'place' else 'person'}" target="#{lton:id(.)}">
+      <note type="{if (self::tei:placeName) then 'place' else if (self::tei:orgName) then 'org' else 'person'}" target="#{lton:id(.)}">
         <xsl:value-of select="lton:note-text($entry)"/>
       </note>
     </xsl:for-each>
   </xsl:template>
+
+  <!-- speakers -->
+  <xsl:template match="tei:sp[@who][not(tei:speaker)]" priority="10">
+    <xsl:variable name="entry" select="key('entry', substring(@who, 2))[1]"/>
+    <sp>
+      <xsl:apply-templates select="@xml:lang"/>
+      <xsl:if test="$entry"><speaker><xsl:value-of select="lton:note-text($entry)"/></speaker></xsl:if>
+      <xsl:apply-templates select="node()"/>
+    </sp>
+  </xsl:template>
+  <xsl:template match="tei:sp[@who][tei:speaker]/@who" priority="10"/>
 
   <!-- 2. the names themselves -->
   <xsl:template match="tei:persName | tei:placeName | tei:orgName" priority="10">

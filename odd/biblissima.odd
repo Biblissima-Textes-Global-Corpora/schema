@@ -1992,6 +1992,9 @@
                   <valItem ident="no"/>
                 </valList>
               </attDef>
+              <attDef ident="ed" mode="add" usage="opt">
+                <datatype maxOccurs="unbounded"><dataRef key="teidata.word"/></datatype>
+              </attDef>
               <attDef ident="n" mode="add" usage="opt">
                 <datatype maxOccurs="1"><dataRef key="teidata.text"/></datatype>
               </attDef>
@@ -2024,6 +2027,9 @@
             </classes>
             <content><empty/></content>
             <attList>
+              <attDef ident="ed" mode="add" usage="opt">
+                <datatype maxOccurs="unbounded"><dataRef key="teidata.word"/></datatype>
+              </attDef>
               <attDef ident="n" mode="add" usage="opt">
                 <datatype maxOccurs="1"><dataRef key="teidata.text"/></datatype>
               </attDef>
@@ -2066,7 +2072,7 @@
               </attDef>
               <attDef ident="unit" mode="add" usage="req">
                 <datatype><dataRef key="teidata.enumerated"/></datatype>
-                <valList type="closed">
+                <valList type="semi">
                   <valItem ident="section"/>
                   <valItem ident="subsection"/>
                   <valItem ident="chapter"/>
@@ -3106,7 +3112,7 @@
             <constraintSpec ident="names.note.1" scheme="isoschematron" mode="add">
               <constraint>
                 <sch:pattern id="bib-names-note-1">
-                  <sch:rule context="tei:note[@type=(&#x27;person&#x27;,&#x27;place&#x27;)]">
+                  <sch:rule context="tei:note[@type=(&#x27;person&#x27;,&#x27;place&#x27;,&#x27;org&#x27;)]">
                     <sch:assert test="@target">Une note de personne ou de lieu doit avoir @target renvoyant à sa mention. / A person/place note must have @target pointing to its mention.</sch:assert>
                   </sch:rule>
                 </sch:pattern>
@@ -3138,6 +3144,7 @@
                   <valItem ident="philological"/>
                   <valItem ident="person"/>
                   <valItem ident="place"/>
+                  <valItem ident="org"/>
                 </valList>
               </attDef>
             </attList>

@@ -8,6 +8,7 @@
 -->
 <xsl:stylesheet version="3.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="tei">
   <xsl:import href="../common/normalize.xsl"/>
+  <xsl:import href="../modules/lists-to-notes.xsl"/>
 
   <xsl:template match="tei:seg[@type = 'choice']">
     <xsl:variable name="base" select="tei:seg[@type = 'base-text']"/>

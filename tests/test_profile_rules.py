@@ -68,7 +68,6 @@ def test_baseline_is_valid():
     ('<p><choice><orig>a</orig><reg>b</reg></choice></p>', "orig next to reg"),
     ('<p><sic>a</sic></p>', "sic alone"),
     ('<p><lb type="paragraph"/>x</p>', "lb as paragraph separator"),
-    ('<p><milestone unit="para" n="1"/></p>', "milestone unit alias"),
     ('<p><w>x</w></p>', "tokens are off"),
     ('<p><persName>x</persName></p>', "persName no longer exists"),
     ('<p><placeName>x</placeName></p>', "placeName no longer exists"),

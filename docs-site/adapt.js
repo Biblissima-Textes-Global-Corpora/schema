@@ -53,7 +53,7 @@
     s.addEventListener("change", function () { choice[key] = s.value; gen(); });
     return s;
   }
-  var pre = h("pre", { class: "xml" }), standalone = h("input", { type: "checkbox" }), path = h("input", { type: "text", value: "normalize.xsl", size: 30 });
+  var pre = h("pre", { class: "xml" }), standalone = h("input", { type: "checkbox" }), lists = h("input", { type: "checkbox" }), path = h("input", { type: "text", value: "normalize.xsl", size: 30 });
   function draw(errors) {
     out.innerHTML = ""; choice = {};
     errors.forEach(function (m) { out.appendChild(h("p", { class: "err", text: m })); });
@@ -84,7 +84,8 @@
     }
     out.appendChild(h("h2", { text: L.xsl }));
     out.appendChild(h("div", { class: "row" }, [h("label", {}, [standalone, " " + L.standalone]), h("label", {}, [L.path + " ", path])]));
-    standalone.onchange = gen; path.oninput = gen;
+    out.appendChild(h("div", { class: "row" }, [h("label", {}, [lists, " " + L.lists])]));
+    lists.checked = true; lists.onchange = gen; standalone.onchange = gen; path.oninput = gen;
     out.appendChild(pre);
     out.appendChild(h("button", { class: "ghost", text: L.download, onclick: download }));
     gen();
@@ -94,7 +95,7 @@
     X.push('<?xml version="1.0" encoding="UTF-8"?>');
     X.push('<xsl:stylesheet version="3.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="http://www.tei-c.org/ns/1.0" xmlns:tei="http://www.tei-c.org/ns/1.0" exclude-result-prefixes="tei">');
     if (standalone.checked) X.push('  <xsl:mode on-no-match="shallow-copy"/>');
-    else X.push('  <!-- the common normaliser: header, closed lists, removal of undeclared attributes -->\n  <xsl:import href="' + path.value + '"/>');
+    else X.push('  <!-- the common normaliser: header, closed lists, removal of undeclared attributes -->\n  <xsl:import href="' + path.value + '"/>' + (lists.checked ? '\n  <!-- header lists of people, places, organisations become notes next to the names; speaker lists give sp/speaker -->\n  <xsl:import href="' + path.value.replace(/common\/normalize\.xsl$/, "modules/lists-to-notes.xsl").replace(/(^|\/)normalize\.xsl$/, "$1lists-to-notes.xsl") + '"/>' : ""));
     var ek = Object.keys(choice).filter(function (k) { return k.indexOf("e:") === 0; }), ak = Object.keys(choice).filter(function (k) { return k.indexOf("a:") === 0; });
     if (ek.length) X.push("\n  <!-- elements the schema does not know -->");
     ek.forEach(function (k) {

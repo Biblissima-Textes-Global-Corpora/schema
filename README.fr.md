@@ -32,4 +32,13 @@ Tout ce dont la construction a besoin (feuilles TEI, source TEI P5, XSLT Schemat
 `xsl/common/normalize.xsl` transforme un fichier TEI vers le profil (en-tête, listes fermées, attributs non déclarés supprimés, règles appliquées) ;
 `xsl/adapters/` contient une feuille par corpus pour ce qui lui est propre. Le site a une page qui génère un adaptateur de départ à partir d'un échantillon de votre XML.
 Des modules dans `xsl/modules/` peuvent être importés par un adaptateur : `lists-to-notes.xsl` transforme les `listPerson` / `listPlace` de l'en-tête (et les mentions `persName ref="#id"`) en une note placée à côté de la première mention de chaque personne ou lieu.
+
+Le normaliseur travaille en deux passes : `common/normalize.xsl` (en-tête, listes fermées, filtrage des attributs, duos) puis `common/repair.xsl` (modèles de contenu : les notes et sauts de ligne qu'un endroit refuse passent après leur hôte, les blocs dans un `p` le coupent, le texte libre d'un `div` va dans un `ab`, les blocs après un `div` entrent dans celui-ci). Les duos gardent une lecture et sa balise : `sic`+`corr` → `corr`, `orig`+`reg`/`norm` → `reg`, `abbr`+`expan` → `expan`. Les schémas de citation restent équivalents pour HookTest : tout `refsDecl/citeStructure` est conservé, `cRefPattern` est converti en `citeStructure`, les racines `xml:base` sont supprimées et `@match`/`@use` suivent les valeurs normalisées.
+
+Vérifier un corpus de bout en bout (adaptateur, RNG, Schematron, équivalence HookTest ; nécessite [HookTest v2](https://github.com/cllg-project/hooktest) dans `../hooktest2/env` ou `$HOOKTEST_ENV`) :
+
+```
+.venv/bin/python scripts/check_corpus.py <corpus> --n 30     # échantillon ;  --all pour tous les fichiers
+.venv/bin/python scripts/hooktest_equiv.py avant.xml apres.xml
+```
 `xsl/common/allowed-elements.xsl` est généré depuis l'ODD. Rendu HTML : `xsl/common/biblissima-to-html.xsl` avec les feuilles séparées de `css/`.

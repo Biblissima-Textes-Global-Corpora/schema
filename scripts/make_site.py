@@ -321,6 +321,7 @@ def adapt_page(lang, u):
                          "drop": "supprimer avec son contenu" if fr else "delete with its content", "rename": "renommer en" if fr else "rename to", "keep": "supprimer l'attribut" if fr else "drop the attribute",
                          "count": "occurrences" if fr else "occurrences", "xsl": "Feuille XSL générée" if fr else "Generated XSL", "download": "Télécharger" if fr else "Download",
                          "path": "Chemin de normalize.xsl" if fr else "Path to normalize.xsl", "standalone": "Feuille autonome (sans normalize.xsl)" if fr else "Standalone stylesheet (without normalize.xsl)",
+                         "lists": "Listes de personnes, lieux et organisations de l'en-tête → notes à côté des noms (module lists-to-notes.xsl)" if fr else "Header lists of people, places and organisations → notes next to the names (module lists-to-notes.xsl)",
                          "parse": "XML mal formé :" if fr else "Malformed XML:", "in": "dans" if fr else "in", "only": "Tout est permis, il ne reste rien à adapter." if fr else "Everything is allowed: nothing to adapt."}, ensure_ascii=False)
     return ("<h1>%s</h1>%s<div id='adapter' data-lang='%s' data-labels='%s'></div>%s<script src='../assets/schema-data.js'></script><script src='../assets/adapt.js'></script>" %
             (e(u["adapt"]), intro, lang, e(labels, quote=True), how))

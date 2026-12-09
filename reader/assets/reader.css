@@ -14,6 +14,8 @@
   --tx-del: #b3261e;       --tx-del-bg: #f8e6e4;
   --tx-stage: #a4262c;     --tx-stage-bg: #f6e6e4;
   --tx-speaker: #17375e;
+  --tx-person: #8a2a64; --tx-person-bg: #f6e4ef;
+  --tx-place: #1b6e6e; --tx-place-bg: #ddf0ee;
   --tx-rail-w: 300px;
 }
 :root[data-theme="dark"] {
@@ -28,6 +30,8 @@
   --tx-del: #f0908a;       --tx-del-bg: #3a1917;
   --tx-stage: #e5908a;     --tx-stage-bg: #3a1c1b;
   --tx-speaker: #9fc1ea;
+  --tx-person: #e59ac8; --tx-person-bg: #3a1a2e;
+  --tx-place: #7fd0c8; --tx-place-bg: #15302e;
 }
 
 /* ------------------------------------------------------------------ page shell */
@@ -113,7 +117,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-hi--rubricated { color: var(--bt-accent); } .tx-hi--overline { text-decoration: overline; } .tx-hi--spaced { letter-spacing: .12em; }
 .tx-hi--initial { font-size: 2em; line-height: 1; float: left; margin-inline-end: .08em; color: var(--bt-accent); }
 .tx-foreign { font-style: italic; } .tx-quote { quotes: '«\202F' '\202F»' '‹\202F' '\202F›'; }
-.tx-name { font-variant: small-caps; letter-spacing: .02em; }
 .tx-ref-inline { color: var(--bt-blue); } .tx-nref { font-family: var(--bt-font-ui); }
 
 /* ------------------------------------------------------------------ annotations */
@@ -132,11 +135,10 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-a--supplied[data-reason="lost"]::after, .tx-a--supplied[data-reason="undefined"]::after { content: ']'; }
 .tx-a--surplus::before { content: '{'; } .tx-a--surplus::after { content: '}'; }
 .tx-a--del::before { content: '⟦'; } .tx-a--del::after { content: '⟧'; }
-.tx-a--add::before { content: '\\'; } .tx-a--add::after { content: '/'; }
 .tx-a--add[data-place^="above"]::before, .tx-a--add[data-place^="sup"]::before, .tx-a--add[data-place^="over"]::before { content: '`'; }
 .tx-a--add[data-place^="above"]::after, .tx-a--add[data-place^="sup"]::after, .tx-a--add[data-place^="over"]::after { content: '´'; }
 .tx-a--supplied::before, .tx-a--supplied::after, .tx-a--surplus::before, .tx-a--surplus::after, .tx-a--del::before, .tx-a--del::after,
-.tx-a--add::before, .tx-a--add::after { color: var(--k); }
+
 /* editorial resolution of the source (expanded, corrected, regularised): italic with a dashed underline */
 .tx-a--expan, .tx-a--abbr, .tx-a--corr, .tx-a--reg { font-style: italic; text-decoration: underline dashed var(--k); text-underline-offset: .22em; text-decoration-thickness: 1px; }
 
@@ -213,3 +215,14 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-legend dt { font-family: var(--bt-font-text); font-size: 1.15em; color: var(--bt-ink); white-space: nowrap; }
 .tx-legend dd { margin: 0; color: var(--bt-ink-soft); }
 .tx-side details > summary { cursor: pointer; font-size: var(--bt-fs-xs); text-transform: uppercase; letter-spacing: .06em; color: var(--bt-ink-faint); font-weight: 600; }
+
+/* people and places: the name is the anchor of its biographical note */
+.tx-name--person { --k: var(--tx-person); --bg: var(--tx-person-bg); text-decoration: underline solid var(--tx-person); text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.tx-name--place { --k: var(--tx-place); --bg: var(--tx-place-bg); text-decoration: underline double var(--tx-place); text-underline-offset: .22em; }
+.tx-name--noted { cursor: pointer; font-weight: 500; }
+.tx-aside--person { --k: var(--tx-person); --bg: var(--tx-person-bg); } .tx-aside--place { --k: var(--tx-place); --bg: var(--tx-place-bg); }
+.tx-feat__item--person { --k: var(--tx-person); } .tx-feat__item--place { --k: var(--tx-place); }
+.tx-chip--person { --c: var(--tx-person); --c-bg: var(--tx-person-bg); } .tx-chip--place { --c: var(--tx-place); --c-bg: var(--tx-place-bg); }
+
+/* additions: only text written above the line gets Leiden's `…´; others are just green */
+.tx-a--add { color: var(--tx-add); }

@@ -36,7 +36,7 @@ def test_every_note_has_a_side_note(f, render):
     page = render(f)
     src = etree.parse(str(f))
     expected = sum(len(src.xpath("//t:text//t:%s[not(ancestor::t:note)]" % k, namespaces={"t": TEI[1:-1]})) for k in ANNOTATED)
-    anchors = page.xpath("//div[contains(@class,'tx-text')]//a[@data-aside]")
+    anchors = page.xpath("//div[contains(@class,'tx-text')]//*[@data-aside]")
     asides = page.xpath("//aside[@data-for]")
     assert len(asides) == expected
     assert len(anchors) == len(asides)

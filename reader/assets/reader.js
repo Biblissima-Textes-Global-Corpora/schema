@@ -91,7 +91,7 @@
   var SELECT = {
     note: '.tx-a--note', corr: '.tx-a--corr', reg: '.tx-a--reg', expan: '.tx-a--expan, .tx-a--abbr', supplied: '.tx-a--supplied',
     gap: '.tx-a--gap', unclear: '.tx-a--unclear', add: '.tx-a--add', del: '.tx-a--del, .tx-a--surplus', stage: '.tx-a--stage',
-    speaker: '.tx-sp__who', pb: '.tx-pb'
+    speaker: '.tx-sp__who', pb: '.tx-pb', person: '.tx-name--person', place: '.tx-name--place'
   };
   var cursor = {};                  // kind -> index of the last occurrence reached
   function offset() { return document.querySelector('.bt-header').offsetHeight + 90; }
@@ -117,6 +117,7 @@
     item.classList.add('is-on');
     item.querySelector('.tx-feat__pos').textContent = (i + 1).toLocaleString('en') + ' / ' + els.length.toLocaleString('en');
     if (el.dataset.aside) open(el);
+    else if (el.classList.contains('tx-name')) setActive(null);
   }
   document.querySelectorAll('.tx-feat__item').forEach(function (item) {
     item.addEventListener('click', function (e) {

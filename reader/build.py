@@ -18,7 +18,7 @@ import adapt
 TEI = "{http://www.tei-c.org/ns/1.0}"
 LANGS = {"grc": ("Greek", "greek"), "lat": ("Latin", "latin"), "fro": ("Old French", "oldfr"), "spa": ("Spanish", "other")}
 GENRES = {"drama": "Drama", "poem": "Poetry", "prose": "Prose", "manuscript": "Manuscript", "fragments": "Fragments"}
-CHIPS = [("note", "notes"), ("speaker", "speakers"), ("corr", "corrections"), ("expan", "abbreviations"), ("supplied", "supplied"),
+CHIPS = [("note", "notes"), ("person", "people"), ("place", "places"), ("speaker", "speakers"), ("corr", "corrections"), ("expan", "abbreviations"), ("supplied", "supplied"),
          ("gap", "gaps"), ("add", "additions"), ("del", "deletions"), ("stage", "stage directions"), ("reg", "regularised")]
 
 HEAD = """<!DOCTYPE html>
@@ -55,25 +55,29 @@ LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-l
 <dt><span class="tx-a tx-a--supplied" data-reason="omitted">abc</span></dt><dd>omitted by the source, supplied</dd>
 <dt><span class="tx-a tx-a--surplus">abc</span></dt><dd>surplus in the source</dd>
 <dt><span class="tx-a tx-a--del">abc</span></dt><dd>deleted in the source</dd>
-<dt><span class="tx-a tx-a--add">abc</span></dt><dd>added by the scribe</dd>
+<dt><span class="tx-a tx-a--add" data-place="above">abc</span></dt><dd>added above the line</dd>
+<dt><span class="tx-a tx-a--add">abc</span></dt><dd>added by the scribe (same line)</dd>
 <dt><span class="tx-a tx-a--unclear">a\u0323b\u0323c\u0323</span></dt><dd>unclear letters</dd>
 <dt><span class="tx-a tx-a--gap">[.3]</span> <span class="tx-a tx-a--gap">[---]</span></dt><dd>lost characters: counted, or unknown</dd>
 <dt><span class="tx-a tx-a--gap">...</span></dt><dd>illegible characters</dd>
 <dt><span class="tx-a tx-a--expan">abc</span></dt><dd>expanded abbreviation</dd>
 <dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
 <dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
+<dt><span class="tx-name tx-name--person tx-name--noted">Martin</span></dt><dd>person (first mention: biography in the margin)</dd>
+<dt><span class="tx-name tx-name--place tx-name--noted">Tours</span></dt><dd>place (first mention: note in the margin)</dd>
 <dt><span class="tx-nref">1</span></dt><dd>editorial note, in the margin</dd>
 <dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>
 </dl></details></section>"""
 
 def meta(path):
-    t = etree.parse(str(path))
+    t = tree = etree.parse(str(path))
     ns = {"t": TEI[1:-1]}
     first = lambda xp: next((" ".join(x.itertext()).split() for x in t.xpath(xp, namespaces=ns)), [])
     return {"title": " ".join(first("//t:titleStmt/t:title")), "author": " ".join(first("//t:titleStmt/t:author")),
             "editor": " ".join(first("//t:titleStmt/t:editor")),
             "n": {k: len(t.xpath("//t:text//t:%s" % k, namespaces=ns)) for k in
                   ("note", "corr", "reg", "expan", "abbr", "supplied", "gap", "add", "del", "stage", "sp", "l", "lb")},
+            "names": {t: len(tree.xpath("//t:text//t:name[@type='%s']" % t, namespaces=ns)) for t in ("person", "place")},
             "speakers": len({" ".join(s.itertext()).strip() for s in t.xpath("//t:text//t:speaker", namespaces=ns)})}
 
 def lang_tag(code):
@@ -83,7 +87,7 @@ def lang_tag(code):
 def chips(m):
     out = []
     for k, label in CHIPS:
-        n = m["speakers"] if k == "speaker" else m["n"].get("expan", 0) + m["n"].get("abbr", 0) if k == "expan" else m["n"].get(k, 0)
+        n = m["names"].get(k, 0) if k in ("person", "place") else m["speakers"] if k == "speaker" else m["n"].get("expan", 0) + m["n"].get("abbr", 0) if k == "expan" else m["n"].get(k, 0)
         if n: out.append('<span class="tx-chip tx-chip--%s">%s %s</span>' % (k, format(n, ","), label))
     return "".join(out)
 

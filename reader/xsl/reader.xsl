@@ -30,6 +30,9 @@
   <xsl:param name="toc-max" select="160" as="xs:integer"/>
 
   <xsl:key name="by-id" match="*" use="generate-id()"/>
+  <!-- a person/place note points to the first mention of the entity (name/@xml:id) -->
+  <xsl:key name="by-xmlid" match="*[@xml:id]" use="@xml:id"/>
+  <xsl:key name="entity-note" match="note[@type = ('person', 'place')][@target]" use="substring-after(@target, '#')"/>
 
   <!-- ===================================================================== document -->
   <xsl:template match="/TEI">
@@ -78,7 +81,9 @@
   <xsl:template name="features">
     <xsl:variable name="t" select="text"/>
     <xsl:variable name="rows" as="element()*">
-      <f kind="note"     n="{count($t//note)}"                         label="Editorial notes"/>
+      <f kind="note"     n="{count($t//note[not(@type = ('person', 'place'))])}" label="Editorial notes"/>
+      <f kind="person"   n="{count($t//name[@type = 'person'])}"             label="People"/>
+      <f kind="place"    n="{count($t//name[@type = 'place'])}"              label="Places"/>
       <f kind="corr"     n="{count($t//corr)}"                         label="Corrections"/>
       <f kind="reg"      n="{count($t//reg)}"                          label="Regularised spellings"/>
       <f kind="expan"    n="{count($t//expan) + count($t//abbr)}"      label="Abbreviations"/>
@@ -219,8 +224,9 @@
   </xsl:template>
 
   <!-- ===================================================================== editorial interventions -->
+  <xsl:template match="note[@type = ('person', 'place')][@target]"/>
   <xsl:template match="note">
-    <a class="tx-a tx-a--note tx-nref" href="#s-{generate-id()}" data-aside="{generate-id()}"><xsl:number level="any" count="note" from="body"/></a>
+    <a class="tx-a tx-a--note tx-nref" href="#s-{generate-id()}" data-aside="{generate-id()}"><xsl:number level="any" count="note[not(@type = ('person', 'place'))]" from="body"/></a>
   </xsl:template>
 
   <!-- Leiden conventions, drawn by the stylesheet: [lost]  ⟨omitted⟩  {surplus}  ⟦erased⟧  \added/  (expanded)  dotted letters = unclear -->
@@ -255,7 +261,15 @@
   <xsl:template match="foreign"><i class="tx-foreign"><xsl:call-template name="lang-attr"/><xsl:apply-templates/></i></xsl:template>
   <xsl:template match="quote"><q class="tx-quote"><xsl:call-template name="lang-attr"/><xsl:apply-templates/></q></xsl:template>
   <xsl:template match="title"><cite class="tx-title"><xsl:apply-templates/></cite></xsl:template>
-  <xsl:template match="name"><span class="tx-name tx-name--{(@type, 'x')[1]}"><xsl:apply-templates/></span></xsl:template>
+  <xsl:template match="name">
+    <xsl:variable name="n" select="key('entity-note', @xml:id)[1]"/>
+    <xsl:choose>
+      <xsl:when test="@xml:id and $n">
+        <span class="tx-a tx-name tx-name--{(@type, 'x')[1]} tx-name--noted" data-aside="{generate-id($n)}"><xsl:apply-templates/></span>
+      </xsl:when>
+      <xsl:otherwise><span class="tx-name tx-name--{(@type, 'x')[1]}"><xsl:apply-templates/></span></xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
   <xsl:template match="num"><span class="tx-num"><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="ref"><span class="tx-ref-inline"><xsl:apply-templates/></span></xsl:template>
   <xsl:template match="bibl | listWit | witness"><span class="tx-bibl"><xsl:apply-templates/></span></xsl:template>
@@ -277,9 +291,17 @@
     </aside>
   </xsl:template>
 
+  <xsl:template match="note[@type = ('person', 'place')][@target]" mode="aside" priority="2">
+    <xsl:variable name="name" select="key('by-xmlid', substring-after(@target, '#'))[1]"/>
+    <xsl:call-template name="aside-shell">
+      <xsl:with-param name="kind" select="string(@type)"/>
+      <xsl:with-param name="label" select="concat(if (@type = 'place') then 'Place' else 'Person', ' · ', normalize-space($name))"/>
+      <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
+    </xsl:call-template>
+  </xsl:template>
   <xsl:template match="note" mode="aside">
     <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label"><xsl:number level="any" count="note" from="body"/>. <xsl:value-of select="(@type[. != 'editorial'], 'Editorial note')[1]"/></xsl:with-param>
+      <xsl:with-param name="label"><xsl:number level="any" count="note[not(@type = ('person', 'place'))]" from="body"/>. <xsl:value-of select="(@type[. != 'editorial'], 'Editorial note')[1]"/></xsl:with-param>
       <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
     </xsl:call-template>
   </xsl:template>

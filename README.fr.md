@@ -42,3 +42,17 @@ Vérifier un corpus de bout en bout (adaptateur, RNG, Schematron, équivalence H
 .venv/bin/python scripts/hooktest_equiv.py avant.xml apres.xml
 ```
 `xsl/common/allowed-elements.xsl` est généré depuis l'ODD. Rendu HTML : `xsl/common/biblissima-to-html.xsl` avec les feuilles séparées de `css/`.
+
+## Vue de lecture (preuve de concept)
+
+`reader/` affiche des textes adaptés au profil avec le design de poc-front (`tokens.css`, `base.css`) : une XSL
+(`reader/xsl/reader.xsl`), une feuille de style (`reader/assets/reader.css`) et un petit script. 16 exemples tirés des
+dépôts (théâtre, vers et prose grecs et latins, textes en français médiéval et ibériques, transcriptions de manuscrits,
+fragments) sont listés dans `reader/samples.json` ; leur TEI adapté est dans `reader/samples/`. Corrections, régularisations,
+abréviations, texte restitué, lacunes, ajouts, suppressions, didascalies et notes sont soulignés dans le texte et expliqués
+dans une colonne marginale ; locuteurs, pages et lignes de la source s'activent à la demande.
+
+    make reader          # construit reader/site (ouvrir reader/site/index.html, ou `make serve-reader`)
+    make reader ADAPT=--adapt   # relance d'abord les adaptateurs depuis corpora/
+
+Le profil ne garde qu'une leçon par paire, la marge dit donc « corrigé » ou « développé » sans montrer l'original.

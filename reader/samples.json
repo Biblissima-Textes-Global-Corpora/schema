@@ -1,0 +1,130 @@
+[
+ {
+  "id": "sophocles-electra",
+  "corpus": "canonical-greekLit",
+  "src": "corpora/canonical-greekLit/data/tlg0011/tlg005/tlg0011.tlg005.perseus-grc2.xml",
+  "genre": "drama",
+  "lang": "grc",
+  "focus": "Greek tragedy: speakers, strophe/antistrophe structure, line numbers"
+ },
+ {
+  "id": "plautus",
+  "corpus": "canonical-latinLit",
+  "src": "corpora/canonical-latinLit/data/phi0119/phi007/phi0119.phi007.perseus-lat2.xml",
+  "genre": "drama",
+  "lang": "lat",
+  "focus": "Latin comedy: many speakers, scene divisions"
+ },
+ {
+  "id": "hesiod",
+  "corpus": "canonical-greekLit",
+  "src": "corpora/canonical-greekLit/data/tlg0020/tlg001/tlg0020.tlg001.perseus-grc2.xml",
+  "genre": "poem",
+  "lang": "grc",
+  "focus": "Hexameter poem: line numbers, additions and deletions of the source"
+ },
+ {
+  "id": "catullus",
+  "corpus": "canonical-latinLit",
+  "src": "corpora/canonical-latinLit/data/phi0472/phi001/phi0472.phi001.perseus-lat2.xml",
+  "genre": "poem",
+  "lang": "lat",
+  "focus": "Short poems: line numbers, editorial notes, gaps"
+ },
+ {
+  "id": "cicero-critical",
+  "corpus": "canonical-latinLit",
+  "src": "corpora/canonical-latinLit/data/phi0474/phi014/phi0474.phi014.perseus-lat2.xml",
+  "genre": "prose",
+  "lang": "lat",
+  "focus": "Critical edition: abbreviations, regularisations, corrections"
+ },
+ {
+  "id": "greek-apparatus",
+  "corpus": "canonical-greekLit",
+  "src": "corpora/canonical-greekLit/data/tlg0034/tlg001/tlg0034.tlg001.perseus-grc2.xml",
+  "genre": "prose",
+  "lang": "grc",
+  "focus": "Greek oratory: notes, additions, deletions, gaps"
+ },
+ {
+  "id": "passion-auvergne",
+  "corpus": "BFM",
+  "src": "corpora/BFM/data/anonyme/la-passion-d-auvergne/anonyme.la-passion-d-auvergne.bfm-passauv.xml",
+  "genre": "drama",
+  "lang": "fro",
+  "focus": "Medieval mystery play: 179 speakers, page markers, fragments"
+ },
+ {
+  "id": "aloul",
+  "corpus": "Fabliaux",
+  "src": "../Fabliaux/data/anonyme/aloul/anonyme.aloul.bnf-837.xml",
+  "genre": "poem",
+  "lang": "fro",
+  "focus": "Old French fabliau: abbreviations and regularised spellings (1,900)"
+ },
+ {
+  "id": "salonius",
+  "corpus": "CC-Patrologia-Latin",
+  "src": "corpora/CC-Patrologia-Latin/data/salonius-viennensis/expositio-mystica-in-parabolas-salomonis.xml",
+  "genre": "prose",
+  "lang": "lat",
+  "focus": "Patristic dialogue in prose: notes and two speakers"
+ },
+ {
+  "id": "iber-verse",
+  "corpus": "IberBiblissima-Textes",
+  "src": "corpora/IberBiblissima-Textes/data/text_HSMS-0409-0004/text_HSMS-0409-0004.xml",
+  "genre": "drama",
+  "lang": "spa",
+  "focus": "Iberian farce: speakers, 292 corrections, a stage direction"
+ },
+ {
+  "id": "pta-manuscript",
+  "corpus": "pta_data",
+  "src": "corpora/pta_data/data/pta0022/pta002/pta0022.pta002.pta-MsH.xml",
+  "genre": "manuscript",
+  "lang": "grc",
+  "focus": "Manuscript transcription: expansions, deletions, additions, gaps"
+ },
+ {
+  "id": "pta-supplied",
+  "corpus": "pta_data",
+  "src": "corpora/pta_data/data/pta0003/pta007/pta0003.pta007.pta-grc1.xml",
+  "genre": "prose",
+  "lang": "grc",
+  "focus": "Patristic Greek edition: supplied text, foreign words"
+ },
+ {
+  "id": "aeschylus-fragments",
+  "corpus": "freed-corpus",
+  "src": "corpora/freed-corpus/data/tlg0085/tlg011/tlg0085.tlg011.cllg-grc1.xml",
+  "genre": "fragments",
+  "lang": "grc",
+  "focus": "Fragmentary text: lacunae, supplied letters, Latin renderings"
+ },
+ {
+  "id": "sc-fragments",
+  "corpus": "sources-chretiennes",
+  "src": "corpora/sources-chretiennes/data/tlg2112/fragments.xml",
+  "genre": "fragments",
+  "lang": "grc",
+  "focus": "Patristic fragments with editorial notes"
+ },
+ {
+  "id": "sinai-horologion",
+  "corpus": "sources-chretiennes",
+  "src": "corpora/sources-chretiennes/data/cllg0014/livre_heures_sinai.xml",
+  "genre": "manuscript",
+  "lang": "grc",
+  "focus": "Sinai manuscript: supplied readings, pages and lines"
+ },
+ {
+  "id": "digiliblt-poem",
+  "corpus": "digiliblt",
+  "src": "../digiliblt/data/phi1257/phi001/phi1257.phi001.digilibLT-lat1.xml",
+  "genre": "prose",
+  "lang": "lat",
+  "focus": "digilibLT Latin text"
+ }
+]

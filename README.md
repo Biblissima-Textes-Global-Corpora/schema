@@ -43,6 +43,21 @@ Check a corpus end to end (adapter, RNG, Schematron, HookTest equivalence; needs
 ```
 `xsl/common/allowed-elements.xsl` is generated from the ODD. HTML rendering: `xsl/common/biblissima-to-html.xsl` with the separate stylesheets in `css/`.
 
+## Reading view (proof of concept)
+
+`reader/` shows texts adapted to the profile with the poc-front design (`tokens.css`, `base.css`): one XSL
+(`reader/xsl/reader.xsl`), one stylesheet (`reader/assets/reader.css`) and a small script. 16 samples chosen from
+the repositories (Greek and Latin drama, verse and prose, medieval French and Iberian texts, manuscript
+transcriptions, fragments) are listed in `reader/samples.json`; their adapted TEI is in `reader/samples/`.
+Corrections, regularisations, abbreviations, supplied text, gaps, additions, deletions, stage directions and editorial
+notes are underlined in the text and explained in a margin column; speakers, page markers and source lines can be toggled.
+
+    make reader          # builds reader/site (open reader/site/index.html, or `make serve-reader`)
+    make reader ADAPT=--adapt   # run the adapters again from corpora/ first
+
+The profile keeps one reading per duet, so the margin says "corrected" or "expanded" but cannot show the original.
+`?show=corr,expan,lb` in the URL ticks boxes in advance (`?show=all` ticks every one).
+
 ## Layout
 
 ```

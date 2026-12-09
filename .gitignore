@@ -4,3 +4,5 @@ out/
 __pycache__/
 _site/
 .pytest_cache/
+reader/site/
+reader/shots/

@@ -1,7 +1,7 @@
 # One source: odd/biblissima.odd.  `make` builds the schema and the website; `make test` checks everything.
 PY = .venv/bin/python
 
-.PHONY: all schema site test serve venv clean xsl
+.PHONY: all schema site test serve venv clean xsl reader serve-reader
 all: site
 
 venv:                ## once: python environment (also needs Java for jing, only for validation)
@@ -22,5 +22,11 @@ xsl: schema          ## adapt every test file and render HTML (out/html)
 serve: site          ## preview the site on http://127.0.0.1:8080
 	python3 -m http.server 8080 -d _site
 
+reader: schema       ## reading view of the 16 sample texts in reader/site (re-adapt with: make reader ADAPT=--adapt)
+	$(PY) reader/build.py $(ADAPT)
+
+serve-reader: reader ## preview on http://127.0.0.1:8081 (or just open reader/site/index.html)
+	python3 -m http.server 8081 -d reader/site
+
 clean:
-	rm -rf out _site
+	rm -rf out _site reader/site reader/shots

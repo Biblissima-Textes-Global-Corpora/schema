@@ -1,0 +1,3141 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader><fileDesc><titleStmt><title>Farsa o cuasi comedia 2</title><author/><respStmt><resp key="transcription">Transcrit par</resp><name type="person">Francisco Gago Jover</name></respStmt><respStmt><resp key="edition">Textes édités et rassemblés par</resp><name type="person">Francisco Gago Jover</name></respStmt><respStmt><resp key="encoding">Modélisation, encodage et structuration XML-TEI par</resp><name type="person">Matthias Gille Levenson</name></respStmt><respStmt><resp key="edition">Responsabilité du projet Biblissima-Textes:</resp><name type="person">Thibault Clérice</name></respStmt></titleStmt><publicationStmt><publisher>Publié dans le cadre de Biblissima-textes à partir de matériaux publiés auparavant.</publisher><availability><licence target="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution Non Commercial Share Alike 4.0 International</licence></availability></publicationStmt><sourceDesc><msDesc><msIdentifier><settlement>Madrid</settlement><repository>Biblioteca Nacional de España</repository><idno type="shelfmark">R/9018</idno></msIdentifier></msDesc></sourceDesc></fileDesc><encodingDesc><refsDecl n="physical"><citeStructure unit="page" match="//body/descendant::pb" use="@n"><citeStructure unit="column" match="cb" use="@n" delim="."><citeStructure unit="line" match="lb" use="@n" delim="."/></citeStructure></citeStructure></refsDecl><refsDecl n="default"><citeStructure unit="part" match="/TEI/text/body/div" use="@n"/></refsDecl></encodingDesc><profileDesc><langUsage><language ident="osp-x-med">osp-x-med</language></langUsage></profileDesc><revisionDesc><change when="2026-12-09" who="#unknown">Normalised to the Biblissima profile.</change></revisionDesc></teiHeader>
+    <text>
+        <body>
+            <div type="texte" n="text">
+                <pb n="11r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0028.pdf"/>
+                <cb/>
+                
+                    <p><hi rend="rubricated">FArsa
+                            o quasi comedia hecha por Lucas fernandez: Enla
+                                q<expan>u</expan>al se
+                            introduzen q<expan>u</expan>atro <lb/>persona<corr/>s combiene a saber dos pastores &amp; vn
+                            Soldado &amp; vna pastora. El primer <lb/>pastor llamado Prauos entra primero muy fatigado
+                            de amores de vna zagala llama<lb break="no"/>da
+                            Antona. El q<expan>u</expan>al
+                            pastor arrojado enel suelo conten<corr/>plando y hablando en su mal lle<lb break="no"/>ga el Soldado: El qual estando
+                            platicando conel pastor en su pena: entra el segundo
+                                <lb/>pastor &amp; tercera persona el
+                            qual se llama Pascual: Con el qual el Soldado ha
+                            ciertas <lb/>barajas y el otro pastor
+                            namorado los pone en paz. &amp; despues el Pascual
+                            sabiendo d<expan>e</expan>
+                            <lb/>sus amores llama a la zagala &amp;
+                            el Soldado y el los desposan &amp; se van al lugar
+                                canta<expan>n</expan>do.</hi></p>
+                
+                <cb/>
+                <sp><speaker>
+                        <hi rend="rubricated">pra-uos +</hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Ay de mi triste cuytado </l>
+                        <l><lb/>llazerado y aborrigo </l>
+                        <l><lb/>perdido e ya mi sentido </l>
+                        <l><lb/>del todo punto agenado </l>
+                        <l><lb/>o desdichado zagal </l>
+                        <l><lb/>mayoral </l>
+                        <l><lb/>de tan terribre rebaño </l>
+                        <l><lb/>como me acossa este mal </l>
+                        <l><lb/>tan mortal </l>
+                        <l><lb/>a mi mesmo haciendo estraño </l>
+                        <l><lb/>Ya ño soy quien ser solia </l>
+                        <l><lb/>del todo voy debrocado </l>
+                        <l><lb/>ya ño ay huzia mal pecado </l>
+                        <l><lb/>lleno estoy de medrosia </l>
+                        <l><lb/>ya me llate el coraçon </l>
+                        <l><lb/>con passion </l>
+                        <l><lb/>traygo dos mill torcijones </l>
+                        <l><lb/>por medio desta intencio<expan>n</expan>
+                        </l>
+                        <l><lb/>y laficion </l>
+                        <l><lb/>me desmuele estos pulmones </l>
+                        <l><lb/>La greña se me spelunca </l>
+                        <l><lb/>toma me pasmo y terito </l>
+                        <l><lb/>afraca se me este sprito </l>
+                        <l><lb/>el redemio espero ñunca </l>
+                        <l><lb/>siempre me esto esperezando </l>
+                        <l><lb/>y bocezando </l>
+                        <l><lb/>traygo caydos los braços </l>
+                        <l><lb/>contino me vo arrojando </l>
+                        <l><lb/>y rellanando </l>
+                        <l><lb/>quel cuerpo se maz pedaços </l>
+                        <l><lb/>A rauia doy tal dollencia </l>
+                        <l><lb/>que ño tien nengun sossiego <cb/></l>
+                        <l><lb/>dende aqui della reniego </l>
+                        <l><lb/>pues que ño tien resistencia </l>
+                        <l><lb/>haz al ho<expan>m</expan>bre andar perdido </l>
+                        <l><lb/>y embauido </l>
+                        <l><lb/>por cerros y carrascales </l>
+                        <l><lb/>medio muerto y desbalido </l>
+                        <l><lb/>y aflegido </l>
+                        <l><lb/>con terrerias mor<corr>t</corr>ales </l>
+                        <l><lb/>Ya no ay besibro que saba </l>
+                        <l><lb/>decrallar me este rencor </l>
+                        <l><lb/>ñi de do mana este ardor </l>
+                        <l><lb/>que assi me cuelga la baua </l>
+                        <l><lb/>menos la bendizidera </l>
+                        <l><lb/>enxalmadera </l>
+                        <l><lb/>ques vna sabionda vieja </l>
+                        <l><lb/>ni au<expan>n</expan> tampoco la partera </l>
+                        <l><lb/>aunque es artera </l>
+                        <l><lb/>y sabe cosas de ygreja </l>
+                        <l><lb/>O montes valles y cerros </l>
+                        <l><lb/>o prados rios y fuentes </l>
+                        <l><lb/>perdidas tengo las mientes </l>
+                        <l><lb/>ni se de cabras ni perros </l>
+                        <l><lb/>ouejas y corderitos </l>
+                        <l><lb/>y cabritos </l>
+                        <l><lb/>deyuso van debrocados </l>
+                        <l><lb/>mis cantilenas y apitos </l>
+                        <l><lb/>y mis gritos </l>
+                        <l><lb/>del todo son ya oluidados </l>
+                        <l><lb/>Ya ño quiero churumbella </l>
+                        <l><lb/>los albogues ni el rabe </l>
+                        <l><lb/>Alegria aburrire </l>
+                        <l><lb/>pues huye de mi yo della </l>
+                        <l>
+                            <lb/>
+                            C
+                            <pb n="11v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0029.pdf"/>
+                            <cb/>
+                        </l>
+                        <l><lb/>pues lo que busco ño espero </l>
+                        <l><lb/>lo que quiero </l>
+                        <l><lb/>jamas lo espero de hallar </l>
+                        <l><lb/>es mi dolor tan artero </l>
+                        <l><lb/>que me muero </l>
+                        <l><lb/>sin saberme quillotrar </l>
+                        <note type="editorial">
+                            <lb/>
+                            <hi rend="rubricated"> Aqui se
+                                sienta el pastor enel suelo y dize <lb/>las siguientes coplas</hi>
+                        </note>
+                        <l><lb/>Quiero me aqui rellanar </l>
+                        <l><lb/>por perllotrar bien mi pena </l>
+                        <l><lb/>de enxelcos perhundos llenas </l>
+                        <l><lb/>ñunca osmado sin dudar </l>
+                        <l><lb/>questos males y enconijos </l>
+                        <l><lb/>son cossijos </l>
+                        <l><lb/>que nos traen modorrados </l>
+                        <l><lb/>son prazeres con letijos </l>
+                        <l><lb/>tropecijos </l>
+                        <l><lb/>do caemos piornados </l>
+                        <l><lb/>Quien me coñescio soltero </l>
+                        <l><lb/>quie<expan>n</expan> me vio estar
+                            libertado </l>
+                        <l><lb/>sin pensamiento alterado </l>
+                        <l><lb/>con mi seso todo entero </l>
+                        <l><lb/>quien me vio con mi ganado. </l>
+                        <l><lb/>ay cuytado </l>
+                        <l><lb/>quien me vio con alegria </l>
+                        <l><lb/>quien me vio mas<corr> </corr>perchapado </l>
+                        <l><lb/>y mas ñotado </l>
+                        <l><lb/>que se vio enla serrania </l>
+                        <l><lb/>Quien me vio buscar plazeres </l>
+                        <l><lb/>quien me vio aborrir pesares </l>
+                        <l><lb/>quien me vio entonar cantares </l>
+                        <l><lb/>y a baylar cansar mugeres </l>
+                        <l><lb/>quien me vio y me vee agora </l>
+                        <l><lb/>que no llora </l>
+                        <l><lb/>quien me vio enlas romerias </l>
+                        <l><lb/>cantar saltar y baylar </l>
+                        <l><lb/>sin cansar </l>
+                        <l><lb/>regozijar cofradias </l>
+                    </lg>
+                </sp>
+                <stage>
+                    <lb/>
+                    <hi rend="rubricated"> Entra el Soldado o
+                        çoyço o Jn<lb break="no"/>fante y razona conel
+                        pastor.</hi>
+                </stage>
+                <sp><speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> A zagal digo ouejero <cb/></l>
+                        <l><lb/>que hazes ay rellanado </l>
+                        <l><lb/>tendido en aquese prado </l>
+                        <l><lb/>lanudo xeta grosero </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay no se.</l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr>.</hi>
+                    </speaker>
+                    <lg>
+                        <l> pues dime que as </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que mandas </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que mires lo que te digo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dexayme no me habreys mas </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> porque estas </l>
+                        <l><lb/>de pesar tan mal con tigo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Vos quereys el alcauala </l>
+                        <l><lb/>o porque lo pesguntays </l>
+                        <l><lb/>cuydo que con mal andays </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dimelo que dios te vala </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño tenia mas que hazer </l>
+                        <l><lb/>son poner </l>
+                        <l><lb/>mis duelos en vuestra lluengua </l>
+                        <l><lb/>hyde puta que prazer </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> a mi ver </l>
+                        <l><lb/>hecho te han alguna mengua </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> No es esso miafe senor </l>
+                        <l><lb/>son<corr> </corr>de que soys de ciodade </l>
+                        <l><lb/>y andays siempre con ruindade </l>
+                        <l><lb/>miafe he de vos temor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues dime ya en dos razones </l>
+                        <l><lb/>tus passiones </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> estoy de cordojos lleno </l>
+                        <l><lb/>salen me a reborbollones </l>
+                        <l><lb/>sospirones </l>
+                        <l><lb/>a montones por quien peno </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Por quien penas compañero </l>
+                        <l><lb/>declara me ya tu mal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya no vos digo que es tal </l>
+                        <l><lb/>que ñunca tien buen tempero </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ora no puedo acabar </l>
+                        <l><lb/>de pensar </l>
+                        <l><lb/>la causa de tu dolor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> yos lo quiero declarar </l>
+                        <l><lb/>es amar </l>
+                        <l><lb/>grandes quexigos de amor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> De amores tan mal te sientes </l>
+                        <l><lb/>enestas brauas montañas </l>
+                        <l><lb/>entre peñas y cabañas <pb n="12r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0030.pdf"/>
+                            <cb/></l>
+                        <l><lb/>no conuersando con gentes </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es grande mi sobrecejo </l>
+                        <l><lb/>y muy sobejo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> esfuerça ten osadia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> o pesar de san conejo </l>
+                        <l><lb/>es mal tan viejo </l>
+                        <l><lb/>ques mas ñuevo cadaldia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> No te espantes labrador </l>
+                        <l><lb/>q<expan>ue</expan> el amor tiene tal maña </l>
+                        <l><lb/>que despues que muestra saña </l>
+                        <l><lb/>hostiga su disfabor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y aun por zagales que vido </l>
+                        <l><lb/>y he oydo </l>
+                        <l><lb/>que por grimas y cordojos </l>
+                        <l><lb/>de amorio se han vencido </l>
+                        <l><lb/>so aborrido </l>
+                        <l><lb/>verlos muertos por antojos </l>
+                        <l><lb/>Delos quales en mamoria </l>
+                        <l><lb/>tengo muchos perpassa<corr>d</corr>os </l>
+                        <l><lb/>que murieron mal llogrados </l>
+                        <l><lb/>desta tan gran vanigrolia </l>
+                        <l><lb/>phileno el se mato </l>
+                        <l><lb/>y murio </l>
+                        <l><lb/>por amores de zafira </l>
+                        <l><lb/>dezi me que hare yo </l>
+                        <l><lb/>muerto so </l>
+                        <l><lb/>si este mal ño se me tira </l>
+                        <l><lb/>Tambien me ñembra pelayo </l>
+                        <l><lb/>aquel quel amor hyrio </l>
+                        <l><lb/>que en aquel suelo quedo </l>
+                        <l><lb/>tendido con gran desmayo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> desso no te has de spantar </l>
+                        <l><lb/>ni dudar </l>
+                        <l><lb/>que su furia muchos mata </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ños podre hoy acabar </l>
+                        <l><lb/>de percontar </l>
+                        <l><lb/>zagales que aca maltrata </l>
+                        <l><lb/>Que brasgil por beringuella </l>
+                        <l><lb/>passo vn monton d<expan>e</expan>
+                            quexumbres </l>
+                        <l><lb/>por montes cuestas y c<corr>u</corr>mbres </l>
+                        <l><lb/>hasta que topo conella <cb/></l>
+                        <l><lb/>y aun mingo si se decrala </l>
+                        <l><lb/>por pascuala </l>
+                        <l><lb/>mil quillotranças passo </l>
+                        <l><lb/>y el que por esta zagala </l>
+                        <l><lb/>pompa y gala </l>
+                        <l><lb/>dexo y pastor se torno </l>
+                        <l><lb/>Y aun christino en religion </l>
+                        <l><lb/>se metio y dexo su hato </l>
+                        <l><lb/>despues amor de rebato </l>
+                        <l><lb/>le saco de su intencion </l>
+                        <l><lb/>enbio le mensajera </l>
+                        <l><lb/>muy artera </l>
+                        <l><lb/>que lo tentasse de amor </l>
+                        <l><lb/>ninpha llamada fFebera </l>
+                        <l><lb/>muy artera </l>
+                        <l><lb/>y boluio le a ser pastor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Si te comienzo a contar </l>
+                        <l><lb/>de caualleros troyanos </l>
+                        <l><lb/>y enamorados romanos </l>
+                        <l><lb/>sera para no acabar </l>
+                        <l><lb/>quanto mas que aun oy padecen </l>
+                        <l><lb/>y fenescen </l>
+                        <l><lb/>tantos que enellos no ay cuento </l>
+                        <l><lb/>y otros la vida aborrescen </l>
+                        <l><lb/>y se ofrescen </l>
+                        <l><lb/>a morir con gran tormento </l>
+                        <l><lb/>Que vnos viven con pesar </l>
+                        <l><lb/>y otros mueren con plazer </l>
+                        <l><lb/>y otros de grado y querer </l>
+                        <l><lb/>se consienten cautiuar </l>
+                        <l><lb/>estan mas viuos los muertos </l>
+                        <l><lb/>mas despiertos </l>
+                        <l><lb/>los que mas estan dormidos </l>
+                        <l><lb/>su concierto es desconciertos </l>
+                        <l><lb/>y sus puertos </l>
+                        <l><lb/>son peligros muy crecidos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Miafe dessas garatusas </l>
+                        <l><lb/>hartas ya por mi pecado </l>
+                        <l><lb/>me traen amodorrado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dilas ya porque rehusas </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño las podre rebossar </l>
+                        <l>
+                            <lb/>
+                            C ij
+                            <pb n="12v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0031.pdf"/>
+                            <cb/>
+                        </l>
+                        <l><lb/>ni habrar </l>
+                        <l><lb/>que sopilaron nel pancho </l>
+                        <l><lb/>sino por el sospirar </l>
+                        <l><lb/>sin dudar </l>
+                        <l><lb/>ya rebentaria dancho </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Dime donde eres zagal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> daqui soy de mogarraz </l>
+                        <l><lb/>si saber mi ñombre os praz </l>
+                        <l><lb/>soy prauos del carrascal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dios guarde tu loçania </l>
+                        <l><lb/>y mancebia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> miafe ya yo: yo ya ya </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> quita te dessa porfia </l>
+                        <l><lb/>y terreria </l>
+                        <l><lb/>cata que te matara </l>
+                        <l><lb/>Que enla enfermedad virtud </l>
+                        <l><lb/>dizen que es mas alabada </l>
+                        <l><lb/>y a tu passion namorada </l>
+                        <l><lb/>dios le quiera dar salud </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya para mi jouentud </l>
+                        <l><lb/>ataud </l>
+                        <l><lb/>es lagrima que me duele </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> sossiega ten quietud </l>
+                        <l><lb/>solicitud </l>
+                        <l><lb/>ten ya porque no te assuele </l>
+                        <l><lb/>Que vn contrario cura al otro </l>
+                        <l><lb/>al frio cura el calor </l>
+                        <l><lb/>y al desamor el amor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño es mi mal desse quillotro </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> la yra cura paciencia </l>
+                        <l><lb/>y la sciencia </l>
+                        <l><lb/>da salud ala yñorancia </l>
+                        <l><lb/>diligencia<corr> </corr>a negligencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> do ay bien querencia </l>
+                        <l><lb/>ño aprouecha auer mudancia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> La luna llena y crescida </l>
+                        <l><lb/>no las visto ser menguada </l>
+                        <l><lb/>la nieue fria y elada </l>
+                        <l><lb/>no las visto derretida </l>
+                        <l><lb/>y al heruor con su heruer </l>
+                        <l><lb/>descrecer <cb/></l>
+                        <l><lb/>y al toro brauo en melena </l>
+                        <l><lb/>y alo verde seco ser </l>
+                        <l><lb/>ansi a mi ver </l>
+                        <l><lb/>podra ser gloria tu pena </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> La verga nueua del robre </l>
+                        <l><lb/>muy facilmente es torcida </l>
+                        <l><lb/>mas desques viga crescida </l>
+                        <l><lb/>ño ay fuerza que la desdobre </l>
+                        <l><lb/>y el principiar del camino </l>
+                        <l><lb/>sino ay tino </l>
+                        <l><lb/>haze al fin muy gran herror </l>
+                        <l><lb/>bien tal soy triste mezquino </l>
+                        <l><lb/>pues contino </l>
+                        <l><lb/>me acude el viejo dolor </l>
+                        <l>
+                            <lb/>
+                            <hi rend="rubricated">Entra Pascual</hi>
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Ha prauos a zagalejo </l>
+                        <l><lb/>que hazes. </l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">Pra<corr>bos</corr>.</hi>
+                    </speaker>
+                    <lg>
+                        <l> a Dios te praha </l>
+                        <l><lb/>tengo aca dentro tal llaga </l>
+                        <l><lb/>que me rebudia el pel<corr>l</corr>ejo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que que que que dizes que </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño lo se. </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ñunca te falta ruynda </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya le he dicho por mi fe </l>
+                        <l><lb/>lo que se </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> senor bueno perdona </l>
+                        <l><lb/>Que ños via en mi concencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> anda ve que eres matiego </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> a ño pese ora a sampego </l>
+                        <l><lb/>con vuestra gran perpotencia </l>
+                        <l><lb/>si pensays de me espantar </l>
+                        <l><lb/>y vltrajar </l>
+                        <l><lb/>quien<corr> </corr>es este por tu vida </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> veso lo tu a p<corr>e</corr>rguntar </l>
+                        <l><lb/>y demandar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> hizo te este la herida </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Es vn valiente hidalgo </l>
+                        <l><lb/>que me<corr> </corr>a dado gra<expan>n</expan> consuelo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño te fies pese al cielo </l>
+                        <l><lb/>que ño ay huzia en perrigalgo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que hablas auillanado <pb n="13r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0032.pdf"/>
+                            <cb/></l>
+                        <l><lb/>bastardado </l>
+                        <l><lb/>bruto tosco melenudo </l>
+                        <l><lb/>ya me tienes enojudo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> tal cuydado </l>
+                        <l><lb/>tambien vos a mi sañ<corr>u</corr>do </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Primo pascual ño te yguales </l>
+                        <l><lb/>con quien sabe mas que tu </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues dime aqueso que hu </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> aca esta en los mamoriales </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> do te da mas a<corr> </corr>menudo </l>
+                        <l><lb/>esse mal mudo </l>
+                        <l><lb/>na cholla o los estentinos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño lo atino ques muy crudo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño lo dudo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> eas escabroso es que espinos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Co<expan>n</expan> madresilua y gamones </l>
+                        <l><lb/>sanaras y maluarisco </l>
+                        <l><lb/>y con rabano gagisco </l>
+                        <l><lb/>encienso macho y bayones </l>
+                        <l><lb/>flor de sago y doradilla </l>
+                        <l><lb/>y mançanilla </l>
+                        <l><lb/>es muy chapada hesica </l>
+                        <l><lb/>que ño ay vesibro de villa </l>
+                        <l><lb/>sin tranquilla </l>
+                        <l><lb/>que ansi sane mi borrica </l>
+                        <l><lb/>Que andaua bien de tu suerte </l>
+                        <l><lb/>medio mustia y mangonera </l>
+                        <l><lb/>si aquesto yo no le hiziera </l>
+                        <l><lb/>ya debrocaua d<expan>e</expan> muerte </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que dizes y estas parlando </l>
+                        <l><lb/>y hablando </l>
+                        <l><lb/>diziendo mil necedades </l>
+                        <l><lb/>torpemente comparando </l>
+                        <l><lb/>y aprobando </l>
+                        <l><lb/>tus mentira<corr>s</corr> ser verdades </l>
+                        <l><lb/>Aqueste anda penado </l>
+                        <l><lb/>no sientes tu su fatiga </l>
+                        <l><lb/>es la vida su enemiga </l>
+                        <l><lb/>muerte pide su cuidado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> mas cuydo que anda senor </l>
+                        <l><lb/>saluo honor <cb/></l>
+                        <l><lb/>trasijado de correncia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> anda que aqueste dolor </l>
+                        <l><lb/>es de amor </l>
+                        <l><lb/>el qual no sufre paciencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> nifica amor morteruelo </l>
+                        <l><lb/>morcilla o quiças mortaja </l>
+                        <l><lb/>murcia muerdago o mordaja </l>
+                        <l><lb/>o quiças deue ser muelo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que donoso adjetiuar </l>
+                        <l><lb/>y acertar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> vomo que que ño he acertado </l>
+                        <l><lb/>llugo amor es el mamar </l>
+                        <l><lb/>hasta hartar </l>
+                        <l><lb/>las cabras de rellanado </l>
+                        <l>
+                            <lb/>
+                            <hi rend="rubricated">
+                                Diffinicion de amor</hi>
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Es amor transformacion </l>
+                        <l><lb/>del que ama enlo amado </l>
+                        <l><lb/>do<corr> </corr>lo amado es transformado </l>
+                        <l><lb/>al amante en aficion </l>
+                        <l><lb/>es el peso puesto en fiel </l>
+                        <l><lb/>es niuel </l>
+                        <l><lb/>que haze ser dos cosas vna </l>
+                        <l><lb/>es dulce panal que enel </l>
+                        <l><lb/>cera y miel </l>
+                        <l><lb/>se contiene sin repuna </l>
+                        <l><lb/>Y este amor nel coraçon </l>
+                        <l><lb/>nace y crece y reuerdece </l>
+                        <l><lb/>y en el deseo florece </l>
+                        <l><lb/>y el su fruto es aficion </l>
+                        <l><lb/>cogese en toda sazon </l>
+                        <l><lb/>con passion </l>
+                        <l><lb/>y es sabroso y amargoso </l>
+                        <l><lb/>y es de mala digestion </l>
+                        <l><lb/>da alteracion </l>
+                        <l><lb/>dexa el cuerpo emponçoñoso </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Esse amor es colorado </l>
+                        <l><lb/>o verde azul o pardillo </l>
+                        <l><lb/>quiças blanco o amarillo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es de color muy morado </l>
+                        <l><lb/>y es muchacho niño y ciego </l>
+                        <l>
+                            <lb/>
+                            C iij
+                            <pb n="13v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0033.pdf"/>
+                            <cb/>
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y es de muy bella facion </l>
+                        <l><lb/>tira saetas de huego </l>
+                        <l><lb/>sin sossiego </l>
+                        <l><lb/>siempre hiere a traycio<expan>n</expan>
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Dende aqui al diablo do </l>
+                        <l><lb/>a rapaz de tan ruyn maña </l>
+                        <l><lb/>este cuydo enla mo<expan>n</expan>taña </l>
+                        <l><lb/>ogaño a vn pastor hirio </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y a mi ño me tiene muerto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que concierto </l>
+                        <l><lb/>do te dio y a do se fue </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es certero muy despierto </l>
+                        <l><lb/>o puto tuerto </l>
+                        <l><lb/>su llaga es de amor y fe </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> A<corr> </corr>buena hu que en sabencia </l>
+                        <l><lb/>mas sabe quel ñuestro crego </l>
+                        <l><lb/>ño le oteas su sossiego </l>
+                        <l><lb/>quien es vuestra reuerencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> soy vn hombre de seguida </l>
+                        <l><lb/>que la vida </l>
+                        <l><lb/>traygo puesta enla ordenança </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> llamo essa vida perdida </l>
+                        <l><lb/>y aborrida </l>
+                        <l><lb/>pues que enella ño ay holgança </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> quiça soys delos que andays </l>
+                        <l><lb/>como grullas en rincrera </l>
+                        <l><lb/>dios que traes ruyn manera </l>
+                        <l><lb/>si a ello mucho vos days </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> el son de tarabolan </l>
+                        <l><lb/>tan tan tan </l>
+                        <l><lb/>sabeys senor que decrina </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que tarde los pagaran </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> o moriran </l>
+                        <l><lb/>todos de mala morrina </l>
+                        <l><lb/>Essa es vida de holgazanes </l>
+                        <l><lb/>aquessa es vida sin ley </l>
+                        <l><lb/>ño temeys a dios ni al rey </l>
+                        <l><lb/>andays hechos ganapanes </l>
+                        <l><lb/>sin verguença y sin concencia </l>
+                        <l><lb/>con hemencia </l>
+                        <l><lb/>alçays todo lo mal puesto <cb/></l>
+                        <l><lb/>mostrays muy fiera presencia </l>
+                        <l><lb/>sin resistencia </l>
+                        <l><lb/>tal viuir es desonesto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Andays de aldea en aldea </l>
+                        <l><lb/>comiendo de guadrimaña </l>
+                        <l><lb/>quien mas puede mas apaña </l>
+                        <l><lb/>viuis de garauatea </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> gallinas pollos ni pollas </l>
+                        <l><lb/>ni las ollas </l>
+                        <l><lb/>ño escapan de vuestras manos </l>
+                        <l><lb/>tocino vino cebollas </l>
+                        <l><lb/>bollos bollas </l>
+                        <l><lb/>los huebos gueros y sanos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> No trates dessa manera </l>
+                        <l><lb/>alos pobres compañeros </l>
+                        <l><lb/>que con falta de dineros </l>
+                        <l><lb/>se suel atreuer quienquiera </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y atreueys os a hurtar </l>
+                        <l><lb/>y a robar </l>
+                        <l><lb/>y a comer sudor ageno </l>
+                        <l><lb/>pues si digo el blasfemar </l>
+                        <l><lb/>y reñegar </l>
+                        <l><lb/>todo el mundo teneys lleno </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Pues no hazemos tanto mal </l>
+                        <l><lb/>que no hagamos algun bien </l>
+                        <l><lb/>que ala gran jerusalen </l>
+                        <l><lb/>ymos assentar real </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> cuytada dela morcilla </l>
+                        <l><lb/>que la lancilla </l>
+                        <l><lb/>pudiere deshollinar </l>
+                        <l><lb/>nadie de vuestra quadrilla </l>
+                        <l><lb/>ha manzilla </l>
+                        <l><lb/>de qua<expan>n</expan>to puede aliuiar
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Soys milanera y langosta </l>
+                        <l><lb/>por las tierras donde vays </l>
+                        <l><lb/>miafe todo lo dexays </l>
+                        <l><lb/>agostado a poca costa </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ciego lleno de malicia </l>
+                        <l><lb/>la justicia </l>
+                        <l><lb/>nosotros la sostenemos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> miafe con vuestra codicia <pb n="14r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0034.pdf"/>
+                            <cb/></l>
+                        <l><lb/>y auaricia </l>
+                        <l><lb/>la confundeys segun vemos </l>
+                        <l><lb/>Y aun aquesso passaria </l>
+                        <l><lb/>mas mucho de ñoramala </l>
+                        <l><lb/>ño se os escapa zagala </l>
+                        <l><lb/>por toda esta serrania </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dime quien podra dexar </l>
+                        <l><lb/>de amar </l>
+                        <l><lb/>no vees que somos humanos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated"><corr>Pascual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> si mas no deueys llegar </l>
+                        <l><lb/>ni tocar </l>
+                        <l><lb/>las zagalas d<expan>e</expan> serranos
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Enlos casos del amor </l>
+                        <l><lb/>jamas ouo resistencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay que aquessa pestilencia </l>
+                        <l><lb/>me acossa con gran dolor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> consuela te tu comigo </l>
+                        <l><lb/>buen amigo </l>
+                        <l><lb/>que tambien yo esto llagado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> a ño pese a san rodrigo </l>
+                        <l><lb/>digo digo </l>
+                        <l><lb/>vuestro mal ño me da vado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Barbudos por espantar </l>
+                        <l><lb/>andays y mirays ceñudos </l>
+                        <l><lb/>mostrays los gestos sañudos </l>
+                        <l><lb/>vuestro oficio es renegar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> quien bien cree bie<expan>n</expan> reniega </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dios te prega </l>
+                        <l><lb/>ño vos dira aquesso el crego </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> hazeys vida aca matiega </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y alla ciega </l>
+                        <l><lb/>pues co<expan>n</expan> ella os ys al
+                            huego </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Juro a tal si te arrebato </l>
+                        <l><lb/>que te buelua del reues </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> soncas ño so de valdres </l>
+                        <l><lb/>ni so çamarra o çapato </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues dar te vna bofetada </l>
+                        <l><lb/>tan pegada </l>
+                        <l><lb/>que scupas diez años muelas <cb/></l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> peor sera que pernada </l>
+                        <l><lb/>recalcada </l>
+                        <l><lb/>con çapato de tres suelas </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Hare de tus huessos birlos </l>
+                        <l><lb/>desossar te he pieça a pieça </l>
+                        <l><lb/>y bola de tu cabeça </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay que cosa es chirlos mirlos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> tu no vees que me demudo </l>
+                        <l><lb/>di lanudo </l>
+                        <l><lb/>dime no sudas de miedo </l>
+                        <l><lb/>desgarrarte he todo crudo </l>
+                        <l><lb/>don xetudo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> quitalla ño habres de dedo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Harete del culo chupas </l>
+                        <l><lb/>y de las mangas girones </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> con vn canto y dos mojones </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y como no sufres chufas </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> guarde dios al rey herra<expan>n</expan>do. </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated"><corr>Soldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y estays habrando </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated"><corr>Pascual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Ya ño es tiempo de albardanes </l>
+                        <l><lb/>que a los que andan hurtando </l>
+                        <l><lb/>y aliuia<expan>n</expan>do </l>
+                        <l><lb/>cuelga de los passapanes </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> No te vean mas mis ojos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> vos haureys matado ciento </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> son tantos que no ay cuento </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> quiças que ño fuessen piojos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">S<corr>oldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya me hueles a defunto </l>
+                        <l><lb/>bien barrunto </l>
+                        <l><lb/>tu morir sin confession </l>
+                        <l><lb/>cortar te bofes y el vnto </l>
+                        <l><lb/>eneste punto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> doy al diabro el panfarron </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> O mal grado o despecho </l>
+                        <l><lb/>o derreniego y no creo </l>
+                        <l><lb/>hago vascas y pateo </l>
+                        <l><lb/>o mal villano contrecho </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> passo passo ya senor </l>
+                        <l><lb/>por mi amor <pb n="14v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0035.pdf"/>
+                            <cb/></l>
+                        <l><lb/>y tan presto os enojays </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> o hyde puta traydor </l>
+                        <l><lb/>burlador </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pardios presto os ensañays </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Pues arrojar te tan alto </l>
+                        <l><lb/>que no acabes de caer </l>
+                        <l><lb/>en tres años a mi ver </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño salto yo tan gran salto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> do me haueys de consolar </l>
+                        <l><lb/>y curar </l>
+                        <l><lb/>armays renzillas y enojos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> razon tienes sin dudar </l>
+                        <l><lb/>de te quexar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ora ño haya mas cordojos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Doy al diabro el galabardo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> no te sotierre so tierra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> cuidays que andays e<expan>n</expan>la guerra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay de mi que ansi me ardo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> diz que me<corr> </corr>a de hazer saltar </l>
+                        <l><lb/>y arrojar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> mira cata no te espantes </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya ño mas son abraçar </l>
+                        <l><lb/>y a tornar </l>
+                        <l><lb/>a ser amigos como antes </l>
+                        <l><lb/>Que lo que este vos dezia </l>
+                        <l><lb/>ños lo dezia el por mal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño pardios por sandoual </l>
+                        <l><lb/>son por prazer lo hacia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> si assi es yo soy contento </l>
+                        <l><lb/>y consiento </l>
+                        <l><lb/>de ser por esso tu amigo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Pues sus abraçay co<expan>n</expan> tiento </l>
+                        <l><lb/>ponte essento </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> de aqui por v<expan>uest</expan>ro me obrigo </l>
+                        <l><lb/>Pues esta armadija que es </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> aquesta es vna alabarda </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que dezis senor albarda </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> alabarda necio es </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y aquessotro.</l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr>.</hi>
+                    </speaker>
+                    <lg>
+                        <l> es vn puñal </l>
+                        <l><lb/>y aun que tal </l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lg>
+                        <l> mas garrote de recuero <cb/></l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es vna arma manual </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> mas destral </l>
+                        <l><lb/>paresce de azemilero </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Y esta cuchilla derecha </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> espada es con que matamos </l>
+                        <l><lb/>alos conque peleamos </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> juri<corr> </corr>a mi mucho esta herguecha </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> las ñalgas descobijadas </l>
+                        <l><lb/>destapadas </l>
+                        <l><lb/>anda<corr/>ys en guis como mona </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> por traer mas al<corr>i</corr>uiadas </l>
+                        <l><lb/>descansadas </l>
+                        <l><lb/>las carnes qualquier persona </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y aquestotro que es.</l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr>.</hi>
+                    </speaker>
+                    <lg>
+                        <l>vn peto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y a que traes esta cruz </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> a que a nosotros de luz </l>
+                        <l><lb/>ya ella el mundo es subjeto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que traes enla modorra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es vna g<corr>o</corr>rra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> despues sera mollero<expan>n</expan>
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay que ño ay quien me socorra </l>
+                        <l><lb/>nin me acorra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> di que quieres compañon </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Quiero queriendo querella </l>
+                        <l><lb/>la muerte si ya vini<corr>e</corr>sse </l>
+                        <l><lb/>ay quien vella ya pudiesse </l>
+                        <l><lb/>pues la quiero y no quierella </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> esfuerça y mira moçuelo </l>
+                        <l><lb/>a matihuelo </l>
+                        <l><lb/>como fue tan esforçado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> si mas ponme gran recelo </l>
+                        <l><lb/>y desconsuelo </l>
+                        <l><lb/>macias el mallogrado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> El vno desespero </l>
+                        <l><lb/>y el otro con esperança </l>
+                        <l><lb/>y con viua confiança </l>
+                        <l><lb/>mira bien lo que alcanço </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> al cabo d<expan>e</expan> mil reñegos </l>
+                        <l><lb/>sin sossiegos </l>
+                        <l><lb/>vino a vencer el cuytado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> vencio mill furias y fuegos <pb n="15r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0036.pdf"/>
+                            <cb/></l>
+                        <l><lb/>con sus ruegos </l>
+                        <l><lb/>y dio desca<expan>n</expan>so al cuydado </l>
+                        <l><lb/>Souerbia cura omildad </l>
+                        <l><lb/>justicia cura malicia </l>
+                        <l><lb/>la largueza ala auaricia </l>
+                        <l><lb/>la razon sensualidad </l>
+                        <l><lb/>lealtad a traycion </l>
+                        <l><lb/>y ala prision </l>
+                        <l><lb/>es salud la libertad </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y al que tiene enla intencion </l>
+                        <l><lb/>confusion </l>
+                        <l><lb/>quien le dara sanidad </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Suelen suelen consolar </l>
+                        <l><lb/>mal de muchos los dolores </l>
+                        <l><lb/>mas atizan se en amores </l>
+                        <l><lb/>alos penantes pesar </l>
+                        <l><lb/>como es fuego centelloso </l>
+                        <l><lb/>y enconoso </l>
+                        <l><lb/>mientra mas arde mas quema </l>
+                        <l><lb/>con furor muy argulloso </l>
+                        <l><lb/>y furioso </l>
+                        <l><lb/>mas se encie<expan>n</expan>de su postema </l>
+                        <l><lb/>Por esso mientra estouieres </l>
+                        <l><lb/>pensando en tu gran tristu<corr>r</corr>a </l>
+                        <l><lb/>jamas ñunca abras holgura </l>
+                        <l><lb/>ni ternas en ti plazeres </l>
+                        <l><lb/>sino que deues mi<corr>r</corr>ar </l>
+                        <l><lb/>y pensar </l>
+                        <l><lb/>ques mijor quitarte della </l>
+                        <l><lb/>para poder descansar </l>
+                        <l><lb/>que no andar </l>
+                        <l><lb/>toda tu vida tras ella </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Por san juan que ya he creydo </l>
+                        <l><lb/>que diz muy bien el senor </l>
+                        <l><lb/>que este diabro de amor </l>
+                        <l><lb/>te traye a ti aborrido </l>
+                        <l><lb/>que andauas desfigurado </l>
+                        <l><lb/>y de<corr>s</corr>greñado </l>
+                        <l><lb/>que ño decrinauas tu </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> el senor muy bien a habrado <cb/></l>
+                        <l><lb/>mas c<corr>u</corr>ytado </l>
+                        <l><lb/>es mi mal qual ñunca hu </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Estas rizones me ñota </l>
+                        <l><lb/>los ahuncos y descrucios </l>
+                        <l><lb/>sobrecejos respelluzios </l>
+                        <l><lb/>ques amorio remota </l>
+                        <l><lb/>ya ño me puedo sufrir </l>
+                        <l><lb/>en oyr </l>
+                        <l><lb/>al senor alabardero </l>
+                        <l><lb/>ayna me querre reyr </l>
+                        <l><lb/>sin mentir </l>
+                        <l><lb/>como habra tan por entero </l>
+                        <l><lb/>Al diabro que xufreria </l>
+                        <l><lb/>oyxte ahuera tal debate </l>
+                        <l><lb/>por sampego que me llate </l>
+                        <l><lb/>ya la cholla de alegria </l>
+                        <l><lb/>a prauos di me que tal </l>
+                        <l><lb/>estas del mal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> algo me vo mejorando </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> tu gesto bien da señal </l>
+                        <l><lb/>candial </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> algun poco va afroxando </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Muy chapado de entendido </l>
+                        <l><lb/>solias tu zagal ser </l>
+                        <l><lb/>de gran quillotro y prazer </l>
+                        <l><lb/>alegre y galan polido </l>
+                        <l><lb/>ño hauia en<corr> </corr>toda esta tierra </l>
+                        <l><lb/>ni enla sierra </l>
+                        <l><lb/>zagal mas regozijado </l>
+                        <l><lb/>soncas quel amor destierra </l>
+                        <l><lb/>y da guerra </l>
+                        <l><lb/>al que les aficionado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> And<corr>o</corr> trefe y trasijado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> cierto tengo te ma<expan>n</expan>zilla </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> di quien es la zagalilla </l>
+                        <l><lb/>que te tray assi acossado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> miafe ño podre dezillo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> di carillo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> diños diños quien es ella </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño podre con omezillo <pb n="15v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0037.pdf"/>
+                            <cb/></l>
+                        <l><lb/>de sentillo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dilo y vamos llugo a vella </l>
+                        <l><lb/>Dilo dilo dios te praga </l>
+                        <l><lb/>que ño ay mejor çurujano </l>
+                        <l><lb/>quel herido ques ya sano </l>
+                        <l><lb/>para bien curar la llaga </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es antona de doñinos </l>
+                        <l><lb/>que en<corr> </corr>gontinos </l>
+                        <l><lb/>por mi mal vi enla velada </l>
+                        <l><lb/>despues la vi entre los<corr> </corr>linos </l>
+                        <l><lb/>sin padrinos </l>
+                        <l><lb/>y huyo me la reuellada </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Ya se donde tu coxeas </l>
+                        <l><lb/>tu cuydas que ño lo sabo </l>
+                        <l><lb/>yo te p<expan>ro</expan>meto hasta el cabo </l>
+                        <l><lb/>ponga yo cuero y correas </l>
+                        <l><lb/>quel domingo que vinier </l>
+                        <l><lb/>si dios quisier </l>
+                        <l><lb/>ha de estar ella enla boda </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> lleuar mas tu alla ala ver </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y aun hazer </l>
+                        <l><lb/>que quede por tuya toda </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> O que gran grolla me has dado </l>
+                        <l><lb/>huy ha sus sus ala brega </l>
+                        <l><lb/>saltemos que dios te prega </l>
+                        <l><lb/>tomemos gran gasajado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> paso paso por tu vida </l>
+                        <l><lb/>ten medida </l>
+                        <l><lb/>ño des tales saltejones </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> es me ya grolia venida </l>
+                        <l><lb/>tan crecida </l>
+                        <l><lb/>que me sal a borbollones </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Y aun yo te digo en verda </l>
+                        <l><lb/>que alli cerca haz su majada </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> alli esta la enterriada </l>
+                        <l><lb/>pues corre llama laca </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> antonilla antonilla </l>
+                        <l><lb/>zagalilla </l>
+                        <l><lb/>ha ha ha </l>
+                    </lg>
+                </sp>
+                <sp>
+                    <speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lg>
+                        <l> ha ha ha ha </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ven aca presto carilla </l>
+                        <l><lb/>ve<expan>n</expan> bobilla <cb/></l>
+                        <l><lb/>dexa el hato y llega aca </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Que me quieres di pascual </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> tu ño ves qual as parado </l>
+                        <l><lb/>a prauillos mal tratado </l>
+                        <l><lb/>con amorio mortal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dime dime di garçon </l>
+                        <l><lb/>con tal rizon </l>
+                        <l><lb/>me auias tu dengañar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Zagala ten compassion </l>
+                        <l><lb/>de coraçon </l>
+                        <l><lb/>del que muere por te amar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Senor deueys de yñorar </l>
+                        <l><lb/>los engaños de pastores </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay antona tus amores </l>
+                        <l><lb/>mestorcijan sin dudar </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> o falso traydor traydor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay dollor </l>
+                        <l><lb/>aun ño me quereys creer </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> anda para engañador </l>
+                        <l><lb/>burlador </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay que muero por te ver </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Pues zagala eres graciosa </l>
+                        <l><lb/>ño quieras ser zahareña </l>
+                        <l><lb/>tu amor porque desdeña </l>
+                        <l><lb/>quie<expan>n</expan> muere muerte rabiosa
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> mira a prauos que te quiere </l>
+                        <l><lb/>y por ti muere </l>
+                        <l><lb/>ño le trates de tal suerte </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> muera si por bien touiere </l>
+                        <l><lb/>y si quisiere </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ay si viniesse la muerte </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> No seas mas porfiada </l>
+                        <l><lb/>pastorcica por tu fe </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pardios yo no lo querre </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> y vera la reuellada </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> como no as mancilla d<expan>e</expan>l </l>
+                        <l><lb/>no seas cruel </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> anda senor con engaño </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño me embreuajes con yel </l>
+                        <l><lb/>pues la miel </l>
+                        <l><lb/>de tu gala me dio daño <pb n="16r" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0038.pdf"/>
+                            <cb/></l>
+                        <l><lb/>O desdichado de mi </l>
+                        <l><lb/>que en mal punto te mire </l>
+                        <l><lb/>mi ventura <supplied reason="undefined">ma</supplied>la
+                            fue </l>
+                        <l><lb/>pues por ver te me perdi </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> si prauos ño me engañases </l>
+                        <l><lb/>ni burlasses </l>
+                        <l><lb/>toda via te querria </l>
+                        <l><lb/>y si la cruz me jurasses </l>
+                        <l><lb/>y me tomasses </l>
+                        <l><lb/>por tu esposa me daria </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Yo lo juro en mi concencia </l>
+                        <l><lb/>y aun por esta que la beso </l>
+                        <l><lb/>destar en tu amor preso </l>
+                        <l><lb/>con gran cariño y querencia. </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pa<corr>scual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ora sus sus a juntar </l>
+                        <l><lb/>y a tocar </l>
+                        <l><lb/>las manos por sacramento </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> que ños praze delas dar </l>
+                        <l><lb/>y otorgar </l>
+                        <l><lb/>y ñuestro consentimiento </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Yos desposo yos desposo </l>
+                        <l><lb/>aunque ño so de corona </l>
+                        <l><lb/>atollas ya di me antona </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l>yo si atollo.</l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pas<corr>cual</corr>.</hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l>y tu goloso </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> yo tambien de ser su esposo </l>
+                        <l><lb/>soy dichoso </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> yos calco mi bendicion </l>
+                        <l><lb/>con prazer muy gasajoso </l>
+                        <l><lb/>y amoroso </l>
+                        <l><lb/>ño morras de torçon </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Descansen ya tus cuydados </l>
+                        <l><lb/>afloxen ya tus gemidos </l>
+                        <l><lb/>tus desseos son cumplidos </l>
+                        <l><lb/>y tus males acabados </l>
+                        <l><lb/>o pastor afortunado </l>
+                        <l><lb/>y bien hadado </l>
+                        <l><lb/>y quan dichoso que fuiste </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> harto lo tengo llastrado </l>
+                        <l><lb/>y trabajado </l>
+                        <l><lb/>en passar vida tan triste </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Plaze me mucho pastor <cb/></l>
+                        <l><lb/>de tu plazer y holgura </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dios vos de buena ventura </l>
+                        <l><lb/>y vos guarde del amor </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> como tanto mal te hazia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> yo diria </l>
+                        <l><lb/>que ñunca nadie passo </l>
+                        <l><lb/>lo que yo por el sofria </l>
+                        <l><lb/>cadaldia </l>
+                        <l><lb/>ni se podra creyer ño </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Bien sabes ya como dixe </l>
+                        <l><lb/>quel amor y su mudança </l>
+                        <l><lb/>nos trae siempre en balança </l>
+                        <l><lb/>y por voluntad se rige </l>
+                        <l><lb/>ques vna enferma dulçura </l>
+                        <l><lb/>cruda y dura </l>
+                        <l><lb/>que nos llaga su presencia </l>
+                        <l><lb/>vna imperfecta figura </l>
+                        <l><lb/>sin ventura </l>
+                        <l><lb/>que no tiene resistencia </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Nos llegues vos poco a poco </l>
+                        <l><lb/>ala moça de tal son </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> calla nescio bobarron </l>
+                        <l><lb/>que en son de bobo eres loco </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ya fuera transfigurado </l>
+                        <l><lb/>y mortajado </l>
+                        <l><lb/>si no por vos senor bueno </l>
+                        <l><lb/>que me haueys consuelo dado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> dios loado </l>
+                        <l><lb/>pues pesar de ti es ageno </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Mas como me rebolcaua </l>
+                        <l><lb/>el traydor del amorio </l>
+                        <l><lb/>y quan falso y quan crudio </l>
+                        <l><lb/>contra mi se me mostraua </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues au<expan>n</expan> pues no te mato </l>
+                        <l><lb/>bien te trato. </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ño cures de rellatar </l>
+                        <l><lb/>lo que ya hu y se passo </l>
+                        <l><lb/>y se oluido </l>
+                        <l><lb/>son tañe hazia el llugar </l>
+                        <l><lb/>Y haremos el desposorio </l>
+                        <l><lb/>pubrico a todas las gentes <pb n="16v" facs="/home/mgl/Bureau/Travail/projets/Biblissima-Text/data/Biblissima-Textes/WIP/facsimiles/HSMS-0409/pg_0039.pdf"/>
+                            <cb/></l>
+                        <l><lb/>llamaremos los parientes </l>
+                        <l><lb/>decendientes de abolorio </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> de todos los rededores </l>
+                        <l><lb/>los pastores </l>
+                        <l><lb/>vendran a tomar barbeza </l>
+                        <l><lb/>y la gayta y bayladores </l>
+                        <l><lb/>los mejores </l>
+                        <l><lb/>vendran todos sin pereza </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Sol<corr>dado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> Ora yo quiero yr a ver </l>
+                        <l><lb/>esse vuestro regozijo </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">p<corr>a</corr><corr>scual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues no esteys mas en letijo </l>
+                        <l><lb/>ni os querays mas detener </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues lleuemos gasajado </l>
+                        <l><lb/>perchapado </l>
+                        <l><lb/>y entre en medio la moçuela </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> pues cantemos repicado </l>
+                        <l><lb/>y entonado </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pra<corr>bos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ora pues sus dios te duela </l>
+                    </lg>
+                </sp>
+            </div>
+            <div type="autre" n="autre1">
+                <head>
+                    <lb/>
+                    <hi rend="rubricated">Fin</hi>
+                </head>
+                <sp>
+                    <lg>
+                        <l><lb/>Quien empeçara primero </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> empieçalo tu zagal </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pra<corr>bos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> sacudelo tu pascual </l>
+                        <l><lb/>que sabes de ca<expan>n</expan>cionero
+                        </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> diga el senor si querra </l>
+                        <l><lb/>que sabra </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">So<corr>ldado</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> hermanos no se por cierto </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">Pr<corr>abos</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> ora que antona dira </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">An<corr>tona</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> si hara </l>
+                    </lg>
+                </sp>
+                <sp><speaker>
+                        <hi rend="rubricated">pas<corr>cual</corr></hi>
+                    </speaker>
+                    <lb/>
+                    
+                    <lg>
+                        <l> yo yo que so mas despierto </l>
+                    </lg>
+                </sp>
+            </div>
+            <div type="autre" n="autre2">
+                <head>
+                    <lb/>
+                    <hi rend="rubricated">Villancico</hi>
+                </head>
+                <lg>
+                    <l> </l>
+                    <l><lb/> Quien sirue al
+                        amor </l>
+                    <l><lb/>con firme esperança </l>
+                    <l><lb/>su fe siempre alcança </l>
+                    <l><lb/>alegre fauor </l>
+                    <l><lb/> Ninguno desuie </l>
+                    <l><lb/>do puso su fe </l>
+                    <l><lb/>y no desconfie </l>
+                    <l><lb/>de ser cuyo fue </l>
+                    <l><lb/>y aunque el dolor </l>
+                    <l><lb/>le quite esperança </l>
+                    <l><lb/>con su confiança </l>
+                    <l><lb/>podra auer fabor <cb/></l>
+                    <l><lb/>Y aunque no halle </l>
+                    <l><lb/>remedio en su amiga </l>
+                    <l><lb/>sufra se y calle </l>
+                    <l><lb/>y a nadie lo diga </l>
+                    <l><lb/>y aun quel amor </l>
+                    <l><lb/>le ponga en valança </l>
+                    <l><lb/>tenga esperança </l>
+                    <l><lb/>de auer del fabor </l>
+                    <l><lb/>Pesares dolores </l>
+                    <l><lb/>fatigas y penas </l>
+                    <l><lb/>y miedos temores </l>
+                    <l><lb/>y graues cadenas </l>
+                    <l><lb/>al buen seruidor </l>
+                    <l><lb/>no le de mudança </l>
+                    <l><lb/>ni pena tardança </l>
+                    <l><lb/>ni ansia el dolor </l>
+                    <l><lb/>Con largo viuir </l>
+                    <l><lb/>se ha lo dudoso </l>
+                    <l><lb/>y lo mas penoso </l>
+                    <l><lb/>con manso sufrir </l>
+                    <l><lb/>y el disfauor </l>
+                    <l><lb/>con fe y esperança </l>
+                    <l><lb/>haze mudança </l>
+                    <l><lb/>bo<corr>l</corr>uiendo se amor </l>
+                    <l><lb/>La fruta mas dura </l>
+                    <l><lb/>viene a sazon </l>
+                    <l><lb/>ansi el coraçon </l>
+                    <l><lb/>mas duro madura </l>
+                    <l><lb/>y ansi el amador </l>
+                    <l><lb/>no pierda esperança </l>
+                    <l><lb/>que siempre se alcança </l>
+                    <l><lb/>remedio al dolor </l>
+                    <l><lb/>Nadie en poca agua </l>
+                    <l><lb/>se deue ahogar </l>
+                    <l><lb/>no deue atizar </l>
+                    <l><lb/>con priessa la fragua </l>
+                    <l><lb/>y el nuevo amador </l>
+                    <l><lb/>no pierda esperança </l>
+                    <l><lb/>que fe y esperança </l>
+                    <l><lb/>es firme primor </l>
+                </lg>
+                <trailer><lb/>
+                    <hi rend="rubricated">Fin</hi></trailer>
+            </div>
+        </body>
+    </text>
+</TEI>

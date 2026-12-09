@@ -1,0 +1,1334 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader><fileDesc><titleStmt><title>Reliquiae</title><author>Granius Licinianus</author><respStmt><resp key="edition">Correzione linguistica</resp><name type="person">Fabio Poncina</name></respStmt><respStmt><resp key="edition">Codifica XML</resp><name type="person">Nadia Rosso</name></respStmt></titleStmt><publicationStmt><publisher>digilibLT</publisher><idno type="other">dlt000236</idno><availability><licence target="http://creativecommons.org/licenses/by-nc-sa/3.0/it/">http://creativecommons.org/licenses/by-nc-sa/3.0/it/</licence></availability></publicationStmt><sourceDesc><bibl><title>Grani Liciniani Reliquiae, edidit N. Criniti, Leipzig 1981 (Bibliotheca Scriptorum Graecorum et Romanorum Teubneriana).</title></bibl></sourceDesc></fileDesc><encodingDesc><refsDecl><citeStructure unit="book" match="/TEI/text/body/div" use="@n"><citeStructure unit="chapter" match="div" use="@n" delim="."/></citeStructure></refsDecl></encodingDesc><profileDesc><langUsage><language ident="la">la</language></langUsage></profileDesc><revisionDesc><change when="2026-12-09" who="#unknown">Normalised to the Biblissima profile.</change></revisionDesc></teiHeader>
+
+   <text>
+
+
+      <body>
+         <div type="lib" n="XXVI">
+            <head>LIBER XXVI</head>
+
+            <div type="cap" n="1">
+               <p>
+                  <gap reason="undefined"/>cisc.rrei...tre........rliti....umci..i.a..n.....e...m.........ra..........e....a.....m.......cc...................r..................celo.t.t.......itinti........................e.e...........eres.......em..............cis.i.........................coii...reite...i......t...........c..sis......ni.....is
+       .........<supplied reason="undefined">ostend</supplied>erent libel<supplied reason="undefined">li</supplied>..................
+      <gap reason="undefined"/>
+               </p>
+            </div>
+
+            <div type="cap" n="2">
+               <p>..........r......... </p>
+            </div>
+
+            <div type="cap" n="3">
+               <p>
+                  <gap reason="undefined"/> ................mr.............sicro.............. melio<supplied reason="undefined">r</supplied>e
+       rat<supplied reason="undefined">ione</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="4">
+               <p>.m.iai....nes..icc..................aii..........i.ib•semel nam
+      m.......inprocic.cinn...nampii......imit.............
+      trib...nit...s.escieb•l...nia......nici.i..i...................a...a.....a..nam .............
+      exerce......... <gap reason="undefined"/>
+      .......mease.cli...............iti....lei....................sea..eade..............cslnpura
+      .........c..i.i.ccur.i.a.........fcit............... </p>
+            </div>
+
+            <div type="cap" n="5">
+               <p>re...ss..............decim
+      veteres...a.........m..........sit......eli..sa.....ti.........c..p................shtece.s..ss...e..i.......
+      mo.....e.em..is...........rhiic</p>
+            </div>
+
+            <div type="cap" n="6">
+               <p> R<supplied reason="undefined">u</supplied>tiliu<supplied reason="undefined">s</supplied> m<supplied reason="undefined">emo</supplied>rat
+       <supplied reason="undefined">cons</supplied>ules atqu<supplied reason="undefined">e duces, qui a</supplied>nimis hostem in
+       <supplied reason="undefined">pug</supplied>n<supplied reason="undefined">a</supplied> acerrima fre<supplied reason="undefined">ger</supplied>ant,
+      semet etiam <supplied reason="undefined">de</supplied>voverant, ut in <supplied reason="undefined">medios hostes se
+       inmitterent</supplied> ac vitam <supplied reason="undefined">profunderent pro pat</supplied>ria. </p>
+            </div>
+
+            <div type="cap" n="7">
+               <p>
+                  <supplied reason="undefined">Si</supplied>milis <supplied reason="undefined">illis</supplied> ..... necatis a tiii......... is semet
+      s...o........ </p>
+            </div>
+
+            <div type="cap" n="8">
+               <p> hostibus inmisi<supplied reason="undefined">t</supplied>........ cives
+       seimi..ci..i.....<supplied reason="undefined">in</supplied>traverunt
+      isuii.......nuerintt.i...........iniisbe</p>
+            </div>
+
+            <div type="cap" n="9">
+               <p>
+                  <supplied reason="undefined">cecid</supplied>erun<supplied reason="undefined">t, qu</supplied>os imperator
+       convo<supplied reason="undefined">cave</supplied>rat ad consilium <supplied reason="undefined">in co</supplied>mmune
+       capien<supplied reason="undefined">dum</supplied>. </p>
+            </div>
+
+            <div type="cap" n="10">
+               <p> Adiunct<supplied reason="undefined">am</supplied> corti<supplied reason="undefined">bus turmam</supplied>
+       equi<supplied reason="undefined">tu</supplied>m <supplied reason="undefined">c</supplied>omplu<supplied reason="undefined">res rei</supplied> auctores
+       <supplied reason="undefined">o</supplied>mittebant <supplied reason="undefined">vel n</supplied>o<supplied reason="undefined">n</supplied> nominabant.
+     </p>
+            </div>
+
+            <div type="cap" n="11">
+               <p>
+                  <supplied reason="undefined">Ac de</supplied> ordinibus et nomin<supplied reason="undefined">ibus e</supplied>t numeris
+       <supplied reason="undefined">legionum ar</supplied>mi<supplied reason="undefined">s</supplied>que militu<supplied reason="undefined">m iam</supplied>
+      in <supplied reason="undefined">supe</supplied>rioribus libris dixi. </p>
+            </div>
+
+            <div type="cap" n="12">
+               <p> Verum de equitibus non omittam, quos Tarquinius duplic<supplied reason="undefined">a</supplied>vit, ut
+       <supplied reason="undefined">p</supplied>riores equites binos equos in proelium ducerent. </p>
+            </div>
+
+            <div type="cap" n="13">
+               <p> Ea<supplied reason="undefined">m</supplied> consuetudine<supplied reason="undefined">m</supplied>
+      Laced<supplied reason="undefined">a</supplied>emone cu<supplied reason="undefined">ltu Cas</supplied>toris in Italiam
+       ven<supplied reason="undefined">iss</supplied>e, <supplied reason="undefined">quem duos</supplied> celsos
+       dice<supplied reason="undefined">ban</supplied>t conti<supplied reason="undefined">n</supplied>e<supplied reason="undefined">re</supplied>. </p>
+            </div>
+
+            <div type="cap" n="14">
+               <p>
+                  <supplied reason="undefined">Verum Ther</supplied>ampnis Castoris et Pollucis simulacra <foreign xml:lang="grc">σ<supplied reason="undefined">ε</supplied>ιρ<supplied reason="undefined">α</supplied>ίο<supplied reason="undefined">υ</supplied>ς </foreign> equos
+      habent nullos. </p>
+            </div>
+
+            <div type="cap" n="15">
+               <p>
+                  <supplied reason="undefined">S</supplied>a<supplied reason="undefined">t</supplied>is h<supplied reason="undefined">abeo ant</supplied>iqui illius fani
+      admonuisse, <supplied reason="undefined">etsi</supplied> scio, quod Spartiatae artifices quidam <foreign xml:lang="grc">ἀνίππο<supplied reason="undefined">υ</supplied>ς</foreign> fingebant, ali<supplied reason="undefined">i</supplied>
+                  <foreign xml:lang="grc">καλλίπους</foreign>. </p>
+            </div>
+
+            <div type="cap" n="16">
+               <p> Appellat<supplied reason="undefined">i</supplied> flexuntes a genere pensilium quod
+      reg<supplied reason="undefined">i</supplied>um vocabant, <supplied reason="undefined">pra</supplied>eterquam ἐφίππιον
+      ieueis..nitarislic...ii...........</p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+         <div type="lib" n="XXVIII">
+            <head>LIBER XXVIII</head>
+
+            <div type="cap" n="1">
+               <p>............c.......................a......................... <gap reason="undefined"/>
+      c................i................................i................i.........................
+      <gap reason="undefined"/>
+      .................i....it.............i.....m.........................o...a..................
+      <gap reason="undefined"/>
+      .......et..........m........i..<gap reason="undefined"/>......r.........................c..ce..........................
+      .......i...tes.t.eai........u...................e.iei..................i....e.i.........<gap reason="undefined"/>
+      ...................i....................................o....i.....................tc...................n..sc..s.............e......i..........i.i.................i.....est......i...................e.......................t........rt..t...............ni.....................................it
+      ...................i.it......i...i....... <gap reason="undefined"/>
+      ..........e.it...................................iti........ <gap reason="undefined"/>
+      ......s..e....c....c.........................isicc....t..........................iieciili.........................
+     </p>
+            </div>
+
+            <div type="cap" n="2">
+               <p>
+                  <supplied reason="undefined">Ant</supplied>io<supplied reason="undefined">chus Athenis e</supplied>rat: mortuo fra<supplied reason="undefined">tre
+       r</supplied>egnavit. </p>
+            </div>
+
+            <div type="cap" n="3">
+               <p> Idem agi<supplied reason="undefined">tav</supplied>erat bellum pos<supplied reason="undefined">tea indi</supplied>cere Romanis,
+      sed <supplied reason="undefined">proh</supplied>ibitus dicitur <supplied reason="undefined">Persei re</supplied>gis sorte. </p>
+            </div>
+
+            <div type="cap" n="4">
+               <p> Perpauc<supplied reason="undefined">is bo</supplied>nis magna misce<supplied reason="undefined">bat mal</supplied>a. </p>
+            </div>
+
+            <div type="cap" n="5">
+               <p> Incertae na<supplied reason="undefined">tura</supplied>e levitatisque sum<supplied reason="undefined">mae, e</supplied>pulis
+       comisabun<supplied reason="undefined">dus v</supplied>enire, ad sympho<supplied reason="undefined">nia</supplied>m nudus saltare
+       <supplied reason="undefined">et ba</supplied>lneas publice <del>fun<supplied reason="undefined">ctus e</supplied>t balneas</del>
+      petere <supplied reason="undefined">unctus murra</supplied> vel perfusus ungue<supplied reason="undefined">ntis</supplied>.</p>
+            </div>
+
+            <div type="cap" n="6">
+               <p> Asturcone pom<supplied reason="undefined">pam</supplied> agebat et se sim<supplied reason="undefined">ulab</supplied>at Hierapoli
+       Diana<supplied reason="undefined">m duc</supplied>ere uxorem, et cet<supplied reason="undefined">eris</supplied> epulas
+      instruentibus <supplied reason="undefined">vasa e</supplied> sacro protulit <supplied reason="undefined">atque</supplied> cenatus
+       <supplied reason="undefined">d</supplied>e mensis <supplied reason="undefined">ea abs</supplied>tulit in dotem ex<supplied reason="undefined">tra
+       anul</supplied>um, quem unum omnium <supplied reason="undefined">e</supplied> deae donis reliquit. </p>
+            </div>
+
+            <div type="cap" n="7">
+               <p> Gracch<supplied reason="undefined">o</supplied> iter<supplied reason="undefined">um</supplied>, cuius paulo antea memini, consule
+      terrore perit nocturno. </p>
+            </div>
+
+            <div type="cap" n="8">
+               <p> Corpus eius cum Antiochia<supplied reason="undefined">m</supplied> portaretur, exterritis subito iumentis in
+      fluvium abreptum non comp<supplied reason="undefined">a</supplied>ruit. </p>
+            </div>
+
+            <div type="cap" n="9">
+               <p> Has ille poenas tanti sacrileg<supplied reason="undefined">ii</supplied> gliscentis expendit. </p>
+            </div>
+
+            <div type="cap" n="10">
+               <p> Duos colossos duodenum cubitorum ex aere unum Olympio, alteru<supplied reason="undefined">m</supplied>
+      Capitolino Iovi dedicaverat. </p>
+            </div>
+
+            <div type="cap" n="11">
+               <p> Athenis Olympio<supplied reason="undefined">n</supplied> et muros lapide
+       mar<supplied reason="undefined">m</supplied>ore<supplied reason="undefined">o</supplied> instituerat. </p>
+            </div>
+
+            <div type="cap" n="12">
+               <p> Nam columnas aliquot numero circumdederat. </p>
+            </div>
+
+            <div type="cap" n="13">
+               <p>
+                  <supplied reason="undefined">A</supplied>edes nobilissima Olympi Iovis Atheniensis diu inperfecta
+       permane<supplied reason="undefined">rat</supplied>
+               </p>
+            </div>
+     
+     
+            <div type="cap" n="14">
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied> 
+                  <supplied reason="undefined">at</supplied>que alia m<supplied reason="undefined">irab</supplied>ili<supplied reason="undefined">a</supplied>
+      nun<supplied reason="undefined">t</supplied>ia<supplied reason="undefined">ntu</supplied>r</p>
+            </div>
+
+            <div type="cap" n="15">
+               <p>
+       ....co suis
+       plo<supplied reason="undefined">r</supplied>anti<supplied reason="undefined">bu</supplied>s redisse </p>
+            </div>
+
+            <div type="cap" n="16">
+               <p> ce.es trad<supplied reason="undefined">i</supplied>t Aemiliam nobilem femina<supplied reason="undefined">m</supplied> rogo
+      inpositam tubicinum concentu mi<supplied reason="undefined">re</supplied> excitatam. </p>
+            </div>
+
+            <div type="cap" n="17">
+               <p> De Corfidiis fratribus quasi fabula est. </p>
+            </div>
+
+            <div type="cap" n="18">
+               <p> Maior frater heredem <supplied reason="undefined">suum minorem</supplied> ins<supplied reason="undefined">tit</supplied>uerat
+      lectoque <supplied reason="undefined">t</supplied>es<supplied reason="undefined">ta</supplied>mento revixit maior. </p>
+            </div>
+
+            <div type="cap" n="19">
+               <p>
+                  <supplied reason="undefined">A</supplied> fratre ait se dimissum. </p>
+            </div>
+
+            <div type="cap" n="20">
+               <p> Eum petisse, <num value="10000">X̅</num> funeri s<supplied reason="undefined">uo</supplied> erogaretur, et
+      locum <supplied reason="undefined">in quo defodisset aurum</supplied> indicasse et filiam
+       <supplied reason="undefined">sib</supplied>i <supplied reason="undefined">ip</supplied>s<supplied reason="undefined">i co</supplied>mmendasse. </p>
+            </div>
+
+            <div type="cap" n="21">
+               <p> Aurum praedicto loco repertum <supplied reason="undefined">et</supplied> frater eres repentino
+       m<supplied reason="undefined">or</supplied>tu<supplied reason="undefined">u</supplied>s nuntiatus. </p>
+            </div>
+
+            <div type="cap" n="22">
+               <p> Multa m<supplied reason="undefined">irabi</supplied>lia omittenda in his hi<supplied reason="undefined">st</supplied>oriis
+      existimavi, nec opplendae sunt huiusmodi cognitionibus chartulae, cum satis pependit usus et
+     </p>
+            </div>
+
+            <div type="cap" n="23">
+               <p> coit.lese de fr<supplied reason="undefined">a</supplied>tribu<supplied reason="undefined">s</supplied>
+       tantunde<supplied reason="undefined">m</supplied> opus fuit nostro cor<supplied reason="undefined">d</supplied>e noscere, quantum
+      memoriae tradere <supplied reason="undefined">atque</supplied> retinere possi<supplied reason="undefined">mus.</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="24">
+               <p>
+                  <supplied reason="undefined">Et</supplied> idem ergo Ti. <supplied reason="undefined">Gr</supplied>acc<supplied reason="undefined">h</supplied>us,
+       q<supplied reason="undefined">ui</supplied>....ichib• <supplied reason="undefined">d</supplied>ep<supplied reason="undefined">ul</supplied>sis egerat
+       <supplied reason="undefined">in</supplied> A<supplied reason="undefined">s</supplied>turibus, genere <supplied reason="undefined">inquie</supplied>to,
+      tum ivit in Hiberes. </p>
+            </div>
+
+            <div type="cap" n="25">
+               <p>
+                  <supplied reason="undefined">Qui cum augurales libros</supplied> legeret, <supplied reason="undefined">coll</supplied>egio se
+       es<supplied reason="undefined">s</supplied>e doctum scripsit <supplied reason="undefined">se ex</supplied>tra pomerium
+       auspi<supplied reason="undefined">ca</supplied>ri debuisse, cum a<supplied reason="undefined">d ha</supplied>bend<supplied reason="undefined">a in
+       campo</supplied> comitia contende<supplied reason="undefined">re</supplied>t, quoniam
+      <supplied reason="undefined">po</supplied>-merium finis ess<supplied reason="undefined">et ur</supplied>banorum
+       auspici<supplied reason="undefined">orum</supplied>. </p>
+            </div>
+
+            <div type="cap" n="26">
+               <p> Se vero in villa S<supplied reason="undefined">cipio</supplied>nis tabernaculu<supplied reason="undefined">m</supplied> posuisse,
+       <supplied reason="undefined">e</supplied>t quom i<supplied reason="undefined">ngrederet</supplied>ur pomerium</p>
+            </div>
+
+            <div type="cap" n="27">
+               <p>eici... ...c..ce............ <gap reason="undefined"/>..iiipi......................rit..n....o.ine.....d <gap reason="undefined"/>
+      ..............i....m..........e...........................p.........s...n.ii............e...........ni.a.......................i.ii..r................es...ui.......................
+     </p>
+            </div>
+
+            <div type="cap" n="28">
+               <p>i...........................i.cib....i...................r................ misit in
+      .............................i...........................e...............
+      <gap reason="undefined"/>...ce......................................en........... <gap reason="undefined"/>
+                  <gap reason="undefined"/>
+                  <gap reason="undefined"/> .................tii...<gap reason="undefined"/> .......r.....m........ <gap reason="undefined"/> sesac......e..........
+      <gap reason="undefined"/> sum .................... <gap reason="undefined"/> ... </p>
+            </div>
+
+            <div type="cap" n="29">
+               <p>
+                  <supplied reason="undefined">De P. Lentulo, qui</supplied> erat consul <supplied reason="undefined">c</supplied>um Cn. Domitio, non
+      fuit omit<supplied reason="undefined">t</supplied>endum. </p>
+            </div>
+
+            <div type="cap" n="30">
+               <p> Nam clarus vir fuit et rem publicam iuvit. </p>
+            </div>
+
+            <div type="cap" n="31">
+               <p>
+                  <supplied reason="undefined">Ei</supplied> praetori urbano senatus permisit agrum Campanum, quem omnem privati
+      possidebant, coemeret, ut publicus fieret. </p>
+            </div>
+
+            <div type="cap" n="32">
+               <p> Et possesso<supplied reason="undefined">r</supplied>es Lentulo concesserunt pretia constitueret. </p>
+            </div>
+
+            <div type="cap" n="33">
+               <p> Nec fefellit vir <supplied reason="undefined">a</supplied>equus. </p>
+            </div>
+
+            <div type="cap" n="34">
+               <p> Nam tanta moderatio<supplied reason="undefined">ne</supplied> usus est, ut et <supplied reason="undefined">r</supplied>ei
+      publicae commoda<supplied reason="undefined">r</supplied>et <supplied reason="undefined">et</supplied>
+      pos<supplied reason="undefined">se</supplied>ssionem temperar<supplied reason="undefined">et</supplied>
+                  <supplied reason="undefined">et pec</supplied>unia pub<supplied reason="undefined">l</supplied>ica ad
+       <supplied reason="undefined">i</supplied>uge<supplied reason="undefined">rum mili</supplied>a quinquaginta
+       <supplied reason="undefined">coemer</supplied>et. </p>
+            </div>
+
+            <div type="cap" n="35">
+               <p> Agrum Campa<supplied reason="undefined">num inter</supplied> privatos divisum <supplied reason="undefined">publicavit</supplied>
+      et eum indicto <supplied reason="undefined">pretio locavit</supplied>. </p>
+            </div>
+
+            <div type="cap" n="36">
+               <p>
+                  <supplied reason="undefined">Mu</supplied>lto plures <supplied reason="undefined">agros</supplied>.............
+       rec<supplied reason="undefined">ogn</supplied>iti<supplied reason="undefined">oni</supplied> praepositus reciperavit formamque
+      agrorum in aes incisam ad Libertatis fixam reliquit, quam postea Sulla corrupit. </p>
+            </div>
+
+            <div type="cap" n="37">
+               <p> Idem tamen dotem filiae dedit sestertia XXV. </p>
+            </div>
+
+            <div type="cap" n="38">
+               <p> Verum Antiochi Epiphanis regnum senatus filio Antiochi, Antiocho puero, adtribuit, qui
+      paulo post <foreign xml:lang="grc">Ε<supplied reason="undefined">ὐπ</supplied>άτωρ</foreign>
+       vulg<supplied reason="undefined">o</supplied> appellatus est. </p>
+            </div>
+
+            <div type="cap" n="39">
+               <p> Id Demetrio, Seleuci filio, qui datus obses a patre erat, petenti
+      den<supplied reason="undefined">e</supplied>gabat, cum ille se et pue<supplied reason="undefined">r</supplied>ulum Romam venisse et
+      aetate maiorem esse ad annos XXIIII praedicaret: patriam sibi etiam Romam esse, senatum
+      parentem. </p>
+            </div>
+
+            <div type="cap" n="40">
+               <p> Et cum haberet mis<supplied reason="undefined">ericordiam senatus</supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+         <div type="lib" n="XXXIII">
+            <head>LIBER XXXIII</head>
+
+            <div type="cap" n="1">
+               <p> vocitati. </p>
+            </div>
+
+            <div type="cap" n="2">
+               <p> Et M. Aurelium Scaurum consularem virum ceperunt equo deiectum. </p>
+            </div>
+
+            <div type="cap" n="3">
+               <p> Nam <supplied reason="undefined">h</supplied>ic vocatus in concilium ab is nihil indignum viro Romano, qui
+      tantis honoribus functu<supplied reason="undefined">s</supplied> erat, aut fecit aut dixit. </p>
+            </div>
+
+            <div type="cap" n="4">
+               <p> Itaque interfectus est, cum posset effugere. </p>
+            </div>
+
+            <div type="cap" n="5">
+               <p> Et nec ipsis petentibus ducem se tradere sustinuit verecundia, ut amisso exercitu incolumis
+      esset. </p>
+            </div>
+
+            <div type="cap" n="6">
+               <p> Qua victoria Cimbrorum territus Mallius consul litteris supplicibus cum
+       C<supplied reason="undefined">a</supplied>epionem orasset, ut copiis iunctis simul et exercitu ampliato Gallis
+      resisterent, impetrare non potuit. </p>
+            </div>
+
+            <div type="cap" n="7">
+               <p> Et cum Rhodanum traiecisset et apud milites gloriatus esset timenti consuli se auxilium
+       lat<supplied reason="undefined">u</supplied>rum, ne communicare quidem cum eo consilium belli gerendi voluit,
+      nec legatis, quos senatus miserat, ut co<supplied reason="undefined">n</supplied>cordes essent simulque rem
+      publicam iuvarent, auscultare dignatus est. </p>
+            </div>
+
+            <div type="cap" n="8">
+               <p> Cimbrorum etiam legatos pacem volentes et agr<supplied reason="undefined">os</supplied> petentes
+       frumentu<supplied reason="undefined">m</supplied>que, quod sererent, ita contumeliose submovit, ut desperata
+      pace ad <supplied reason="undefined">arma redierint</supplied>. </p>
+            </div>
+
+            <div type="cap" n="9">
+               <p> Capta postero die castr<supplied reason="undefined">a</supplied> eius non longe a Malli castris constituta.
+     </p>
+            </div>
+
+            <div type="cap" n="10">
+               <p> Neque adduci potuit, cum n<supplied reason="undefined">on</supplied> multo abesset, ut exercitum iungeret.
+     </p>
+            </div>
+
+            <div type="cap" n="11">
+               <p> Et maxima pars exercitus d<supplied reason="undefined">eleta est</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="12">
+               <p>..............<gap reason="undefined"/> .e...s..t quod ....ei..........ta...ilesceliic...e</p>
+            </div>
+
+            <div type="cap" n="13">
+               <p>...ecoecn......si minus oii...sc..ci....mni. </p>
+            </div>
+
+            <div type="cap" n="14">
+               <p>Eo convenerant haeoetaastoe.a.er </p>
+            </div>
+
+            <div type="cap" n="15">
+               <p>quot reliqu<supplied reason="undefined">i</supplied> fuerunt. </p>
+            </div>
+
+            <div type="cap" n="16">
+               <p>
+                  <supplied reason="undefined">Commissa est pugna p</supplied>ri. Non. <supplied reason="undefined">Oct</supplied>obres. </p>
+            </div>
+
+            <div type="cap" n="17">
+               <p> Militum velitumque non minus semul periisse existim<supplied reason="undefined">a</supplied>t Rutilius Rufus
+       sep<supplied reason="undefined">tuaginta mil</supplied>ia rim... consules et equites Romani e. <gap reason="undefined"/>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="18">
+               <p> Matrona quaedam qua<supplied reason="undefined">si</supplied> mente commota sedit <supplied reason="undefined">i</supplied>n
+      solio Iovis. </p>
+            </div>
+
+            <div type="cap" n="19">
+               <p> Itaque lustratum est denuo Capitolium. </p>
+            </div>
+
+            <div type="cap" n="20">
+               <p> Et in Sabinis Martis signum in caput devolutum nuntiatur. </p>
+            </div>
+
+            <div type="cap" n="21">
+               <p> Et die quodam an<supplied reason="undefined">te</supplied> ludos, qui futuri erant, <supplied reason="undefined">c</supplied>um
+      tubicines apud aram concinerent, <supplied reason="undefined">a</supplied>ngues nigri subito
+       ap<supplied reason="undefined">pa</supplied>ruerunt neque ante a<supplied reason="undefined">r</supplied>am concurrere et
+       mor<supplied reason="undefined">si</supplied>bus multos invadere <supplied reason="undefined">d</supplied>esiverunt, quam tubicines
+      conticuissent, nec usquam derepente apparuerunt. </p>
+            </div>
+
+            <div type="cap" n="22">
+               <p> Aliquot matronae <supplied reason="undefined">e</supplied>odem somn<supplied reason="undefined">i</supplied>o monitae
+       <supplied reason="undefined">u</supplied>na eademque nocte de <supplied reason="undefined">stip</supplied>ibus sacris
+       praestite<supplied reason="undefined">r</supplied>unt hocque sacrificatu<supplied reason="undefined">m</supplied> aliquotiens. </p>
+            </div>
+
+            <div type="cap" n="23">
+               <p> Et carmen in deos a v<supplied reason="undefined">a</supplied>te compositum nobilissimi pueri concinuerunt.
+     </p>
+            </div>
+
+            <div type="cap" n="24">
+               <p>
+                  <del>Cn. Mallius ob eandem causam quam et C<supplied reason="undefined">a</supplied>epio L. Saturnini rogatione e
+       civitate ple<supplied reason="undefined">bis</supplied>cito eiectus.</del>
+               </p>
+            </div>
+
+            <div type="cap" n="25">
+               <p> Rutilius consul, collega Malli, <del>hoc anno Cn. Pompeius natus est</del> solus
+       super<supplied reason="undefined">erat</supplied> re<supplied reason="undefined">i</supplied> publicae. </p>
+            </div>
+
+            <div type="cap" n="26">
+               <p> Itaque <del>atque Cicero</del> cum metus adventa<supplied reason="undefined">n</supplied>tium Cimbrorum totam
+      quateret civitatem, ius iurandum a iunioribus exegit, ne quis extra Italiam quoquam
+      proficisceretur. </p>
+            </div>
+
+            <div type="cap" n="27">
+               <p> Missique per omnes oras Italiae atque portus, qui praedicerent, ne ulli minorem XXXV
+      annorum in navem <supplied reason="undefined">reciperent</supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+
+         <div type="lib" n="XXXV">
+            <head>LIBER XXXV</head>
+
+            <div type="cap" n="1">
+               <p>
+                  <supplied reason="undefined">Senatui, qui censebat nihil</supplied> ipsum facere nisi quod illa
+       suasisse<supplied reason="undefined">n</supplied>t, placuit, id quod numquam alias pro collegio, quid in libris
+      fatalibus script<supplied reason="undefined">um</supplied> esset, palam recitare. </p>
+            </div>
+
+            <div type="cap" n="2">
+               <p> Constabat notari carmine Cinna sexque tribunis patria pulsis tranquillum otium et
+      securitatem futuram. </p>
+            </div>
+
+            <div type="cap" n="3">
+               <p> Et erat auspicium et superiore casu Mario oblatum. </p>
+            </div>
+
+            <div type="cap" n="4">
+               <p> Nam cum de conclavi fugien<supplied reason="undefined">s</supplied> barbarus apertum reliquisset, egressus
+      videt asellum forte obiectis ei <supplied reason="undefined">ci</supplied>bariis aquam petere. </p>
+            </div>
+
+            <div type="cap" n="5">
+               <p> Ide<supplied reason="undefined">m</supplied> sibi praecipi ratus oraverat, ut se ad mare deducerent, ac vix
+      evaserat. </p>
+            </div>
+
+            <div type="cap" n="6">
+               <p> Is ergo cum mille circiter numero collectis ad Cinnam navi pervenit <hi rend="italic">Telamonem</hi> profectus. </p>
+            </div>
+
+            <div type="cap" n="7">
+               <p> Ex Hispania Brutus ceter<supplied reason="undefined">ique</supplied> exules ad eum
+      con<supplied reason="undefined">flu</supplied>xerunt. </p>
+            </div>
+
+            <div type="cap" n="8">
+               <p> Et cum de<supplied reason="undefined">for</supplied>mis habitu et cultu <supplied reason="undefined">ab is</supplied> videretur,
+      qui eum f<supplied reason="undefined">lo</supplied>rentem victori<supplied reason="undefined">i</supplied>s
+       no<supplied reason="undefined">rant</supplied>, supplicemque se omni<supplied reason="undefined">bus</supplied> quasi oppressum ab
+       in<supplied reason="undefined">i</supplied>micis commendaret, <supplied reason="undefined">mox</supplied> legionem
+       voluntar<supplied reason="undefined">iorum</supplied> conscripsit. </p>
+            </div>
+
+            <div type="cap" n="9">
+               <p> Cinnaeque <supplied reason="undefined">tradi</supplied>dit milites et praefecit <supplied reason="undefined">eum</supplied>
+      Sertorio et Papirio. </p>
+            </div>
+
+            <div type="cap" n="10">
+               <p> Ite<supplied reason="undefined">mque</supplied> Milonio traditur eq<supplied reason="undefined">uitum</supplied> pars. </p>
+            </div>
+
+            <div type="cap" n="11">
+               <p> Eid<supplied reason="undefined">em</supplied> pr<supplied reason="undefined">a</supplied>ecepit, ut <supplied reason="undefined">ad ur</supplied>bem
+      veniret, quam <supplied reason="undefined">desertam</supplied> videret. </p>
+            </div>
+
+            <div type="cap" n="12">
+               <p> Cin<supplied reason="undefined">na</supplied>e succes<supplied reason="undefined">sum</supplied> hoc est. </p>
+            </div>
+
+            <div type="cap" n="13">
+               <p> A Pompeio, q<supplied reason="undefined">ui dub</supplied>ia voluntate <supplied reason="undefined">se</supplied>natus
+       <supplied reason="undefined">iussum</supplied> recepit, <supplied reason="undefined">ut</supplied> rem public<supplied reason="undefined">am
+       ad</supplied>iutum vellet ire, mor<supplied reason="undefined">a</supplied> interiecta est,
+       d<supplied reason="undefined">o</supplied>nec subrepserat Ma<supplied reason="undefined">rius i</supplied>n <hi rend="italic">Ostiensem</hi> portum. </p>
+            </div>
+
+            <div type="cap" n="14">
+               <p>
+                  <supplied reason="undefined">Cum in</supplied> eo ad noctem usque ma<supplied reason="undefined">nsisse</supplied>t, Ostia urbe
+      potitur <supplied reason="undefined">per</supplied> Valerium, cuius equ<supplied reason="undefined">ite</supplied>s praesidebant.
+     </p>
+            </div>
+
+            <div type="cap" n="15">
+               <p> Nec <supplied reason="undefined">Po</supplied>mpeius a Sertorio bel<supplied reason="undefined">lum a</supplied>bstinuit, sed
+      palam pug<supplied reason="undefined">na</supplied>vit. </p>
+            </div>
+
+            <div type="cap" n="16">
+               <p> Et frustra legati <supplied reason="undefined">ul</supplied>tro citroque missi sun<supplied reason="undefined">t, c</supplied>um
+      se Cinna superiorem <supplied reason="undefined">ex</supplied>istimaret. </p>
+            </div>
+
+            <div type="cap" n="17">
+               <p> Marius <supplied reason="undefined">una c</supplied>um suis Ianiculo po<supplied reason="undefined">tit</supplied>ur, multis
+      occisis: qui c<supplied reason="undefined">ap</supplied>ti a Mario iugulati s<supplied reason="undefined">un</supplied>t. </p>
+            </div>
+
+            <div type="cap" n="18">
+               <p> Et Octavius acceptis <supplied reason="undefined">se</supplied>x cohortibus a Pompeio <supplied reason="undefined">non</supplied>
+      tradidit se inimico. </p>
+            </div>
+
+            <div type="cap" n="19">
+               <p>
+                  <supplied reason="undefined">Milon</supplied>ius occiditur, ceteri
+       su<supplied reason="undefined">bmov</supplied>ent<supplied reason="undefined">ur</supplied>, quo<supplied reason="undefined">s</supplied> subsidio
+       Mi<supplied reason="undefined">lo</supplied>nio Sertorius miserat. </p>
+            </div>
+
+            <div type="cap" n="20">
+               <p>
+                  <supplied reason="undefined">Cec</supplied>iderunt Octaviani <supplied reason="undefined">sex</supplied> milia et senator unus
+       <supplied reason="undefined">Aeb</supplied>utius, adversariorum <supplied reason="undefined">se</supplied>ptem milia. </p>
+            </div>
+
+            <div type="cap" n="21">
+               <p> Potuit capi <supplied reason="undefined">Ia</supplied>niculum eodem die. </p>
+            </div>
+
+            <div type="cap" n="22">
+               <p> Pompeius ultra Octavium progredi passus non fuit, set ut Crassum revocaret impulit, ne ante
+      debellaretur, quam comitia conficerentur, ut eum magistratum ipse invaderet, qui timebatur.
+     </p>
+            </div>
+
+            <div type="cap" n="23">
+               <p> Nam et Metelli castra in propinquo erant, quem Catuli duo et Antonius,
+       senat<supplied reason="undefined">us</supplied> legati, ut patriae subveniret, oraverant. </p>
+            </div>
+
+            <div type="cap" n="24">
+               <p> Bello, quod inter Pompeium et Sertorium fuit, miles Pompei, dum spoliat hostem, ignobilis
+      quidam fratrem adgnovit. </p>
+            </div>
+
+            <div type="cap" n="25">
+               <p> Extructo rogo dum iusta persolvit, multa <del>precatus et</del> inprecatus gladio se
+      traiecit. </p>
+            </div>
+
+            <div type="cap" n="26">
+               <p> Maximumque omnibus praei<supplied reason="undefined">u</supplied>dicium belli civilis casus hic attulit
+      mentesque mutavit, nec quisquam omnium a lacrimis potuit temperare. </p>
+            </div>
+
+            <div type="cap" n="27">
+               <p> Nolani progressi oppidum Abella<supplied reason="undefined">m</supplied> incenderunt. </p>
+            </div>
+
+            <div type="cap" n="28">
+               <p> Marius Servilium apud Ariminum fugat, paucos occidit; reliquos, quos corruperat, accipit in
+      deditionem. </p>
+            </div>
+
+            <div type="cap" n="29">
+               <p> Senatusque per Metelli legatos consultus de voluntate Samnitium, qui se negabant aliter in
+      pacem venturos, nisi civitas ipsis et perfugis omnibus daretur bona<supplied reason="undefined">que</supplied>
+       reddere<supplied reason="undefined">n</supplied>tur, abnuit, dignitatem antiquam P. R. tuentibus patribus. </p>
+            </div>
+
+            <div type="cap" n="30">
+               <p> Quibus cognitis Cinna per Flavium Fimbriam <supplied reason="undefined">in</supplied> leges, quas postulabant,
+       eo<supplied reason="undefined">s</supplied> recepit et copiis suis iunxit. </p>
+            </div>
+
+            <div type="cap" n="31">
+               <p> Nec desinebat Pompeius in<supplied reason="undefined">terim</supplied> miscere omnia. </p>
+            </div>
+
+            <div type="cap" n="32">
+               <p> Et cum senatu<supplied reason="undefined">m</supplied> videret aversari omnes exules maxim<supplied reason="undefined">eque
+       Cin</supplied>nae causam, suasit tamen, ut legati a Cinna <supplied reason="undefined">mis</supplied>si tuto
+      reciperentur. </p>
+            </div>
+
+            <div type="cap" n="33">
+               <p> Et <supplied reason="undefined">clam</supplied> cum Cinna consilia sociabat et Octavio
+       tegeb<supplied reason="undefined">at</supplied>. </p>
+            </div>
+
+            <div type="cap" n="34">
+               <p> Dediticiis omnibus civita<supplied reason="undefined">s</supplied> data, qui polliciti
+       mult<supplied reason="undefined">a</supplied> milia militum vix XV<supplied reason="undefined">I</supplied> cohortes miserunt. </p>
+            </div>
+
+            <div type="cap" n="35">
+               <p> Et pestilentia vastatus ex<supplied reason="undefined">er</supplied>citus ita, ut ex Octavianis partibus decem
+      et septem milia hominum d<supplied reason="undefined">e</supplied>perirent. </p>
+            </div>
+
+            <div type="cap" n="36">
+               <p> Pompeius minus validus cum in le<supplied reason="undefined">c</supplied>to decumberet, orta
+       te<supplied reason="undefined">m</supplied>pestate et ipse fulmine adflatus est et culmen tabernaculi
+       dissipat<supplied reason="undefined">um</supplied>. </p>
+            </div>
+
+            <div type="cap" n="37">
+               <p> Nec spem vitae osten<supplied reason="undefined">dit</supplied>. </p>
+            </div>
+
+            <div type="cap" n="38">
+               <p>
+                  <supplied reason="undefined">I</supplied>t<supplied reason="undefined">aq</supplied>ue per aliquot dies
+       ex<supplied reason="undefined">ercitus</supplied> sin<supplied reason="undefined">e duce fu</supplied>it. </p>
+            </div>
+
+            <div type="cap" n="39">
+               <p>
+                  <supplied reason="undefined">E</supplied>t quia sanari nimis tarde <supplied reason="undefined">videbatur</supplied>, C. Cassius
+       <supplied reason="undefined">usqu</supplied>e <supplied reason="undefined">ad</supplied> castr<supplied reason="undefined">a es</supplied>t missus,
+       <supplied reason="undefined">ut</supplied> exercitu<supplied reason="undefined">m ipse a</supplied>cciperet, dum ille
+       con<supplied reason="undefined">va</supplied>lescit. </p>
+            </div>
+
+            <div type="cap" n="40">
+               <p> Ad quem Pompei<supplied reason="undefined">us tu</supplied>m repente se erigit
+      lega<supplied reason="undefined">ti</supplied>sque, qui fuere litcireii..... num esse<supplied reason="undefined">t</supplied>
+      contentus adsis.....sentepatet adulescentes. </p>
+            </div>
+
+            <div type="cap" n="41">
+               <p>
+                  <supplied reason="undefined">P</supplied>ompeio diem a<supplied reason="undefined">d</supplied>esse a<supplied reason="undefined">p</supplied>paruit
+      Cassio. </p>
+            </div>
+
+            <div type="cap" n="42">
+               <p> Tertio post <supplied reason="undefined">illum</supplied> d<supplied reason="undefined">ie</supplied>m Pompeius mira
+       t<supplied reason="undefined">abe ob</supplied>iit. </p>
+            </div>
+
+            <div type="cap" n="43">
+               <p> Eius funus populus <supplied reason="undefined">subu</supplied>rbanus dir<supplied reason="undefined">i</supplied>puit
+       mor<supplied reason="undefined">t</supplied>uumque lecto decussu<supplied reason="undefined">m</supplied>
+                  <supplied reason="undefined">p</supplied>er caenum trahere no<supplied reason="undefined">n d</supplied>estitit omnibus
+       consen<supplied reason="undefined">ti</supplied>entibus dignam caelo poenam et perfidiae et
+       ava<supplied reason="undefined">r</supplied>itiae pessimum hom<supplied reason="undefined">i</supplied>nem expendisse. </p>
+            </div>
+
+            <div type="cap" n="44">
+               <p> Sed pa<supplied reason="undefined">t</supplied>res et tribuni repressa <supplied reason="undefined">m</supplied>ultitudine
+      cadaver superiect<supplied reason="undefined">is texerunt vesti</supplied>bus. </p>
+            </div>
+
+            <div type="cap" n="45">
+               <p> Tradun<supplied reason="undefined">tque auctores</supplied> in lecticula vulgariter eum elatum sepulturae
+      datum. </p>
+            </div>
+
+            <div type="cap" n="46">
+               <p> Pompeianos Octavius in sua castra traducit. </p>
+            </div>
+
+            <div type="cap" n="47">
+               <p> Et copias Metellus contra Cinnam <del>tra</del>duxerat, cum milites repente vexillis totis
+      clamore exercitum Cinnae salutant ac resalutantur. </p>
+            </div>
+
+            <div type="cap" n="48">
+               <p> Territus re nova Metellus exercitum reducit atque ipse inter primos ad Cinnam de pace
+      legatum mitti censet. </p>
+            </div>
+
+            <div type="cap" n="49">
+               <p> Quo regresso Crassu<supplied reason="undefined">s</supplied> pugnam urgens cum Metello communicat, ut ipse
+      </p>
+            </div>
+
+            <div type="cap" n="50">
+               <p>sl.esclif.....peteret Cin<supplied reason="undefined">nam</supplied> nulla mor<supplied reason="undefined">a</supplied>
+       inter<supplied reason="undefined">i</supplied>e<supplied reason="undefined">c</supplied>ta m.oisicede commisso cum Fimbria proelio
+      infeliciter devictu<supplied reason="undefined">s</supplied> neque occisu<supplied reason="undefined">s</supplied>, cum
+       <supplied reason="undefined">M</supplied>ete<supplied reason="undefined">llus</supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="51">
+               <p>castra mixicemc'lii..n........... </p>
+            </div>
+
+            <div type="cap" n="52">
+               <p>Dorilai 'r Archelaus ....aoi...m</p>
+            </div>
+
+            <div type="cap" n="53">
+               <p>...........coc....<gap reason="undefined"/> fuisset ............. misset...in....aitanum...selccl</p>
+            </div>
+
+            <div type="cap" n="54">
+               <p>...........................ciierli..........res imperato
+       ............desediato..............ei....it................cum.u<supplied reason="undefined">6 linn</supplied>
+      .................. decim........iui............ </p>
+            </div>
+
+            <div type="cap" n="55">
+               <p>riniu................am mittit lertis..........rteneluaremuii........ </p>
+            </div>
+
+            <div type="cap" n="56">
+               <p>dere iiioiaborc.......................ssciaibclili.................pin......es regis uni</p>
+            </div>
+
+            <div type="cap" n="57">
+               <p>.................acediniscacc................nregciss ceteri.....cestiaiatoed.i..p.... </p>
+            </div>
+
+            <div type="cap" n="58">
+               <p>cum eo Sulla
+      asc........rtunta.c.e.p...c..e...........citumicc..c.............c...be.....amiiiiic................ierit..................ce..eii...........
+     </p>
+            </div>
+
+            <div type="cap" n="59">
+               <p>
+                  <gap reason="undefined"/>....n......motum..........euieroi...sintprae......... recta </p>
+            </div>
+
+            <div type="cap" n="60">
+               <p>rac.iuscum........... Rom<supplied reason="undefined">a</supplied>ni.ma in castra
+      ........ticine.........................c.............................pasi..............................................e...u........eaa.............s.ec......scersito
+      ................... </p>
+            </div>
+
+            <div type="cap" n="61">
+               <p>
+                  <supplied reason="undefined">Proti</supplied>nus Sulla Athenas re<supplied reason="undefined">ve</supplied>rsus in principes
+       se<supplied reason="undefined">diti</supplied>onis et noxios anim<supplied reason="undefined">advertit</supplied>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+                  <supplied reason="undefined">vio</supplied>lentius necatis reli<supplied reason="undefined">qui</supplied>s <del>necatis
+       reliquis</del>.</p>
+            </div>
+
+            <div type="cap" n="62">
+               <p>
+                  <supplied reason="undefined">Mithridates</supplied> au<supplied reason="undefined">tem</supplied> omni ex civitate
+       <supplied reason="undefined">mil</supplied>ites multos <supplied reason="undefined">coegerat, qu</supplied>os calamitate
+       com<supplied reason="undefined">p</supplied>erta <supplied reason="undefined">no</supplied>vis auget. </p>
+            </div>
+
+            <div type="cap" n="63">
+               <p> Quinque et <supplied reason="undefined">sexagi</supplied>nta <supplied reason="undefined">m</supplied>ilia peditum
+       equi<supplied reason="undefined">tu</supplied>mque eum Dorilao pra<supplied reason="undefined">eto</supplied>re mittit et quadrigas
+       <supplied reason="undefined">fa</supplied>lcatas septuaginta. </p>
+            </div>
+
+            <div type="cap" n="64">
+               <p>
+                  <supplied reason="undefined">Is</supplied> addit Archelaus subi<supplied reason="undefined">to decem</supplied> circiter milia, quae
+       <supplied reason="undefined">inter</supplied>ea collegerat ex insu<supplied reason="undefined">lis</supplied>, quas longis navibus
+       <supplied reason="undefined">rur</supplied>sus vastabat. </p>
+            </div>
+
+            <div type="cap" n="65">
+               <p> Primo <supplied reason="undefined">die</supplied> fugati Pontici et Arche<supplied reason="undefined">lai</supplied> filius
+      occisus. </p>
+            </div>
+
+            <div type="cap" n="66">
+               <p> Debili<supplied reason="undefined">tat</supplied>i et suppressi se noctu <supplied reason="undefined">in
+       o</supplied>peribu<supplied reason="undefined">s</supplied> continebant. </p>
+            </div>
+
+            <div type="cap" n="67">
+               <p>
+                  <supplied reason="undefined">Man</supplied>e ferocius impetus fac<supplied reason="undefined">tus.</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="68">
+               <p>
+                  <supplied reason="undefined">M</supplied>ilites nostri castra capiunt, hostium multitudinem innumerabilem
+      concidunt, amplius XXV milia capiunt, quae postea sub corona venierunt. </p>
+            </div>
+
+            <div type="cap" n="69">
+               <p> Archelaus parvulo navigio Chalcidem deportatur. </p>
+            </div>
+
+            <div type="cap" n="70">
+               <p> Regii, qui Abder<supplied reason="undefined">a</supplied>e praesideba<supplied reason="undefined">n</supplied>t, captis Philippis
+      dilabuntur. </p>
+            </div>
+
+            <div type="cap" n="71">
+               <p> Colloquium Syllae et Archelauo in Aulide fuit et condiciones impositae, si rex pacem
+      mallet. </p>
+            </div>
+
+            <div type="cap" n="72">
+               <p> Quibus ille tandem paruit. </p>
+            </div>
+
+            <div type="cap" n="73">
+               <p> Nam et Fimbriae adventum timebat, ut mox ordine indicabo, et se de conventis nihil
+      novaturum Sulla praedixerat. </p>
+            </div>
+
+            <div type="cap" n="74">
+               <p> Fuerunt autem hae: Archelauus classem traderet Sullae, rex insulis omnibus, Asia, Bithynia,
+      Paphlagonia decederet, item Gallograecis. </p>
+            </div>
+
+            <div type="cap" n="75">
+               <p> Q. Oppium et M'. Aquilium legatos redderet: item ceteros omnis captivos, quorum non parvus
+      numerus erat, dimitteret. </p>
+            </div>
+
+            <div type="cap" n="76">
+               <p> Inprimis excepti Macedones, quorum fides insignis fuerat, ut uxores et liberi redderentur.
+     </p>
+            </div>
+
+            <div type="cap" n="77">
+               <p> Praeterea naves septuaginta tectas instructas sociis daret, frumentum,
+       veste<supplied reason="undefined">m</supplied>, stipendium ipse pr<supplied reason="undefined">a</supplied>estaret. </p>
+            </div>
+
+            <div type="cap" n="78">
+               <p> Is ipse Mithridates cum Sulla <supplied reason="undefined">a</supplied>pud Dardanum compositis, gratia P.
+       <supplied reason="undefined">R.</supplied> reconciliata, Ariobardianen ut servum respuit, reliqua classe in
+      Pontum proficiscitur. </p>
+            </div>
+
+            <div type="cap" n="79">
+               <p> Ac dum de condicionibus disceptatur, M<supplied reason="undefined">a</supplied>edos et Dardanos, qui socios
+      vexabant, Hortensius le<supplied reason="undefined">gatus</supplied> fugaverat. </p>
+            </div>
+
+            <div type="cap" n="80">
+               <p> Ipse Sulla ex<supplied reason="undefined">er</supplied>citum in
+       M<supplied reason="undefined">a</supplied>edi<supplied reason="undefined">c</supplied>am ind<supplied reason="undefined">u</supplied>xerat, priusquam
+      in A<supplied reason="undefined">siam</supplied> ad conloquium transiret. </p>
+            </div>
+
+            <div type="cap" n="81">
+               <p> Quo Dardanos e<supplied reason="undefined">t</supplied> Denseletas caesis hos<supplied reason="undefined">tibus</supplied>, qui
+      Macedoniam ve<supplied reason="undefined">xa</supplied>bant, in deditionem recepit. </p>
+            </div>
+
+            <div type="cap" n="82">
+               <p> Ephesi causis cog<supplied reason="undefined">ni</supplied>tis principes belli secu<supplied reason="undefined">ri</supplied>
+      necat; civitates pecunia multat, oppida inpacat<supplied reason="undefined">a</supplied> redigit in suam
+      potestatem. </p>
+            </div>
+
+            <div type="cap" n="83">
+               <p> Nicomedi regnum Bithyniae restituit Cur<supplied reason="undefined">io</supplied> eique adiecit
+       Paphla<supplied reason="undefined">g</supplied>on<supplied reason="undefined">iam</supplied>. </p>
+            </div>
+
+            <div type="cap" n="84">
+               <p> Comis et mansuetior i<supplied reason="undefined">lle</supplied>, quam <supplied reason="undefined">pater</supplied>
+       Nicomede<supplied reason="undefined">s</supplied> fuerat, Romanis ded<supplied reason="undefined">i</supplied>tus, ut perfidia
+       sceles<supplied reason="undefined">ta</supplied> vacaret, fidem per nefa<supplied reason="undefined">s</supplied> non maligne
+       exercere<supplied reason="undefined">t</supplied>.</p>
+            </div>
+
+            <div type="cap" n="85">
+               <p> Socrates frater regnum <supplied reason="undefined">non in</supplied>vidiose exequebatur,
+       <supplied reason="undefined">sa</supplied>tis exercitus in priore <supplied reason="undefined">fo</supplied>rtuna. </p>
+            </div>
+
+            <div type="cap" n="86">
+               <p> Nam postquam <supplied reason="undefined">Ni</supplied>comedes, Euergetes <supplied reason="undefined">m</supplied>erito dictus,
+      quod bea<supplied reason="undefined">tos</supplied> egentes faciebat mul<supplied reason="undefined">tos</supplied>que beneficiis
+      suis alli<supplied reason="undefined">ci</supplied>ebat, non fuit uno isto <supplied reason="undefined">fili</supplied>o contentus,
+      quem <supplied reason="undefined">ex</supplied> Aristonic<supplied reason="undefined">a</supplied> legitimum
+      <supplied reason="undefined">p</supplied>rocrearat, tollit ex con<supplied reason="undefined">cu</supplied>bina Hagne Cyzicena
+       <supplied reason="undefined">alte</supplied>ru<supplied reason="undefined">m</supplied>, Socraten nomine,
+      <supplied reason="undefined">ill</supplied>amque Cyzicum cum So<supplied reason="undefined">cr</supplied>ate et quingentis
+       tale<supplied reason="undefined">nt</supplied>is ablegat. </p>
+            </div>
+
+            <div type="cap" n="87">
+               <p> Sene mortuo, <supplied reason="undefined">in</supplied>certum an veneno, <supplied reason="undefined">Aris</supplied>tonicae
+      filius <supplied reason="undefined">s</supplied>uccedit </p>
+            </div>
+
+            <div type="cap" n="88">
+               <p>..uncatiseapanticiso...enuacs amissa matre <supplied reason="undefined">so</supplied>rorem patris ducit
+       <supplied reason="undefined">ux</supplied>orem <del>patrem</del>, quae <supplied reason="undefined">ca</supplied>ra huic vivo
+      fuerat. </p>
+            </div>
+
+            <div type="cap" n="89">
+               <p>
+                  <supplied reason="undefined">Cum di</supplied>e nono post mortua <supplied reason="undefined">e</supplied>s<supplied reason="undefined">set</supplied>
+      morbo an dolo, Nisam Ariarathis Cappadocum regis filiam accepit. </p>
+            </div>
+
+            <div type="cap" n="90">
+               <p> Hanc Socrates ad <supplied reason="undefined">Mithridatem</supplied> regem refert <supplied reason="undefined">ad</supplied>
+      bellum contra fratrem incitavisse. </p>
+            </div>
+
+            <div type="cap" n="91">
+               <p> Exceptus a rege munifice, Chrestus etiam quasi meliore nomine ab eodem vocatus, Romam ad
+      regnum expetendum frustra profectus Cy<supplied reason="undefined">z</supplied>icum redit. </p>
+            </div>
+
+            <div type="cap" n="92">
+               <p> Nam redire ad regem pudor prohibuerat. </p>
+            </div>
+
+            <div type="cap" n="93">
+               <p> Ibi avaritia c<supplied reason="undefined">a</supplied>edem suadente occisa sorore insequentibus Philopatore
+      simul et Cyzicenis Euboeam venit, ubi aput Cornelium quendam equitem Romanum devertitur. </p>
+            </div>
+
+            <div type="cap" n="94">
+               <p> Satis benigne exceptus eius filio adulescenti ....aili scelera discere s.cl.idciii..e</p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+
+         <div type="lib" n="XXXVI">
+            <head>LIBER XXXVI</head>
+
+            <div type="cap" n="1">
+               <p>lis admonitus contendere refugit. </p>
+            </div>
+
+            <div type="cap" n="2">
+               <p> Et Pompeius annos natus XXV, equ<supplied reason="undefined">e</supplied>s Romanus, <supplied reason="undefined">qu</supplied>od
+      nemo antea, pro praetore ex Africa triu<supplied reason="undefined">mph</supplied>avit IIII idus Martias. </p>
+            </div>
+
+            <div type="cap" n="3">
+               <p> Qui<supplied reason="undefined">d</supplied>am memorant eo die <supplied reason="undefined">populum Rom</supplied>anum
+       elepha<supplied reason="undefined">ntos in triump</supplied>ho vidisse. </p>
+            </div>
+
+            <div type="cap" n="4">
+               <p> S<supplied reason="undefined">ed cum</supplied> ur<supplied reason="undefined">b</supplied>em ingrederet<supplied reason="undefined">ur,
+       mi</supplied>n<supplied reason="undefined">o</supplied>re<supplied reason="undefined">m</supplied> fuisse ele<supplied reason="undefined">phantis
+       quattuo</supplied>r ad currum iunc<supplied reason="undefined">tis</supplied>
+                  <supplied reason="undefined">portam</supplied>
+                  <supplied reason="undefined">triumph</supplied>ale<supplied reason="undefined">m</supplied>, quamqua<supplied reason="undefined">m</supplied> bis
+      experirentur. </p>
+            </div>
+
+            <div type="cap" n="5">
+               <p>
+                  <del>Et Murena ex Asia trium<supplied reason="undefined">pha</supplied>vit, et Valerius
+        Flac<supplied reason="undefined">c</supplied>us ex Celtiberia et Gal<supplied reason="undefined">lia</supplied>.</del>
+               </p>
+            </div>
+
+            <div type="cap" n="6">
+               <p> Et Li<supplied reason="undefined">c</supplied>inius et Terentius <supplied reason="undefined">L</supplied>uculli fratres aediles
+      curules munere suo <supplied reason="undefined">t</supplied>aurorum proelium adversus elephantos dederunt. </p>
+            </div>
+
+            <div type="cap" n="7">
+               <p> Id ante Clau<supplied reason="undefined">d</supplied>ius aedilis in circo ludis circensibus
+       ex<supplied reason="undefined">h</supplied>ibuerat. </p>
+            </div>
+
+            <div type="cap" n="8">
+               <p> Et Volaterrani se Romanis dediderunt ante occiso per seditionem lapidibus Carbone
+      praetorio, quem Sulla praefecerat <del>is Cn. Carbonis frater fuit</del>, et proscriptos ex
+      oppido dimiseru<supplied reason="undefined">n</supplied>t, quos equites a consulibus Claudio et Servilio missi
+      conciderunt. </p>
+            </div>
+
+            <div type="cap" n="9">
+               <p> Iam ante <del>anno superiore</del> et Samnites, qui Nol<supplied reason="undefined">a</supplied>e erant, idem
+      fecerant metu obsidionis. </p>
+            </div>
+
+            <div type="cap" n="10">
+               <p> Pap<del>ir</del>iusque Mutilus inde fugiens, quom ne ab uxore quidem Bassia noctu Teani
+      reciperetur, quod erat in proscriptorum numero, usus est pugionis auxilio. </p>
+            </div>
+
+            <div type="cap" n="11">
+               <p> Data erat et Sullae prov<supplied reason="undefined">inci</supplied>a Gallia Cisalpi<supplied reason="undefined">na</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="12">
+               <p>.semstule.....sies...stuss..a..s............ circa legionem ........ iussus iusisc..........
+     </p>
+            </div>
+
+            <div type="cap" n="13">
+               <p>peter..es............rib..cmse..c........... occidit r.ii............ </p>
+            </div>
+
+            <div type="cap" n="14">
+               <p>ecismon.........e......ueneb......o.ei..di..e
+      illos................iuniu..........cdet.i............oieic.eust.pudi.....atreni quae
+      ...eaeducti</p>
+            </div>
+
+            <div type="cap" n="15">
+               <p>....ci..teliirierii..ie.ts ultra......i...se...ri.. <supplied reason="undefined">i</supplied>tineri..i....n...i
+      castra </p>
+            </div>
+
+            <div type="cap" n="16">
+               <p>p...pe...re... alia et laus ti.usosca......adas que dre...cai........ </p>
+            </div>
+
+            <div type="cap" n="17">
+               <p>ita isemausm.....s......enuntiare m..........nocessu...uasoc..s.i.... </p>
+            </div>
+
+            <div type="cap" n="18">
+               <p>semper pio.rlis.iis.sss. cesserat nec sicale...c...aloiosc....enpiein....r</p>
+            </div>
+
+            <div type="cap" n="19">
+               <p>ciscitsiii....e.....................m nullas .......................
+      oc........m.n.....i..... </p>
+            </div>
+
+            <div type="cap" n="20">
+               <p>ci..ecum..........alpci legatum ........... m...tesit..........u......ti</p>
+            </div>
+
+            <div type="cap" n="21">
+               <p>...................riscon............... primos
+      i.......................m..etheesraes................. </p>
+            </div>
+
+            <div type="cap" n="22">
+               <p>sccorridisum...........s....uo loco loc..uin.........n qui
+      inesi..e..s............cituciis....siac..........i..ud.onord..edesitae
+      prius..ri..uoi.......natopo... ..abantede.................p.dei.i................ </p>
+            </div>
+
+            <div type="cap" n="23">
+               <p>n....ced................ contulit ........... fidiames............. non occidere </p>
+            </div>
+
+            <div type="cap" n="24">
+               <p>............ et quod tenssec....... dies Isis et vir sdscae</p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="25">
+               <p>
+                  <supplied reason="undefined">Sulla con</supplied>di corpus iusserat, non comburi. </p>
+            </div>
+
+            <div type="cap" n="26">
+               <p> Sed L. Philippus cremandum potius censuit, ne idem Sullae eveniret quod C. Mario, cuius
+      corpus milites inimici extractum monimento disi<supplied reason="undefined">e</supplied>cerant. </p>
+            </div>
+
+            <div type="cap" n="27">
+               <p> Itaque iustitium fuit matronaeque eum toto anno luxerunt. </p>
+            </div>
+
+            <div type="cap" n="28">
+               <p> In campo Romae sepultus est amplissimo funere elatus magna populi frequentia. </p>
+            </div>
+
+            <div type="cap" n="29">
+               <p> Cuius rogo quom ignis esset inlatus, non mediocris imber est insecutus. </p>
+            </div>
+
+            <div type="cap" n="30">
+               <p> Sallusti opus nobis occurrit, sed nos, ut instituimus, moras et non urgentia omittemus.
+     </p>
+            </div>
+
+            <div type="cap" n="31">
+               <p> Nam Sallustium non ut historicu<supplied reason="undefined">m a</supplied>iunt, sed ut oratorem legendum. </p>
+            </div>
+
+            <div type="cap" n="32">
+               <p> Nam et temp<supplied reason="undefined">ora</supplied> reprehendit sua e<supplied reason="undefined">t de</supplied>licta carpit
+      et cont<supplied reason="undefined">iones</supplied> inserit et dat invi<supplied reason="undefined">cem</supplied> loca, montes,
+       flum<supplied reason="undefined">ina</supplied> et hoc genus ali<supplied reason="undefined">a</supplied>, et culpat et
+       conpa<supplied reason="undefined">rat</supplied> disserendo. </p>
+            </div>
+
+            <div type="cap" n="33">
+               <p> Verum <supplied reason="undefined">ubi</supplied> con<supplied reason="undefined">v</supplied>enera<supplied reason="undefined">nt</supplied>
+      tribuni plebis, co<supplied reason="undefined">nsu</supplied>les uti tribuniciam <supplied reason="undefined">po</supplied>testatem
+       restitue<supplied reason="undefined">rent</supplied>, negavit prior Lepid<supplied reason="undefined">us</supplied>, et in contione
+       m<supplied reason="undefined">ag</supplied>na pars adsensa <supplied reason="undefined">e</supplied>st <supplied reason="undefined">dicen</supplied>ti
+      non esse utile re<supplied reason="undefined">sti</supplied>tui tribuniciam p<supplied reason="undefined">otes</supplied>tatem. </p>
+            </div>
+
+            <div type="cap" n="34">
+               <p> Et extat ora<supplied reason="undefined">tio.</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="35">
+               <p>
+                  <supplied reason="undefined">Et le</supplied>gem frumentari<supplied reason="undefined">am</supplied> nullo resistente
+       t<supplied reason="undefined">uta</supplied>tus est, ut annon<supplied reason="undefined">ae</supplied> quinque
+       modi<supplied reason="undefined">i</supplied> popu<supplied reason="undefined">lo da</supplied>rentur, et alia mul<supplied reason="undefined">ta
+       pol</supplied>licebatur: exules r<supplied reason="undefined">edu</supplied>cere, res gestas a Sul<supplied reason="undefined">la
+       rescindere</supplied>, in quorum agro<supplied reason="undefined">s mil</supplied>ites deduxerat,
+       re<supplied reason="undefined">sti</supplied>tuere. </p>
+            </div>
+
+            <div type="cap" n="36">
+               <p> F<supplied reason="undefined">a</supplied>esulani in<supplied reason="undefined">ru</supplied>perunt in castella
+       <supplied reason="undefined">vetera</supplied>norum Sullanoru<supplied reason="undefined">m.</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="37">
+               <p>
+                  <supplied reason="undefined">Hi</supplied>
+                  <supplied reason="undefined">pl</supplied>uribus occisis agros <supplied reason="undefined">su</supplied>os reddiderunt et
+       <supplied reason="undefined">in se</supplied>natu defendebant, <supplied reason="undefined">quo</supplied>d vulgus agreste
+       do<supplied reason="undefined">moque ex</supplied>torre <supplied reason="undefined">e</supplied>o coactum
+      <supplied reason="undefined">ess</supplied>et. </p>
+            </div>
+
+            <div type="cap" n="38">
+               <p> Et consules dato <supplied reason="undefined">exercitu i</supplied>n Etruriam <supplied reason="undefined">profecti
+       sunt</supplied>, ut scitum. </p>
+            </div>
+
+            <div type="cap" n="39">
+               <p> Veru<supplied reason="undefined">m Le</supplied>pidus in montes ...b..aesentes redu<supplied reason="undefined">xit
+       exercitum</supplied>. </p>
+            </div>
+
+            <div type="cap" n="40">
+               <p> Sed quom ar<supplied reason="undefined">ma eo</supplied>dem comporta<supplied reason="undefined">ren</supplied>tur neque segnior
+       Ca<supplied reason="undefined">tul</supplied>us iuiii.c. </p>
+            </div>
+
+            <div type="cap" n="41">
+               <p> Vbi quis <supplied reason="undefined">vid</supplied>eretur contingere <supplied reason="undefined">eu</supplied>ntem secundum
+       <supplied reason="undefined">litu</supplied>s et lacum, summo<supplied reason="undefined">s</supplied>
+                  <supplied reason="undefined">mont</supplied>es omisit. </p>
+            </div>
+
+            <div type="cap" n="42">
+               <p> Incertaque <supplied reason="undefined">pa</supplied>ce senatus concessit execrationibus maximis
+       n<supplied reason="undefined">e</supplied> ulla ultra arma movere<supplied reason="undefined">nt</supplied> umquam. </p>
+            </div>
+
+            <div type="cap" n="43">
+               <p> Iam urbi cum adesse<supplied reason="undefined">t, Lepi</supplied>dus legatum suum
+       pra<supplied reason="undefined">e</supplied>misi<supplied reason="undefined">t</supplied>
+               </p>
+            </div>
+
+            <div type="cap" n="44">
+               <p>...s.ir.itrp.l.itiquiinn.......era..ris coniuravit ...eiso primo hic iner..a..r.....mataimo
+      infra inessnamiiseieim</p>
+            </div>
+
+            <div type="cap" n="45">
+               <p> Nam erat natura turbulentus et inquietus. </p>
+            </div>
+
+            <div type="cap" n="46">
+               <p> Pace istos l.lis..ip....iai.p severa est Sullanis a.</p>
+            </div>
+
+            <div type="cap" n="47">
+               <p>etusserent pecuniamque in aerar<supplied reason="undefined">ium</supplied> cos sacerdotes sm. </p>
+            </div>
+
+            <div type="cap" n="48">
+               <p> bsu ut ratus et....ae..llrae dignitatem iterum cosus...eass.c......al vir ca...ec.
+      ml......nioa...si..prae..eri....it.c..s..s..n..n..et.....sis...na......iesa.....mit</p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+               <p>
+                  <supplied reason="undefined">
+                     <gap reason="undefined"/>
+                  </supplied>
+               </p>
+            </div>
+         </div>
+
+
+      </body>
+   </text>
+
+</TEI>

@@ -82,6 +82,7 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 /* verse: number in the gutter, every fifth line unless asked otherwise */
 .tx-lg { margin-block: .8em; }
 .tx-l { display: grid; grid-template-columns: 2.6em minmax(0, 1fr); column-gap: var(--bt-s2); max-width: 70ch; }
+.tx-l--nonum { grid-template-columns: minmax(0, 1fr); } .tx-l--nonum .tx-l__n { display: none; }
 .tx-l__n { font-family: var(--bt-font-ui); font-size: .6em; color: var(--bt-ink-faint); text-align: end; align-self: center; visibility: hidden; font-variant-numeric: tabular-nums; }
 .tx-l__n--5, .tx-l--n .tx-l__n, .all-lineno .tx-l__n { visibility: visible; }
 .tx-text { overflow-wrap: break-word; }

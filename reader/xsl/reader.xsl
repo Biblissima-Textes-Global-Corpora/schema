@@ -177,7 +177,7 @@
 
   <xsl:template match="l">
     <xsl:variable name="five" select="@n castable as xs:integer and xs:integer(@n) mod 5 = 0"/>
-    <div class="tx-l{if (@n and not($five) and @n castable as xs:integer) then '' else if (@n) then ' tx-l--n' else ''}">
+    <div class="tx-l{if (@n and not($five) and @n castable as xs:integer) then '' else if (@n) then ' tx-l--n' else ''}{if (@n) then '' else ' tx-l--nonum'}">
       <xsl:call-template name="lang-attr"/>
       <span class="tx-l__n{if ($five) then ' tx-l__n--5' else ''}"><xsl:value-of select="@n"/></span>
       <span class="tx-l__t"><xsl:apply-templates/></span>

@@ -115,7 +115,7 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 /* phrase level */
 .tx-hi--italic { font-style: italic; } .tx-hi--small { font-size: .8em; } .tx-hi--superscript { vertical-align: super; font-size: .7em; }
 .tx-hi--rubricated { color: var(--bt-accent); } .tx-hi--overline { text-decoration: overline; } .tx-hi--spaced { letter-spacing: .12em; }
-.tx-hi--initial { font-size: 2em; line-height: 1; float: left; margin-inline-end: .08em; color: var(--bt-accent); }
+.tx-hi--initial { font-size: 1.9em; line-height: 1; color: var(--bt-accent); }   /* stays in the line: a floated initial jumps ahead of the text that precedes it */
 .tx-foreign { font-style: italic; } .tx-quote { quotes: '«\202F' '\202F»' '‹\202F' '\202F›'; }
 .tx-ref-inline { color: var(--bt-blue); } .tx-nref { font-family: var(--bt-font-ui); }
 

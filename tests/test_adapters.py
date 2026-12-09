@@ -12,7 +12,7 @@ import schema_info
 TEI = "{http://www.tei-c.org/ns/1.0}"
 FIXTURES = sorted((ROOT / "tests/fixtures").glob("*/*.xml"))
 # Corpora whose repository states no licence: nothing is invented, so the licence rule must be the ONLY failure.
-NO_LICENCE = {"CC-Patrologia-Latin"}  # the repository states no licence: the profile rule fires and nothing is invented
+NO_LICENCE = set()  # the repository states no licence: the profile rule fires and nothing is invented
 BASE = ROOT / "out/biblissima"
 
 pytestmark = pytest.mark.skipif(not BASE.with_suffix(".rng").exists(), reason="run `make rng` first")

@@ -21,7 +21,7 @@
   function hasRail() { return getComputedStyle(rail).display !== 'none'; }
   function showAsides() {
     asides.forEach(function (a) {
-      a.classList.toggle('is-shown', kindCount[a.dataset.kind] <= DENSE || a === active);
+      a.classList.add('is-shown');
     });
   }
   function layout() {

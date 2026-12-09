@@ -6,4 +6,7 @@
   <!-- README: "licensed under a Creative Commons Attribution-ShareAlike 4.0 International License" -->
   <xsl:param name="licence-target" select="'https://creativecommons.org/licenses/by-sa/4.0/'"/>
   <xsl:param name="licence-label" select="'CC BY-SA 4.0'"/>
+  <!-- Perseus nests the expansion inside the abbreviation: <abbr>fabulatu's<expan><ex>fabulatus es</ex></expan></abbr>.
+       A duet keeps one reading, so only the expansion is kept (its own tag, <expan>). -->
+  <xsl:template match="tei:abbr[tei:expan]"><xsl:apply-templates select="tei:expan"/></xsl:template>
 </xsl:stylesheet>

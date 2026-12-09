@@ -518,7 +518,7 @@
 <l n="247">Quae mellillam me vocare et suavium solitast suom.</l></sp>
                   
 <sp><speaker>Servvs</speaker>
-<l n="248">Ob istuc unum verbum <abbr>dignu's<expan> dignus es </expan> </abbr>, deciens qui furcam feras.</l></sp>
+<l n="248">Ob istuc unum verbum <expan> dignus es </expan>, deciens qui furcam feras.</l></sp>
                   
 <sp><speaker>Alcesimarchvs</speaker>
 <l n="249">Egomet laetor. sed quid auctor nunc mihi es?</l></sp>
@@ -593,10 +593,9 @@
 <l n="293">multos hastatos, post id multos velites,</l>
                      <lb ed="actscene" n="70"/>
 <l n="294">multos cum multis? haec tu pervorsario</l>
-<l n="295">mihi <abbr>fabulatu's<expan>
+<l n="295">mihi <expan>
                               fabulatus es
-                           </expan>
-                        </abbr>.</l></sp>
+                           </expan>.</l></sp>
                   
 <sp><speaker>Alcesimarchvs</speaker>
 <l n="295b">Dixin égo istaec, obsecro?</l></sp>
@@ -911,7 +910,7 @@
                   
 <sp><speaker>Melaenis</speaker>
 <lb ed="actscene" n="180"/>
-<l n="492">Eo <abbr>facetu's<expan> facetus es </expan> </abbr> quia tibi aliast sponsa locuples Lemnia.</l>
+<l n="492">Eo <expan> facetus es </expan> quia tibi aliast sponsa locuples Lemnia.</l>
 <l n="493">habeas. neque nos factione tanta quanta tu sumus</l>
 <l n="494">neque opes nostrae tam sunt validae quam tuae; verum tamen</l>
 <l n="495">hau metuo ne ius iurandum nostrum quisquam culpitet:</l>

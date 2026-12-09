@@ -50,6 +50,22 @@ FOOT = """<footer class="bt-footer"><div class="bt-container tx-container bt-foo
 </body></html>
 """
 
+LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-legend" style="margin-block-start:8px">
+<dt><span class="tx-a tx-a--supplied" data-reason="lost">abc</span></dt><dd>lost text, supplied by the editor</dd>
+<dt><span class="tx-a tx-a--supplied" data-reason="omitted">abc</span></dt><dd>omitted by the source, supplied</dd>
+<dt><span class="tx-a tx-a--surplus">abc</span></dt><dd>surplus in the source</dd>
+<dt><span class="tx-a tx-a--del">abc</span></dt><dd>deleted in the source</dd>
+<dt><span class="tx-a tx-a--add">abc</span></dt><dd>added by the scribe</dd>
+<dt><span class="tx-a tx-a--unclear">a\u0323b\u0323c\u0323</span></dt><dd>unclear letters</dd>
+<dt><span class="tx-a tx-a--gap">[.3]</span> <span class="tx-a tx-a--gap">[---]</span></dt><dd>lost characters: counted, or unknown</dd>
+<dt><span class="tx-a tx-a--gap">...</span></dt><dd>illegible characters</dd>
+<dt><span class="tx-a tx-a--expan">abc</span></dt><dd>expanded abbreviation</dd>
+<dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
+<dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
+<dt><span class="tx-nref">1</span></dt><dd>editorial note, in the margin</dd>
+<dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>
+</dl></details></section>"""
+
 def meta(path):
     t = etree.parse(str(path))
     ns = {"t": TEI[1:-1]}
@@ -123,6 +139,7 @@ def main():
             def ser(e): return etree.tostring(e, encoding="unicode", method="html")
             side = ('<section><h2>Find in the text</h2>%s</section><section><h2>Contents</h2>%s</section><section><h2>About this edition</h2>%s</section>'
                     % (ser(parts["tx-feat"]), ser(parts["tx-toc"]), ser(parts["tx-meta"])))
+            side = side.replace('<section><h2>Contents</h2>', LEGEND + '<section><h2>Contents</h2>', 1)
             page = page.replace('<aside class="tx-side" aria-label="Text information"></aside>', '<aside class="tx-side" aria-label="Text information">%s</aside>' % side)
             inner = '<div class="tx-doc">%s%s</div>' % (ser(parts["tx-text"]), ser(parts["tx-rail"]))
             # tx-doc must not break the grid: its children sit directly in .tx-reader

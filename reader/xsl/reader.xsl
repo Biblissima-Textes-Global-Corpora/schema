@@ -42,7 +42,7 @@
       </div>
       <div class="tx-rail" aria-label="Notes">
         <!-- what sits inside a note is shown inside that note, not as a side note of its own -->
-        <xsl:apply-templates select="text//(note | add | del | corr | reg | expan | abbr | supplied | gap | unclear | surplus | stage)[not(ancestor::note)]" mode="aside"/>
+        <xsl:apply-templates select="text//note[not(ancestor::note)]" mode="aside"/>
       </div>
     </div>
   </xsl:template>
@@ -98,8 +98,8 @@
         <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'speaker'"/>
           <xsl:with-param name="label" select="concat('Speeches (', count(distinct-values($t//speaker/normalize-space(.))), ' speakers)')"/><xsl:with-param name="n" select="$speakers"/></xsl:call-template>
       </xsl:if>
-      <xsl:if test="count($t//pb | $t//cb) gt 0">
-        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'pb'"/><xsl:with-param name="label" select="'Pages and columns'"/><xsl:with-param name="n" select="count($t//pb | $t//cb)"/></xsl:call-template>
+      <xsl:if test="count($t//pb[@n] | $t//cb[@n]) gt 0">
+        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'pb'"/><xsl:with-param name="label" select="'Pages and columns'"/><xsl:with-param name="n" select="count($t//pb[@n] | $t//cb[@n])"/></xsl:call-template>
       </xsl:if>
     </div>
     <xsl:if test="count($t//lb) gt 0">
@@ -195,7 +195,7 @@
   <xsl:template match="speaker"><span class="tx-speaker"><xsl:apply-templates/></span></xsl:template>
 
   <xsl:template match="stage">
-    <span class="tx-a tx-a--stage tx-stage" data-aside="{generate-id()}"><xsl:apply-templates/></span>
+    <span class="tx-a tx-a--stage tx-stage" title="stage direction"><xsl:apply-templates/></span>
   </xsl:template>
   <xsl:template match="castList | castItem"><div class="tx-cast"><xsl:apply-templates/></div></xsl:template>
 
@@ -203,6 +203,7 @@
   <xsl:template match="lb">
     <span class="tx-lb{if (@break = 'no') then ' tx-lb--cont' else ''}" data-n="{@n}"/>
   </xsl:template>
+  <xsl:template match="pb[not(@n)] | cb[not(@n)]"/>
   <xsl:template match="pb | cb">
     <span class="tx-pb tx-pb--{local-name()}" title="{local-name()}{if (@ed) then concat(' (', @ed, ')') else ''}">
       <xsl:value-of select="if (self::cb) then 'col.' else 'p.'"/><xsl:text> </xsl:text><xsl:value-of select="@n"/>
@@ -222,15 +223,25 @@
     <a class="tx-a tx-a--note tx-nref" href="#s-{generate-id()}" data-aside="{generate-id()}"><xsl:number level="any" count="note" from="body"/></a>
   </xsl:template>
 
+  <!-- Leiden conventions, drawn by the stylesheet: [lost]  ⟨omitted⟩  {surplus}  ⟦erased⟧  \added/  (expanded)  dotted letters = unclear -->
   <xsl:template match="corr | reg | expan | abbr | add | del | supplied | unclear | surplus">
-    <span class="tx-a tx-a--{local-name()}" data-aside="{generate-id()}"><xsl:call-template name="lang-attr"/><xsl:if test="@reason"><xsl:attribute name="data-reason" select="@reason"/></xsl:if><xsl:if test="@place"><xsl:attribute name="data-place" select="@place"/></xsl:if><xsl:apply-templates/></span>
+    <span class="tx-a tx-a--{local-name()}" title="{local-name()}{(@reason, @place)[1] ! concat(' (', ., ')')}">
+      <xsl:call-template name="lang-attr"/>
+      <xsl:if test="@reason"><xsl:attribute name="data-reason" select="@reason"/></xsl:if>
+      <xsl:if test="@place"><xsl:attribute name="data-place" select="@place"/></xsl:if>
+      <xsl:apply-templates/>
+    </span>
   </xsl:template>
+  <!-- unclear letters carry a dot below -->
+  <xsl:template match="unclear//text()"><xsl:value-of select="replace(., '(\p{L})', '$1&#x323;')"/></xsl:template>
 
   <xsl:template match="gap">
-    <span class="tx-a tx-a--gap" data-aside="{generate-id()}" data-reason="{@reason}">
+    <xsl:variable name="q" select="if (@quantity castable as xs:integer) then xs:integer(@quantity) else ()"/>
+    <span class="tx-a tx-a--gap" title="gap{@reason ! concat(' (', ., ')')}" data-reason="{@reason}">
       <xsl:choose>
-        <xsl:when test="@quantity castable as xs:integer and xs:integer(@quantity) le 12"><xsl:value-of select="string-join((1 to xs:integer(@quantity)) ! '·', '')"/></xsl:when>
-        <xsl:otherwise>…</xsl:otherwise>
+        <xsl:when test="@reason = 'illegible'"><xsl:value-of select="string-join((1 to min(($q, 1, 12))) ! '.', '')"/></xsl:when>
+        <xsl:when test="exists($q) and $q le 12"><xsl:value-of select="concat('[.', $q, ']')"/></xsl:when>
+        <xsl:otherwise>[---]</xsl:otherwise>
       </xsl:choose>
     </span>
   </xsl:template>
@@ -273,61 +284,4 @@
     </xsl:call-template>
   </xsl:template>
 
-  <xsl:template match="add" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="concat('Added', if (@place) then concat(' (', @place, ')') else '')"/>
-      <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="del | surplus" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="kind" select="'del'"/>
-      <xsl:with-param name="label" select="if (self::surplus) then 'Surplus in the source' else 'Deleted in the source'"/>
-      <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="corr" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="'Corrected by the editor'"/>
-      <xsl:with-param name="body"><span class="tx-aside__q"><xsl:apply-templates select="node()"/></span>
-        <xsl:if test="@resp or @cert"><span class="tx-aside__m"><xsl:value-of select="string-join((@resp ! concat('by ', .), @cert ! concat('certainty: ', .)), ' · ')"/></span></xsl:if></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="reg" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="'Spelling regularised'"/>
-      <xsl:with-param name="body"><span class="tx-aside__q"><xsl:apply-templates select="node()"/></span></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="expan | abbr" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="kind" select="'expan'"/>
-      <xsl:with-param name="label" select="if (self::expan) then 'Abbreviation expanded' else 'Abbreviation'"/>
-      <xsl:with-param name="body"><span class="tx-aside__q"><xsl:apply-templates select="node()"/></span></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="supplied" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="concat('Supplied by the editor', if (@reason) then concat(' (', @reason, ')') else '')"/>
-      <xsl:with-param name="body"><span class="tx-aside__q"><xsl:apply-templates select="node()"/></span></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="gap" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="concat('Gap', if (@reason) then concat(' (', @reason, ')') else '')"/>
-      <xsl:with-param name="body"><xsl:value-of select="string-join((@quantity ! concat(., ' ', (current()/@unit, 'units')[1]), @extent), ' · ')"/></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="unclear" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="concat('Unclear reading', if (@reason) then concat(' (', @reason, ')') else '')"/>
-      <xsl:with-param name="body"><span class="tx-aside__q"><xsl:apply-templates select="node()"/></span></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
-  <xsl:template match="stage" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="concat('Stage direction', if (@type) then concat(' (', @type, ')') else '')"/>
-      <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
-    </xsl:call-template>
-  </xsl:template>
 </xsl:stylesheet>

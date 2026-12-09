@@ -239,7 +239,7 @@
     <xsl:variable name="q" select="if (@quantity castable as xs:integer) then xs:integer(@quantity) else ()"/>
     <span class="tx-a tx-a--gap" title="gap{@reason ! concat(' (', ., ')')}" data-reason="{@reason}">
       <xsl:choose>
-        <xsl:when test="@reason = 'illegible'"><xsl:value-of select="string-join((1 to min(($q, 1, 12))) ! '.', '')"/></xsl:when>
+        <xsl:when test="@reason = 'illegible' and (empty($q) or $q le 3)"><xsl:value-of select="string-join((1 to (($q, 1)[1])) ! '.', '')"/></xsl:when>
         <xsl:when test="exists($q) and $q le 12"><xsl:value-of select="concat('[.', $q, ']')"/></xsl:when>
         <xsl:otherwise>[---]</xsl:otherwise>
       </xsl:choose>

@@ -138,16 +138,14 @@ def main():
             doc = etree.fromstring(body.encode("utf-8"), etree.HTMLParser(encoding="utf-8")).find(".//div[@class='tx-doc']")
             parts = {c.get("class").split()[0]: c for c in doc}
             def ser(e): return etree.tostring(e, encoding="unicode", method="html")
-            side = ('<section><h2>Find in the text</h2>%s</section><section><h2>Contents</h2>%s</section>'
-                    % (ser(parts["tx-feat"]), ser(parts["tx-toc"])))
+            side = ('<section><h2>Find in the text</h2>%s</section><section><h2>Contents</h2>%s</section><section><h2>About this edition</h2>%s</section>'
+                    % (ser(parts["tx-feat"]), ser(parts["tx-toc"]), ser(parts["tx-meta"])))
             side = side.replace('<section><h2>Contents</h2>', LEGEND + '<section><h2>Contents</h2>', 1)
             page = page.replace('<aside class="tx-side" aria-label="Text information"></aside>', '<aside class="tx-side" aria-label="Text information">%s</aside>' % side)
             inner = '<div class="tx-doc">%s%s</div>' % (ser(parts["tx-text"]), ser(parts["tx-rail"]))
             # tx-doc must not break the grid: its children sit directly in .tx-reader
             page = page.replace("@@DOC@@", inner.replace('<div class="tx-doc">', '<div class="tx-doc" style="display:contents">', 1))
-            lic = parts["tx-meta"].xpath("dd[preceding-sibling::dt[1]='Licence']")
-            licence = '<div class="bt-container tx-container bt-small bt-muted" style="margin-block-start:var(--bt-s5)">Licence: %s</div>' % (ser(lic[0]).replace("<dd>", "").replace("</dd>", "") if lic else "not stated")
-            (site / (s["id"] + ".html")).write_text(page + licence + FOOT, encoding="utf-8")
+            (site / (s["id"] + ".html")).write_text(page + FOOT, encoding="utf-8")
             cards.append('<a class="tx-card" href="%s.html"><div class="tx-card__tags">%s<span class="bt-tag">%s</span><span class="bt-tag">%s</span></div>'
                          '<h2 lang="%s">%s</h2><div class="tx-card__by">%s</div><div class="tx-card__focus">%s</div><div class="tx-chips">%s</div></a>'
                          % (s["id"], lang_tag(s["lang"]), GENRES.get(s["genre"], s["genre"]), html.escape(s["corpus"]), s["lang"],

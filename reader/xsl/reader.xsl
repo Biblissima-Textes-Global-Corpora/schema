@@ -272,15 +272,18 @@
     <xsl:param name="label"/>
     <xsl:param name="body" as="node()*"/>
     <aside id="s-{generate-id()}" class="tx-aside tx-aside--{$kind}" data-for="{generate-id()}" data-kind="{$kind}">
-      <div class="tx-aside__k"><xsl:value-of select="$label"/></div>
+      <xsl:if test="$label != ''"><div class="tx-aside__k"><xsl:value-of select="$label"/></div></xsl:if>
       <div class="tx-aside__b"><xsl:sequence select="$body"/></div>
     </aside>
   </xsl:template>
 
   <xsl:template match="note" mode="aside">
     <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label"><xsl:number level="any" count="note" from="body"/>. <xsl:value-of select="(@type[. != 'editorial'] ! concat(upper-case(substring(., 1, 1)), substring(., 2)), 'Editorial note')[1]"/></xsl:with-param>
-      <xsl:with-param name="body"><xsl:apply-templates select="node()"/></xsl:with-param>
+      <xsl:with-param name="label" select="''"/>
+      <xsl:with-param name="body">
+        <span class="tx-aside__n"><xsl:number level="any" count="note" from="body"/></span>
+        <xsl:apply-templates select="node()"/>
+      </xsl:with-param>
     </xsl:call-template>
   </xsl:template>
 

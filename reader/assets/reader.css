@@ -211,3 +211,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-legend dt { font-family: var(--bt-font-text); font-size: 1.15em; color: var(--bt-ink); white-space: nowrap; }
 .tx-legend dd { margin: 0; color: var(--bt-ink-soft); }
 .tx-side details > summary { cursor: pointer; font-size: var(--bt-fs-xs); text-transform: uppercase; letter-spacing: .06em; color: var(--bt-ink-faint); font-weight: 600; }
+
+/* a margin note has no header: only its number, to find the marker */
+.tx-aside__n { margin-inline-end: .5em; font-size: var(--bt-fs-xs); font-weight: 600; line-height: 1.7; color: var(--tx-note); }

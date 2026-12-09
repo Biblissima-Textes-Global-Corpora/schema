@@ -18,7 +18,7 @@ import adapt
 TEI = "{http://www.tei-c.org/ns/1.0}"
 LANGS = {"grc": ("Greek", "greek"), "lat": ("Latin", "latin"), "fro": ("Old French", "oldfr"), "spa": ("Spanish", "other")}
 GENRES = {"drama": "Drama", "poem": "Poetry", "prose": "Prose", "manuscript": "Manuscript", "fragments": "Fragments"}
-CHIPS = [("note", "notes"), ("person", "people"), ("place", "places"), ("speaker", "speakers"), ("corr", "corrections"), ("expan", "abbreviations"), ("supplied", "supplied"),
+CHIPS = [("note", "notes"), ("speaker", "speakers"), ("corr", "corrections"), ("expan", "abbreviations"), ("supplied", "supplied"),
          ("gap", "gaps"), ("add", "additions"), ("del", "deletions"), ("stage", "stage directions"), ("reg", "regularised")]
 
 HEAD = """<!DOCTYPE html>
@@ -63,9 +63,7 @@ LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-l
 <dt><span class="tx-a tx-a--expan">abc</span></dt><dd>expanded abbreviation</dd>
 <dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
 <dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
-<dt><span class="tx-name tx-name--person tx-name--noted">Martin</span></dt><dd>person (first mention: biography in the margin)</dd>
-<dt><span class="tx-name tx-name--place tx-name--noted">Tours</span></dt><dd>place (first mention: note in the margin)</dd>
-<dt><span class="tx-nref">1</span></dt><dd>editorial note, in the margin</dd>
+<dt><span class="tx-nref">1</span></dt><dd>note in the margin (editorial, or about a person or place)</dd>
 <dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>
 </dl></details></section>"""
 
@@ -77,7 +75,6 @@ def meta(path):
             "editor": " ".join(first("//t:titleStmt/t:editor")),
             "n": {k: len(t.xpath("//t:text//t:%s" % k, namespaces=ns)) for k in
                   ("note", "corr", "reg", "expan", "abbr", "supplied", "gap", "add", "del", "stage", "sp", "l", "lb")},
-            "names": {t: len(tree.xpath("//t:text//t:name[@type='%s']" % t, namespaces=ns)) for t in ("person", "place")},
             "speakers": len({" ".join(s.itertext()).strip() for s in t.xpath("//t:text//t:speaker", namespaces=ns)})}
 
 def lang_tag(code):
@@ -87,7 +84,7 @@ def lang_tag(code):
 def chips(m):
     out = []
     for k, label in CHIPS:
-        n = m["names"].get(k, 0) if k in ("person", "place") else m["speakers"] if k == "speaker" else m["n"].get("expan", 0) + m["n"].get("abbr", 0) if k == "expan" else m["n"].get(k, 0)
+        n = m["speakers"] if k == "speaker" else m["n"].get("expan", 0) + m["n"].get("abbr", 0) if k == "expan" else m["n"].get(k, 0)
         if n: out.append('<span class="tx-chip tx-chip--%s">%s %s</span>' % (k, format(n, ","), label))
     return "".join(out)
 

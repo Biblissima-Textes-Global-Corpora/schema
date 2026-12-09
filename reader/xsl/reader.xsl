@@ -89,38 +89,31 @@
       <f kind="del"      n="{count($t//del) + count($t//surplus)}"     label="Deletions"/>
       <f kind="stage"    n="{count($t//stage)}"                        label="Stage directions"/>
     </xsl:variable>
-    <div class="tx-feat" role="group" aria-label="Show annotations">
+    <div class="tx-feat" role="group" aria-label="Annotations in this text">
       <xsl:for-each select="$rows[xs:integer(@n) gt 0]">
-        <label class="tx-feat__item tx-feat__item--{@kind}">
-          <input type="checkbox" data-kind="{@kind}"/>
-          <span class="tx-sw"/><span class="tx-feat__l"><xsl:value-of select="@label"/></span>
-          <span class="tx-feat__n"><xsl:value-of select="format-number(xs:integer(@n), '#,##0')"/></span>
-        </label>
+        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="string(@kind)"/><xsl:with-param name="label" select="string(@label)"/><xsl:with-param name="n" select="xs:integer(@n)"/></xsl:call-template>
       </xsl:for-each>
-      <xsl:variable name="speakers" select="count(distinct-values($t//speaker/normalize-space(.)))"/>
+      <xsl:variable name="speakers" select="count($t//speaker)"/>
       <xsl:if test="$speakers gt 0">
-        <label class="tx-feat__item tx-feat__item--speaker">
-          <input type="checkbox" data-kind="speaker" checked="checked"/>
-          <span class="tx-sw"/><span class="tx-feat__l">Speakers</span>
-          <span class="tx-feat__n"><xsl:value-of select="$speakers"/></span>
-        </label>
-      </xsl:if>
-      <xsl:if test="count($t//lb) gt 0">
-        <label class="tx-feat__item tx-feat__item--lb">
-          <input type="checkbox" data-kind="lb">
-            <xsl:if test="$genre = 'manuscript'"><xsl:attribute name="checked">checked</xsl:attribute></xsl:if>
-          </input>
-          <span class="tx-sw"/><span class="tx-feat__l">Lines of the source</span>
-          <span class="tx-feat__n"><xsl:value-of select="format-number(count($t//lb), '#,##0')"/></span>
-        </label>
+        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'speaker'"/>
+          <xsl:with-param name="label" select="concat('Speeches (', count(distinct-values($t//speaker/normalize-space(.))), ' speakers)')"/><xsl:with-param name="n" select="$speakers"/></xsl:call-template>
       </xsl:if>
       <xsl:if test="count($t//pb | $t//cb) gt 0">
-        <label class="tx-feat__item tx-feat__item--pb">
-          <input type="checkbox" data-kind="pb" checked="checked"/>
-          <span class="tx-sw"/><span class="tx-feat__l">Pages and columns</span>
-          <span class="tx-feat__n"><xsl:value-of select="format-number(count($t//pb | $t//cb), '#,##0')"/></span>
-        </label>
+        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'pb'"/><xsl:with-param name="label" select="'Pages and columns'"/><xsl:with-param name="n" select="count($t//pb | $t//cb)"/></xsl:call-template>
       </xsl:if>
+    </div>
+    <xsl:if test="count($t//lb) gt 0">
+      <label class="tx-lbswitch"><input type="checkbox" id="tx-lb" data-lb="{if ($genre = 'manuscript') then 1 else 0}"/> Break lines as in the source (<xsl:value-of select="format-number(count($t//lb), '#,##0')"/>)</label>
+    </xsl:if>
+  </xsl:template>
+
+  <xsl:template name="feat-item">
+    <xsl:param name="kind"/><xsl:param name="label"/><xsl:param name="n"/>
+    <div class="tx-feat__item tx-feat__item--{$kind}" data-kind="{$kind}" data-n="{$n}">
+      <span class="tx-sw"/><span class="tx-feat__l"><xsl:value-of select="$label"/></span>
+      <span class="tx-feat__pos" aria-live="polite"><xsl:value-of select="format-number($n, '#,##0')"/></span>
+      <button type="button" class="tx-feat__go" data-go="-1" aria-label="Previous: {$label}" title="Previous">‹</button>
+      <button type="button" class="tx-feat__go" data-go="1" aria-label="Next: {$label}" title="Next">›</button>
     </div>
   </xsl:template>
 

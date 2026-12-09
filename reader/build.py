@@ -109,9 +109,7 @@ def main():
       <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="larger" aria-label="Larger text">A+</button>
       <span class="bt-toolbar__sep" style="width:1px;align-self:stretch;background:var(--bt-border)"></span>
       <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="lineno" aria-pressed="false">All line numbers</button>
-      <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="all">Show every annotation</button>
-      <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="none">Clean text</button>
-      <span class="bt-muted bt-small" style="margin-inline-start:auto">Point at or click an underlined word to see what was done to it.</span>
+      <span class="bt-muted bt-small" style="margin-inline-start:auto">Point at or click a marked word to see what was done to it · legend (left): ‹ › jump to the previous or next one.</span>
     </div>
     @@DOC@@
   </div>
@@ -123,7 +121,7 @@ def main():
             doc = etree.fromstring(body.encode("utf-8"), etree.HTMLParser(encoding="utf-8")).find(".//div[@class='tx-doc']")
             parts = {c.get("class").split()[0]: c for c in doc}
             def ser(e): return etree.tostring(e, encoding="unicode", method="html")
-            side = ('<section><h2>Show</h2>%s</section><section><h2>Contents</h2>%s</section><section><h2>About this edition</h2>%s</section>'
+            side = ('<section><h2>Find in the text</h2>%s</section><section><h2>Contents</h2>%s</section><section><h2>About this edition</h2>%s</section>'
                     % (ser(parts["tx-feat"]), ser(parts["tx-toc"]), ser(parts["tx-meta"])))
             page = page.replace('<aside class="tx-side" aria-label="Text information"></aside>', '<aside class="tx-side" aria-label="Text information">%s</aside>' % side)
             inner = '<div class="tx-doc">%s%s</div>' % (ser(parts["tx-text"]), ser(parts["tx-rail"]))
@@ -140,7 +138,7 @@ def main():
   <div class="bt-titlebar"><div><h1 class="tx-title">Reading samples</h1>
   <p class="tx-intro">%d texts from the Biblissima Textes repositories, each converted to the Biblissima TEI profile by its adapter and
   displayed by one XSL (<code>reader/xsl/reader.xsl</code>) and one stylesheet (<code>reader/assets/reader.css</code>).
-  Tick the boxes beside a text to see its corrections, abbreviations, supplied letters, gaps, speakers and stage directions in the margin.</p></div></div>
+  Corrections, regularisations, abbreviations, supplied letters, gaps, speakers and stage directions are marked in the text and explained in the margin; the legend on the left jumps from one occurrence to the next.</p></div></div>
   <div class="tx-grid" style="margin-block-start:var(--bt-s5)">%s</div>
 </main>
 """ % (len(cards), "".join(cards))

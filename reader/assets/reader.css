@@ -47,9 +47,12 @@
 
 /* ------------------------------------------------------------------ feature toggles */
 .tx-feat { display: grid; gap: 2px; }
-.tx-feat__item { display: grid; grid-template-columns: auto 14px 1fr auto; gap: 8px; align-items: center; padding: 3px 4px; border-radius: 3px; cursor: pointer; }
-.tx-feat__item:hover { background: var(--bt-bg-sunken); }
-.tx-feat__n { font-variant-numeric: tabular-nums; color: var(--bt-ink-faint); font-size: var(--bt-fs-xs); }
+.tx-feat__item { display: grid; grid-template-columns: 14px 1fr auto auto auto; gap: 6px; align-items: center; padding: 2px 2px 2px 4px; border-radius: 3px; }
+.tx-feat__item:hover, .tx-feat__item.is-on { background: var(--bt-bg-sunken); }
+.tx-feat__pos { font-variant-numeric: tabular-nums; color: var(--bt-ink-faint); font-size: var(--bt-fs-xs); min-width: 4.5em; text-align: end; }
+.tx-feat__go { inline-size: 24px; block-size: 24px; line-height: 1; font-size: 1.1rem; border: 1px solid var(--bt-border); background: var(--bt-surface); color: var(--bt-ink-soft); border-radius: 3px; cursor: pointer; padding: 0; }
+.tx-feat__go:hover { border-color: var(--k, var(--bt-blue)); color: var(--k, var(--bt-blue)); }
+.tx-lbswitch { display: flex; gap: 8px; align-items: center; margin-block-start: var(--bt-s3); font-size: var(--bt-fs-xs); color: var(--bt-ink-soft); cursor: pointer; }
 .tx-sw { inline-size: 12px; block-size: 12px; border-radius: 2px; background: var(--k, var(--bt-border-strong)); }
 .tx-feat__item--note { --k: var(--tx-note); } .tx-feat__item--corr { --k: var(--tx-corr); } .tx-feat__item--reg { --k: var(--tx-reg); }
 .tx-feat__item--expan { --k: var(--tx-expan); } .tx-feat__item--supplied { --k: var(--tx-supplied); } .tx-feat__item--gap { --k: var(--tx-gap); }
@@ -133,13 +136,11 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-a--add[data-place^="above"]::before, .tx-a--add[data-place^="sup"]::before { content: '`'; } .tx-a--add[data-place^="above"]::after, .tx-a--add[data-place^="sup"]::after { content: '´'; }
 
 /* what is only visible once its checkbox is ticked */
-.show-corr .tx-a--corr, .show-reg .tx-a--reg, .show-expan .tx-a--expan, .show-expan .tx-a--abbr, .show-supplied .tx-a--supplied, .show-unclear .tx-a--unclear, .show-gap .tx-a--gap {
-  background: var(--bg); box-shadow: 0 -.12em 0 var(--k) inset; }
-.show-corr .tx-a--corr { box-shadow: 0 -.12em 0 var(--tx-corr) inset; }
-.show-expan .tx-a--expan::after { content: '…'; color: var(--tx-expan); font-size: .7em; vertical-align: super; }
-.show-del .tx-a--del, .show-del .tx-a--surplus { background: var(--tx-del-bg); }
-.show-add .tx-a--add { background: var(--tx-add-bg); }
-.no-stage .tx-stage { display: none; }
+.tx-a--corr, .tx-a--reg, .tx-a--expan, .tx-a--abbr, .tx-a--supplied, .tx-a--unclear, .tx-a--gap {
+  box-shadow: 0 -.12em 0 var(--k) inset; }
+.tx-a--corr { box-shadow: 0 -.12em 0 var(--tx-corr) inset; }
+.tx-a--del, .tx-a--surplus { background: var(--tx-del-bg); }
+.tx-a--add { background: var(--tx-add-bg); }
 
 /* ------------------------------------------------------------------ margin notes */
 .tx-rail { position: relative; font-family: var(--bt-font-ui); font-size: var(--bt-fs-sm); min-height: 100%; }
@@ -201,3 +202,10 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 /* long role labels in the header must not widen the label column */
 .tx-side .bt-meta { grid-template-columns: 6.5em minmax(0, 1fr); }
 .tx-side .bt-meta dt { overflow-wrap: anywhere; hyphens: auto; }
+
+/* the word reached with the legend buttons */
+.tx-hit { outline: 2px solid var(--bt-focus); outline-offset: 2px; border-radius: 2px; animation: tx-flash 1.4s ease-out; }
+@keyframes tx-flash { from { background: var(--bt-hit-active); } to { background: transparent; } }
+
+/* an annotation with no text (a word removed by the editor) still needs something to point at */
+.tx-a:empty:not(.tx-a--gap)::before { content: '∅'; color: var(--k); font-family: var(--bt-font-ui); font-size: .7em; padding-inline: .2em; }

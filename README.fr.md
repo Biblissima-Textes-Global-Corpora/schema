@@ -49,8 +49,8 @@ Vérifier un corpus de bout en bout (adaptateur, RNG, Schematron, équivalence H
 (`reader/xsl/reader.xsl`), une feuille de style (`reader/assets/reader.css`) et un petit script. 16 exemples tirés des
 dépôts (théâtre, vers et prose grecs et latins, textes en français médiéval et ibériques, transcriptions de manuscrits,
 fragments) sont listés dans `reader/samples.json` ; leur TEI adapté est dans `reader/samples/`. Corrections, régularisations,
-abréviations, texte restitué, lacunes, ajouts, suppressions, didascalies et notes sont soulignés dans le texte et expliqués
-dans une colonne marginale ; locuteurs, pages et lignes de la source s'activent à la demande.
+abréviations, texte restitué, lacunes, ajouts, suppressions, didascalies et notes sont marqués dans le texte et expliqués
+dans une colonne marginale ; une légende permet de passer d'une occurrence à la suivante (‹ ›).
 
     make reader          # construit reader/site (ouvrir reader/site/index.html, ou `make serve-reader`)
     make reader ADAPT=--adapt   # relance d'abord les adaptateurs depuis corpora/

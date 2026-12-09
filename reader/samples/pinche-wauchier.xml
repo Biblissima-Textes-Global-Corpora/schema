@@ -9,8 +9,8 @@
           <pb n="127" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f263"/>
           <cb n="b"/>
           <p><hi rend="rubricated">Ci <lb/><expan>con</expan>mence la <reg>v</reg>ie de mon signeur
-              se<expan>in</expan>t <reg>B</reg>rice.</hi> <lb/><hi rend="initial">Q</hi><reg>u</reg>ant <name type="person" xml:id="brice">seinz <lb/><reg>B</reg>rices</name><note type="person" target="#brice">Brice (377 – 444) Saint Brice de Tours, ordonné évêque de Tours en 397, successeur de saint Martin.</note>
-            estoit <lb/><reg>j</reg>o<reg>v</reg>enceaus<reg>, </reg><lb/>il guaitoit <lb/>mout <name type="person" xml:id="martin">seint <lb/><reg>M</reg>artin</name><note type="person" target="#martin">Martin (316 – 397-11-08) Saint Martin de Tours, né en Hongrie dans la colonie romaine de Sabaria en 316 et mort à Candes en France le 8 novembre 397.</note><reg>, </reg>por <lb/>ce
+              se<expan>in</expan>t <reg>B</reg>rice.</hi> <lb/><hi rend="initial">Q</hi><reg>u</reg>ant <name type="person" xml:id="brice">seinz <lb/><reg>B</reg>rices</name><note type="person" target="#brice">(377 – 444) Saint Brice de Tours, ordonné évêque de Tours en 397, successeur de saint Martin.</note>
+            estoit <lb/><reg>j</reg>o<reg>v</reg>enceaus<reg>, </reg><lb/>il guaitoit <lb/>mout <name type="person" xml:id="martin">seint <lb/><reg>M</reg>artin</name><note type="person" target="#martin">(316 – 397-11-08) Saint Martin de Tours, né en Hongrie dans la colonie romaine de Sabaria en 316 et mort à Candes en France le 8 novembre 397.</note><reg>, </reg>por <lb/>ce
               q'il le <reg>v</reg>e<lb/>oit <reg>v</reg>iel ho<lb/>me
               <expan>et </expan>de gr<expan>an</expan>t <lb/>abstinence. <lb/><expan>et </expan>de seinte
             <reg>v</reg>ie<reg>, </reg><expan>et </expan>li <reg>j</reg>o<reg>v</reg>enceaus a<reg>v</reg>oit
@@ -107,7 +107,7 @@
           <p><quote type="direct"> <hi rend="initial">E</hi><reg>n</reg>fes, <reg>j</reg>e te con<reg>j</reg>ur par nostre <reg>S</reg>ig<lb/>nor <name type="person" xml:id="jesus"><reg>J</reg>esu <reg>C</reg>rist</name> le fil <reg>D</reg>eu qi est puis<lb/>sanz seur
               tote creature. qe tu dies <lb/>de<reg>v</reg>ant
               toz ceus qi ci sont assamblez aperte<lb/>ment <expan>et </expan>sanz atar<reg>j</reg>ance
-              se <reg>j</reg>e t'engendrai.</quote><note type="person" target="#jesus">Jesu Crist (1 – 30) Jésus-Christ, messie. Les chrétiens le reconnaissent comme le fils unique de Dieu.</note> <lb/>Tuit cil qi la estoient
+              se <reg>j</reg>e t'engendrai.</quote><note type="person" target="#jesus">(1 – 30) Jésus-Christ, messie. Les chrétiens le reconnaissent comme le fils unique de Dieu.</note> <lb/>Tuit cil qi la estoient
             se teurent. <reg>e</reg>t li enfes<note type="editorial">Le texte latin spécifie que l'enfant n'a que trente jours.</note> <lb/>respondi par la <reg>v</reg>olent<reg>é</reg> nostre <reg>S</reg>ignor
               a <name type="person">se<expan>in</expan>t <lb/><reg>B</reg>rice</name> 
                 <expan>et </expan>si dist<reg> : </reg><quote type="direct">Tu n'ies mie mon pere.</quote> Dont <lb/><expan>con</expan>men<reg>ç</reg>a toz li
@@ -143,9 +143,9 @@
             <hi rend="initial">E</hi><reg>i</reg>nsint fu aemplie la parole <name type="person">seint <lb/><reg>M</reg>artin</name>: qi li dist q'il a<reg>v</reg>eroit
             <expan>mout</expan> <lb/>de paines <expan>et </expan>de ad<reg>v</reg>ersitez en l'e<reg>v</reg>es<lb/>chi<reg>é</reg> <expan>et </expan>en la
             signorie. Qant <name type="person">seinz <reg>B</reg>rices</name> fu <lb/>
-            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tors Tours, ville du centre de la France.</note>. <expan>et </expan><corr>chaciez</corr>, li citoi<expan>en</expan> <lb/>firent
-            arce<reg>v</reg>esqe de <name type="person" xml:id="justien"><reg>J</reg>ustinien</name><note type="person" target="#justien">Justien Évêque de Tours, successeur de saint Brice suite à son exil.</note>. <expan>et </expan><name type="person">seinz
-              <reg>B</reg>rice</name>s <lb/>s'en ala a <name type="place" xml:id="rome"><reg>R</reg>ome</name><note type="place" target="#rome">Rome Ville italienne, capitale de l'empire romain d'occident.</note> a l'apostole<reg>, </reg>si li conta tout <lb/>em plorant coment
+            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tours, ville du centre de la France.</note>. <expan>et </expan><corr>chaciez</corr>, li citoi<expan>en</expan> <lb/>firent
+            arce<reg>v</reg>esqe de <name type="person" xml:id="justien"><reg>J</reg>ustinien</name><note type="person" target="#justien">Évêque de Tours, successeur de saint Brice suite à son exil.</note>. <expan>et </expan><name type="person">seinz
+              <reg>B</reg>rice</name>s <lb/>s'en ala a <name type="place" xml:id="rome"><reg>R</reg>ome</name><note type="place" target="#rome">Ville italienne, capitale de l'empire romain d'occident.</note> a l'apostole<reg>, </reg>si li conta tout <lb/>em plorant coment
               l'oe<reg>v</reg>re de lui estoit a<lb/>lee. <expan>et </expan>si li dist qe ce estoit a bon
             droit q'il a<reg>v</reg>oit <lb/>cest tra<reg>v</reg>ail <expan>et </expan>ceste
             peine<reg>, </reg>car il a<reg>v</reg>oit molt <lb/>
@@ -161,7 +161,7 @@
               a <lb/><name type="person"><reg>J</reg>ustien</name> lor arce<reg>v</reg>esqe. <expan>et </expan>si li distrent q'il s'en <lb/>alast apr<reg>é</reg>s <name type="person">seint
               <reg>B</reg>rice</name> a <name type="place"><reg>R</reg>ome</name><reg>, </reg>si fust
             encon<lb/>tre lui del tout<reg>, </reg>si com por lui me<reg>ï</reg>smes. <expan>et </expan>s'il <lb/>ce ne fesoit<reg>, </reg>bien se<reg>ü</reg>st q'il le desposeroient. <lb/>Dont issi <name type="person"><reg>J</reg>ustiens</name> de la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name>. <expan>et </expan>ala tant <lb/>q'il <reg>v</reg>int
-              a <name type="place" xml:id="vercelles"><reg>V</reg>erziaus</name><note type="place" target="#vercelles">Verziaus Vercelles, ville de la Gaule Transpadane, située près du lac de Côme.</note> en <name type="place" xml:id="lombardie"><reg>L</reg>ombardie</name><note type="place" target="#lombardie">Lombardie Région du Nord de l'Italie</note>: <expan>et </expan>la acou<lb/>cha il malades<reg>, </reg>si morut par
+              a <name type="place" xml:id="vercelles"><reg>V</reg>erziaus</name><note type="place" target="#vercelles">Vercelles, ville de la Gaule Transpadane, située près du lac de Côme.</note> en <name type="place" xml:id="lombardie"><reg>L</reg>ombardie</name><note type="place" target="#lombardie">Région du Nord de l'Italie</note>: <expan>et </expan>la acou<lb/>cha il malades<reg>, </reg>si morut par
             la <reg>v</reg>olentet <lb/>nostre <reg>S</reg>ignor. <lb/>
           </p>
         </div>
@@ -171,11 +171,11 @@
           <p>
             <hi rend="initial">Q</hi><reg>u</reg>ant cil de <name type="place"><reg>T</reg>ors</name> sorent
             la no<reg>v</reg>ele <lb/>de <name type="person"><reg>J</reg>ustien</name> qi mors estoit<reg>, </reg>il ne <lb/>deguerpirent mie lor
-            grant <lb/>felonie<reg>, </reg>einz remistrent <name type="person" xml:id="armense"><reg>A</reg>rmense</name><note type="person" target="#armense">Armense Évêque de Tours, successeur de Justinien et de saint Brice.</note> en la <lb/>chaere <expan>et </expan>en la signorie. Et
+            grant <lb/>felonie<reg>, </reg>einz remistrent <name type="person" xml:id="armense"><reg>A</reg>rmense</name><note type="person" target="#armense">Évêque de Tours, successeur de Justinien et de saint Brice.</note> en la <lb/>chaere <expan>et </expan>en la signorie. Et
               <name type="person">seinz <reg>B</reg>rices</name> qi <lb/>en <name type="place"><reg>R</reg>ome</name> estoit chantoit messe en la cit<reg>é</reg>. <lb/><expan>et </expan>ploroit por les mesfez
               q'il a<reg>v</reg>oit fez en<reg>v</reg>ers <lb/><name type="person">seint <reg>M</reg>artin</name>. Qant <reg>v</reg>int
             au septieme an<reg>, </reg><lb/>il s'en repaira par la
-            <reg>v</reg>olent<reg>é</reg> de l'apostoile <expan>et </expan><lb/>par s'auctorit<reg>é</reg> a la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name> <expan>et </expan>ala tant q'il <lb/><reg>v</reg>int au chastel de <name type="place" xml:id="lodun"><reg>L</reg>odun</name><note type="place" target="#lodun">Lodun Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle ville de Montlouis-sur-Loire.</note><reg>, </reg>se s'i herberga une <lb/>nuit<reg>. </reg><reg>Et </reg>adonc estoit
+            <reg>v</reg>olent<reg>é</reg> de l'apostoile <expan>et </expan><lb/>par s'auctorit<reg>é</reg> a la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name> <expan>et </expan>ala tant q'il <lb/><reg>v</reg>int au chastel de <name type="place" xml:id="lodun"><reg>L</reg>odun</name><note type="place" target="#lodun">Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle ville de Montlouis-sur-Loire.</note><reg>, </reg>se s'i herberga une <lb/>nuit<reg>. </reg><reg>Et </reg>adonc estoit
               <name type="person"><reg>A</reg>rmenses</name> molt mala<lb/>des de molt crueles fie<reg>v</reg>res<reg>, </reg>si q'il rendi l'ame <lb/>a mienuit. Et meintenant
               q'il fu morz,
             le <lb/>sot <name type="person">seinz <reg>B</reg>rices</name> par
@@ -199,7 +199,7 @@
               <reg>B</reg>rices</name> .<seg type="number">vii</seg>. <lb/>anz mout preudom
             <expan>et </expan>de mout <lb/>seinte <reg>v</reg>ie. Et qant il morut, si <lb/>a<reg>v</reg>oit il est<reg>é</reg> .<seg type="number">xlvii</seg>. anz arce<reg>v</reg>esqes, encore <lb/>e<reg>ü</reg>st il ci dedenz e<reg>ü</reg>es les
             persecutions <expan>et </expan>les <lb/>peines qe <reg>j</reg>e <reg>v</reg>os ai contees
-              <expan>et </expan>dites<reg>. </reg>Apri<reg>é</reg>s <lb/><cb n="b"/><name type="person"><reg>s</reg>eins <reg>B</reg>rices</name>, fu arce<reg>v</reg>esqe<reg>s</reg> de <name type="place"><reg>T</reg>ors</name>: <name type="person" xml:id="eustache">seinz <lb/><reg>E</reg>ustochies</name><note type="person" target="#eustache">Eustochies Évêque de Tours, successeur de Brice.</note> qi mout fu preudom
+              <expan>et </expan>dites<reg>. </reg>Apri<reg>é</reg>s <lb/><cb n="b"/><name type="person"><reg>s</reg>eins <reg>B</reg>rices</name>, fu arce<reg>v</reg>esqe<reg>s</reg> de <name type="place"><reg>T</reg>ors</name>: <name type="person" xml:id="eustache">seinz <lb/><reg>E</reg>ustochies</name><note type="person" target="#eustache">Évêque de Tours, successeur de Brice.</note> qi mout fu preudom
               <expan>et </expan>de grant <lb/>seinte<reg>é</reg>: <expan>et </expan>maintint l'arce<reg>v</reg>esqi<reg>é</reg> <expan>et </expan>la seg<lb/>norie <expan>et </expan>son
             pueple bien <expan>et </expan>honestement
               a <lb/>la lo<reg>y</reg> <expan>et </expan>a l'onor nostre <reg>S</reg>ignor <name type="person"><reg>J</reg>esu <reg>C</reg>rist</name>: <lb/>de la qui gloire nos puissons tuit

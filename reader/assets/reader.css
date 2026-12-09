@@ -124,7 +124,7 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-a--del, .tx-a--surplus { --k: var(--tx-del); --bg: var(--tx-del-bg); } .tx-a--stage { --k: var(--tx-stage); --bg: var(--tx-stage-bg); }
 
 /* Leiden conventions */
-.tx-nref { display: inline-block; vertical-align: super; font-size: .6em; font-weight: 600; line-height: 1; padding: .15em .4em; margin-inline: .15em; border-radius: 99px; background: var(--tx-note-bg); color: var(--tx-note); text-decoration: none; }
+.tx-nref { text-indent: 0; display: inline-block; vertical-align: super; font-size: .6em; font-weight: 600; line-height: 1; padding: .15em .4em; margin-inline: .15em; border-radius: 99px; background: var(--tx-note-bg); color: var(--tx-note); text-decoration: none; }
 .tx-a--gap { color: var(--tx-gap); }
 .tx-a--supplied::before { content: '⟨'; } .tx-a--supplied::after { content: '⟩'; }
 .tx-a--supplied[data-reason="lost"]::before, .tx-a--supplied[data-reason="undefined"]::before { content: '['; }

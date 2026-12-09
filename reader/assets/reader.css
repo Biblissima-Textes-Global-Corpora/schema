@@ -218,3 +218,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 
 /* a verse line has a hanging indent; boxes drawn inside it (pills, markers) must not inherit it */
 .tx-l__t * { text-indent: 0; }
+
+/* a correction that removes something (empty corr) leaves a caret, so it can be found */
+.tx-a--corr:empty::before { content: '\2038'; font-style: normal; color: var(--tx-corr, currentColor); }

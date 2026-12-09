@@ -137,7 +137,7 @@
       <xsl:when test="head[1][normalize-space(.)]"><xsl:value-of select="normalize-space(string-join(head[1]//text()[not(ancestor::note)], ''))"/></xsl:when>
       <xsl:otherwise>
         <xsl:value-of select="string-join((@subtype, @type, @n)[. != '' and not(. = ('textpart', 'edition'))][1 to 1], '')"/>
-        <xsl:if test="@n"><xsl:text> </xsl:text><xsl:value-of select="@n"/></xsl:if>
+        <xsl:if test="@n[not(. = ('text', 'body', 'main'))]"><xsl:text> </xsl:text><xsl:value-of select="@n"/></xsl:if>
       </xsl:otherwise>
     </xsl:choose>
   </xsl:template>
@@ -150,7 +150,7 @@
   <xsl:template match="div">
     <section id="d-{generate-id(.)}" class="tx-div tx-div--{(@subtype, @type, 'x')[1]}">
       <xsl:call-template name="lang-attr"/>
-      <xsl:if test="not(head) and (@n or @subtype) and not(@subtype = ('edition'))">
+      <xsl:if test="not(head) and (@n[not(. = ('text', 'body', 'main'))] or @subtype) and not(@subtype = ('edition'))">
         <h3 class="tx-ref"><xsl:call-template name="div-label"/></h3>
       </xsl:if>
       <xsl:apply-templates/>

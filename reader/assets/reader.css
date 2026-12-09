@@ -214,3 +214,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 
 /* a margin note has no header: only its number, to find the marker */
 .tx-aside__n { margin-inline-end: .5em; font-size: var(--bt-fs-xs); font-weight: 600; line-height: 1.7; color: var(--tx-note); }
+
+/* a verse line has a hanging indent; boxes drawn inside it (pills, markers) must not inherit it */
+.tx-l__t * { text-indent: 0; }

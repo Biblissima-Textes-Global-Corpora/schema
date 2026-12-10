@@ -1,0 +1,1200 @@
+<?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader><fileDesc><titleStmt><title>De fide et lege naturae</title><author>Severianus Gabalensis</author><editor>Annette von Stockhausen Editor Berlin-Brandenburgische Akademie der Wissenschaften</editor><respStmt><resp key="edition">Edited by</resp><name type="person">Annette von Stockhausen Editor Berlin-Brandenburgische Akademie der Wissenschaften</name></respStmt></titleStmt><publicationStmt><publisher>Berlin-Brandenburgische Akademie der Wissenschaften</publisher><idno type="other">pta0001.pta001</idno><availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution ShareAlike 4.0 International License</licence></availability></publicationStmt><sourceDesc><bibl><title>Conspectus codicum Consensus codicum Pa (Be Ox At) Pb Va Ha (a) Pa Parisinus gr. 759, s. X, f. 328v-334r (hat den Anfang bis zum Blattausfall schon auf f. 67v, nachträglich durchgestrichen) Be Berolinensis Phillipps 1438 (34), s. XVII, f. 27r–31v (Abschrift nach Blattverlust) Ox Bodleianus Auct. E. 3.12, s. XVII, p. 447–457 At Atheniensis Metochion tou Panagiou Taphou 659, s. XVII, (Abschrift vor Blattverlust) Pb Parisinus gr. 748, s. XI, f. 61v–69v Pm Patmensis 185, s. XI, (große Nähe zu Pb) Va Vaticanus gr. 1630, s. XI, f. 28v–36r Ha Hauniensis E don. var. 12 folio, s. XIV (1.H.), f. 14r–21v Tu Turin B. V. 17 (Pasini 290), s. XVI, f. 13v–17v Consensus codicum Pt Pc Pd Ab Ma My (b) Pt Patmensis 165, s. X, f. 329v–339v Pc Parisinus gr.764, s. X, f. 187r–197v Pd Parisinus gr. 730, s. XI, f. 245v–253r (Nahe verwandt sind auf jeden Fall Atheniensis 253, Athous Panteleimon C 5, s. XI-XII, und - mit Abstand - Marcianus Z 569.) Ab Atheniensis 253, vor/um 1054, f. 226v-232v Ap Athous Panteleeimon suppl. C 5, s. XI-XII, f. 237r–246r Mz Marcianus Z. 569, s. X med., f. 14r–21r (eine Abschrift scheint Atheniensis 456, s. XVI, zu sein) Ae Atheniensis 456, s. XVI, Ma Monacensis gr. 377, s. XI, f. 267r–271r My Mytilensis 42, s. X-XI, f. 23v–33r, Vl Thessaloniki, Vlatadon 5, s. XV, f. 349r–357v Ka Athous Karakallou 63, s. XV, p. 530–541 (verwandt mit Vl) Mo Mosquensis 109 (Vlad. 171), s. XI-XII, f. 200r-208v Zusammengehörige Gruppe (gekürzter Text) (b1 ) Mf Marcianus gr. II 59, a. 1579, f. 256r–259v Vo Vaticanus Ottobonianus gr. 101, s. XVII, f. 352r–356r Ho Oxoniensis Holkham 42, s. XVI, f. 340v–345r Av Athous Vatopedi 318, s. XVII, f. 287r–292r Noch nicht zugeordnet (= keine eigene Kollation oder Kollation von Uthemann) Ms Mosquensis 110 (Vlad. 160), s. XII, Sp Sankt-Peterburg, Rossijskaja Nacional'naja biblioteka (RNB), Ф. 728. Библиотека Новгородского Софийского собора 79, s. XVI, Parallelüberlieferung Andreas-Katene (zu Apg) Cat Katene zu Apg 10,4 (Cat1) Katene zu Apg 15,25 (Cat2) Conspectus codicum CatJ Hierosolymitanus Staur. 25, , CatO Oxoniensis New College 58, , CatC Parisinus Coisl. 25, , CatP Parisinus gr. 221, , CatV Vaticanus Barberinus gr. 582, , Konjektoren Frühere Editionen Τοῦ ἐν ἁγίοις πατρὸς ἡμῶν Ἰωάννου τοῦ Χρυσοστόμου τῶν εὑρισκομένων τόμος ἕκτος Savile Henry Eton 837-843 1612 Savile hat den Parisinus gr. 759 (via den selbst angefertigten Codex descriptus Oxoniensis Auct. E 3.12) und den Monacensis gr. 377 (im Ox. sind in margine variae lectiones notiert) verwendet. Sancti Patris nostri Ioannis Chrysostomi Arch. Constantinopolitani De diversis utriusque Testamenti locis Sermones LXXIII. Tomus Sextus Fronto Ducaeus Paris 177–188 1624 Τοῦ ἐν ἁγίοις πατρὸς ἡμῶν Ἰωάννου τοῦ Χρυσοστόμου τὰ εὑρισκόμενα πάντα. Sancti Patris nostri Ioannis Chrysostomi Arch. Constantinopolitani Opera Omnia Tomus Primus Bernard de Montfaucon Paris 825–831 1718 Nachdruck der Edition Montfaucons Patrologia graeca 48 Migne Jean-Paul Paris 1081-1088 1862</title></bibl></sourceDesc></fileDesc><encodingDesc><refsDecl n="default"><citeStructure unit="section" match="/TEI/text/body/div[@type='edition']/div" use="@n"/></refsDecl><editorialDecl><p>Variants: Pa = Parisinus gr. 759 , s. X , f. 328v-334r (hat den Anfang bis zum Blattausfall schon auf f. 67v, nachträglich durchgestrichen) ; Be = Berolinensis Phillipps 1438 (34) , s. XVII , f. 27r–31v (Abschrift nach Blattverlust) ; Ox = Bodleianus Auct. E. 3.12 , s. XVII , p. 447–457 ; At = Atheniensis Metochion tou Panagiou Taphou 659 , s. XVII , (Abschrift vor Blattverlust) ; Pb = Parisinus gr. 748 , s. XI , f. 61v–69v ; Pm = Patmensis 185 , s. XI , (große Nähe zu Pb) ; Va = Vaticanus gr. 1630 , s. XI , f. 28v–36r ; Ha = Hauniensis E don. var. 12 folio , s. XIV (1.H.) , f. 14r–21v ; Tu = Turin B. V. 17 (Pasini 290) , s. XVI , f. 13v–17v ; Pt = Patmensis 165 , s. X , f. 329v–339v ; Pc = Parisinus gr.764 , s. X , f. 187r–197v ; Pd = Parisinus gr. 730 , s. XI , f. 245v–253r (Nahe verwandt sind auf jeden Fall Atheniensis 253, Athous Panteleimon C 5, s. XI-XII, und - mit Abstand - Marcianus Z 569.) ; Ab = Atheniensis 253 , vor/um 1054 , f. 226v-232v ; Ap = Athous Panteleeimon suppl. C 5 , s. XI-XII , f. 237r–246r ; Mz = Marcianus Z. 569 , s. X med. , f. 14r–21r (eine Abschrift scheint Atheniensis 456, s. XVI, zu sein) ; Ae = Atheniensis 456 , s. XVI , ; Ma = Monacensis gr. 377 , s. XI , f. 267r–271r ; My = Mytilensis 42 , s. X-XI , f. 23v–33r, ; Vl = Thessaloniki, Vlatadon 5 , s. XV , f. 349r–357v ; Ka = Athous Karakallou 63 , s. XV , p. 530–541 (verwandt mit Vl) ; Mo = Mosquensis 109 (Vlad. 171) , s. XI-XII , f. 200r-208v ; Mf = Marcianus gr. II 59 , a. 1579 , f. 256r–259v ; Vo = Vaticanus Ottobonianus gr. 101 , s. XVII , f. 352r–356r ; Ho = Oxoniensis Holkham 42 , s. XVI , f. 340v–345r ; Av = Athous Vatopedi 318 , s. XVII , f. 287r–292r ; Ms = Mosquensis 110 (Vlad. 160) , s. XII , ; Sp = Sankt-Peterburg, Rossijskaja Nacional'naja biblioteka (RNB), Ф. 728. Библиотека Новгородского Софийского собора 79 , s. XVI , ; Cat1 = Katene zu Apg 10,4 (Cat 1 ) ; Cat2 = Katene zu Apg 15,25 (Cat 2 ) ; CatJ = Hierosolymitanus Staur. 25 , , ; CatO = Oxoniensis New College 58 , , ; CatC = Parisinus Coisl. 25 , , ; CatP = Parisinus gr. 221 , , ; CatV = Vaticanus Barberinus gr. 582 , ,.</p></editorialDecl></encodingDesc><profileDesc><langUsage><language ident="grc">grc</language></langUsage></profileDesc><revisionDesc><change when="2023-05-22" who="#AvS">Updated file to comply with version 3.0 of TEI-PTA-Schema</change><change when="2018-02-19" who="#AvS">Preliminary critical edition</change><change when="2017-02-19" who="#AvS">Test</change></revisionDesc></teiHeader>
+   <text>
+      <body>
+         <div type="edition" xml:lang="grc">
+            <head>
+               <title>
+                  
+                  <pb n="329v"/>
+                  
+               </title><note type="apparatus">Pt Pc Pa Be Pb Pd Ma My Ha Va starts (1)</note><note type="apparatus">add.] Τοῦ αὐτοῦ ὁμιλία εἰς τὸν περὶ φύσεως νόμον Pt Pb Pc Pd My Va Ab Pa Be Ma Ha</note>
+            </head>
+            <div type="textpart" subtype="section" n="1">
+               <p>
+                  <quote>Πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος<ref/>
+                  </quote>
+                        ἀρχὴν ἔχουσα καὶ πηγὴν τῆς
+                        <seg type="lemma" xml:id="app8">εὐσεβείας</seg><note type="apparatus" target="#app8">εὐσεβείας Pt Pc Pa Be Pb Pd My Ha Va Ab] ἀληθείας Ma</note>
+                  <quote>τὸ πνεῦμα τῆς
+                            <seg type="lemma" xml:id="app9">ἀληθείας</seg>
+                     <ref/>
+                  </quote><note type="apparatus" target="#app9">ἀληθείας Pt Pc Pa Be Pb Pd My Ha Va Ab] εὐσεβείας Ma</note>. ἀπὸ γὰρ τοῦ ἁγίου καὶ προσκυνητοῦ πνεύματος ὥσπερ ἀπό τινος εὐθαλοῦς καὶ γονίμου πηγῆς πάντα πηγάζει τὰ
+                        <seg type="lemma" xml:id="app10">θεῖα</seg><note type="apparatus" target="#app10">θεῖα Pt Pc Pa Be Pb Pd Ma My Va Ab] βαθεῖα Ha</note>
+                        νάματα. καὶ ὅσα ὁ νόμος διαγορεύει, ὅσα προφῆται θεσπίζουσιν,
+                        <pb n="330r"/>ὅσα <name type="org">ἀπόστολοι</name> κηρύττουσι,
+                        <seg type="lemma" xml:id="app11">πάντα ταῦτα</seg><note type="apparatus" target="#app11">πάντα ταῦτα Pa Be Pb Va Ha] tr. ταῦτα πάντα Pt Pc Pd Ma My Ab</note>
+                        τῷ ἁγίῳ πνεύματι ἀληθινῶς
+                        <seg type="lemma" xml:id="app12">ἀπεικάζεται καὶ</seg><note type="apparatus" target="#app12">ἀπεικάζεται καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ἐπιγράφεται.
+                        <quote>πάντα γὰρ ἐνεργεῖ
+                            <seg type="lemma" xml:id="app13">τὸ</seg>
+                            ἓν καὶ τὸ αὐτὸ πνεῦμα
+                            <seg type="lemma" xml:id="app14">διαιροῦν</seg>
+                            ἰδίᾳ ἑκάστῳ, καθὼς βούλεται.<ref/>
+                  </quote><note type="apparatus" target="#app13">τὸ Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note><note type="apparatus" target="#app14">διαιροῦν Pt Pa Be Pb Pd Ma Ha Va Ab] διαιρῶν Pc My</note>
+                        διὰ τοῦτο πάντα
+                        <seg type="lemma" xml:id="app15">ἀπαστράπτει</seg><note type="apparatus" target="#app15">ἀπαστράπτει Pt Pc Pb Pd My Ma Ha Va Ab] ἀ Pa Be ; (Pa: Blattausfall.)</note>
+                  <note type="apparatus">Pa Be lacuna starts</note>
+                        τὰ κάλλη τῆς εὐσεβείας καὶ λάμπουσιν οἱ λόγοι τῆς ἀληθείας καὶ βρύουσι θησαυροὶ τῆς ἐνθέου σοφίας·
+                        θησαυροὶ οὐκ ἐν γῇ κατακρυπτόμενοι<ref/>
+                  , ἀλλʼ ἐν τῷ βάθει τῆς εὐσεβείας θεωρούμενοι· θησαυροὶ ψυχὰς εὐφραίνοντες, ἐννοίας φωτίζοντες, τὴν οἰκουμένην ἐπιστρέφοντες, πᾶσαν τοῦ
+                        <name type="person">Ἀδὰμ</name>
+                        τὴν πτωχείαν πλουτίζοντες.
+                        <seg type="lemma" xml:id="app17">ὥσπερ</seg><note type="apparatus" target="#app17">ὥσπερ Pc Pb Ma My Ha Va] om. Pt Pd Ab</note>
+                  <seg type="lemma" xml:id="app18">γὰρ εἰς πολλὴν</seg><note type="apparatus" target="#app18">γὰρ εἰς πολλὴν Pc Pb Ma My Ha Va] tr. εἰς πολλὴν γὰρ Pt Pd Ab</note>
+                        κατηνέχθη ταπείνωσιν
+                        <note type="apparatus">add.] ὁ Ha ; om. Pt Pc Pb Pd Ma My Va Ab</note>
+                        τὸ πρωτότυπον κάλλος
+                        <seg type="lemma" xml:id="app20">τῆς εὐσεβείας ἀποδυσάμενος</seg><note type="apparatus" target="#app20">τῆς εὐσεβείας ἀποδυσάμενος Pt Pc Pd Pb Ma My Ha Va] tr. ἀποδυσάμενος τῆς εὐσεβείας Ab</note>,
+                        <seg type="lemma" xml:id="app21">οὕτως ὁ τῇ εὐσεβείᾳ συζῶν καὶ ταῖς ἀρεταῖς κομῶν πλουτεῖ καὶ ἀγάλλεται</seg><note type="apparatus" target="#app21">οὕτως … ἀγάλλεται Ha] οὕτως Pb Va ; om. Pt Pc Pd My Ab ; om. Ma¹ ; add. Ma² (m2) ; οὕτω διὰ τῆς σωτῆρος ἡμῶν τοῦ θεοῦ λόγου συγκαταβάσεως ἐπλουτίσθη Sav ; (Pb: Läßt eine Lücke von ca. 21 Buchstaben.) ; (Ma: Zeichen dafür, dass der Korrektor eine Handschrift der a-Gruppe vor sich hatte? Oder wird in der b-Gruppe, wo der Text vorhanden ist, die Lücke durch eine aus 1Kor 1,5 erschlossene Formulierung ergänzt? Die a-Lesart paßt zum etwas später kommenden ὁ πλουτῶν τῷ λόγῳ τῆς ἀληθείας, ὁ κομῶν ταῖς ἀρεταῖς.)</note>. 
+                        
+                     <ref>καὶ μαρτυρεῖ
+                                Παῦλος
+                                ὧδέ
+                                πη
+                                λέγων·</ref><note type="apparatus">πη Pc Pb Ma My Ha Va] πῶς Pt Pd Ab</note>
+                     <quote>εὐχαριστῶ τῷ θεῷ, ὅτι ἐν παντὶ ἐπλουτίσθητε ἐν αὐτῷ, ἐν παντὶ λόγῳ καὶ πάσῃ γνώσει.</quote>
+                  
+                        ὁ γὰρ θεοῦ λόγον δεχόμενος πλουτεῖ, ὁ δὲ μὴ δεχόμενος θεοῦ λόγον πτωχεύει.
+                        
+                     <ref>καὶ μαρτυρεῖ
+                                
+                              Ἡσαΐας
+                           
+                                λέγων·</ref><note type="apparatus">Ἡσαΐας Pt Pc Pb Pd Ma My Ha Va Ab] Ἱερεμίας ?</note>
+                     <quote>καί εἶπον·
+                                <seg type="lemma" xml:id="app24">ἴσως</seg>
+                                πτωχοί εἰσι, διὰ τοῦτο οὐ
+                                <seg type="lemma" xml:id="app25">δύνανται</seg>
+                                ἀκούειν λόγον κυρίου.</quote><note type="apparatus" target="#app24">ἴσως Pt Pc Pb Pd Ma Ha Va Ab] ἴσος (orth.) My</note><note type="apparatus" target="#app25">δύνανται Pt Pc Pd Pb Ma My Ha Va] δύναται Ab</note>
+                  
+                        ἀλλʼ ὁ μὲν πτωχεύων
+                        <seg type="lemma" xml:id="app26">ὀνειδίζεται</seg><note type="apparatus" target="#app26">ὀνειδίζεται Pt Pc Pd Ma My Ha Va Ab] ὀνιδίζεται (orth.) Pb</note>, ὁ δὲ πλουτῶν ἀγάλλεται, ὁ πλουτῶν τῷ λόγῳ τῆς ἀληθείας, ὁ κομῶν ταῖς ἀρεταῖς τῆς ἐγκάρπου φιλοσοφίας·
+                        
+                     <ref>οἷος ἦν
+                                ὁ
+                                        Δαυῒδ
+                           
+                                λέγων·</ref><note type="apparatus">ὁ Δαυῒδ Pt Pc Pd Ma My Ab] tr. Δαυῒδ ὁ Pb Ha Va</note>
+                     <quote>ἐγὼ δὲ ὡσεὶ ἐλαία κατάκαρπος ἐν τῷ οἴκῳ τοῦ θεοῦ.</quote>
+                     <pb n="330v"/>
+                  
+                  <quote>
+                     <seg type="lemma" xml:id="app28">ἐλαία</seg>
+                            κατάκαρπος<ref/>
+                  </quote><note type="apparatus" target="#app28">ἐλαία Pt Pc Pb Pd Ma Ha Va Ab] ἐλαίον My</note>, οὐ φύλλοις κομῶσα, ἀλλὰ
+                        <seg type="lemma" xml:id="app29">καρποῖς</seg><note type="apparatus" target="#app29">καρποῖς Pt Pc Pd Ma My Ha Ab] καρποὺς Pb Va</note>
+                        εὐσεβείας
+                        <seg type="lemma" xml:id="app30">βρύουσα</seg><note type="apparatus" target="#app30">βρύουσα Pt Pc Pb Pd My Ha Va Ab] βρίθουσα Ma</note>. ἔστι γὰρ ψυχὴ
+                        <seg type="lemma" xml:id="app31">πολλάκις</seg><note type="apparatus" target="#app31">πολλάκις Pt Pc Pb Pd Ma Ha Va Ab] πολλάκης (orth.) My</note>
+                        κομῶσα μὲν τοῖς κλάδοις καὶ τοῖς φύλλοις, καρπὸν δὲ μὴ φέρουσα,
+                        
+                     <ref>ὡς
+                                περὶ τοῦ Ἰσραήλ
+                              Ἱερεμίας
+                                        ἔλεγεν·</ref><note type="apparatus">περὶ … ἔλεγεν Pt Pc Pb Pd My Ha Va Ab] tr. Ἱερεμίας ἔλεγε περὶ τοῦ Ἰσραήλ Ma</note>
+                     <quote>ἄμπελος εὐκληματοῦσα ὁ <name type="org">Ἰσραήλ</name>·</quote>
+                     <note type="editorial">Zitat falsch zugeschrieben.</note>
+                  
+                  <quote>εὐκληματοῦσα,<ref/>
+                  </quote>
+                        οὐκ εὐκαρποῦσα. ἀλλʼ ἐκείνη μὲν
+                        <seg type="lemma" xml:id="app33">ἡ ἄμπελος</seg><note type="apparatus" target="#app33">ἡ ἄμπελος Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>
+                        τοιαύτη,
+                        
+                     <ref>ὁ δὲ προφήτης ἀγάλλεται λέγων·</ref>
+                     <quote>ἐγὼ
+                                <seg type="lemma" xml:id="app34">δὲ</seg>
+                                ὡσεὶ ἐλαία κατάκαρπος,
+                                οὐκ ἐν τοῖς ἔξω κομῶσα,
+                                    ἀλλʼ ἐν
+                                    τοῖς ἔσω
+                                    βρύουσα,
+                                ἐν τῷ οἴκῳ τοῦ θεοῦ ἐλαία κατάκαρπος·</quote><note type="apparatus" target="#app34">δὲ Pt Pc Pd Pb Ma My Ha Va] om. Ab</note><note type="apparatus">ἀλλʼ ἐν Pt Pb Pd Ha Va Ab] ἀλλὰ Pc Ma My</note><note type="apparatus">βρύουσα Pc Pb Ma My Ha Va] βρίθουσα Pt Pd Ab</note>
+                  
+                  <seg type="lemma" xml:id="app37">οὐδὲ</seg><note type="apparatus" target="#app37">οὐδὲ Pt Pb My Ha Va Ab] οὐδὲν Pc Pd Ma</note>
+                        γάρ ἐστι καλὸν τὸ ἔξω τοῦ οἴκου τοῦ θεοῦ πολιτεύεσθαι.
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="2">
+               <p>
+                  <seg type="lemma" xml:id="app38">εὑρήσεις</seg><note type="apparatus" target="#app38">εὑρήσεις Pt Pc Pd Pb Ma My Ha Va] εὑρήσης (orth.) Ab</note>
+                        γοῦν πολλοὺς καὶ ἐκτὸς
+                        <seg type="lemma" xml:id="app39">τοῦ</seg><note type="apparatus" target="#app39">τοῦ Pt Pc Pb Ma My Ha Va] om. Pd Ab</note>
+                        λόγου τῆς ἀληθείας ἔργοις ἀγαθοῖς κατὰ τὸ φαινόμενον διαλάμποντας· εὑρήσεις
+                        <note type="apparatus">add.] ἂν Pb ; om. Pt Pc Pd Ma My Ha Va Ab</note>
+                        ἄνδρας συμπαθεῖς, ἐλεήμονας, δικαιοσύνῃ προσέχοντας· ἀλλʼ οὐδεὶς καρπὸς τοῖς ἔργοις
+                        <seg type="lemma" xml:id="app41">αὐτῶν</seg><note type="apparatus" target="#app41">αὐτῶν Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>, ἐπειδὴ
+                        <seg type="lemma" xml:id="app42">ἠγνόησαν</seg><note type="apparatus" target="#app42">ἠγνόησαν Pt Pc Pb Pd Ma Ha Va Ab] ἠγνώησαν (orth.) My</note>
+                        τὸ ἔργον τῆς ἀληθείας. καλὰ μὲν
+                        <seg type="lemma" xml:id="app43">γὰρ</seg><note type="apparatus" target="#app43">γὰρ Pt Pc Pb Pd Ma Ha Va Ab] om. My</note>
+                        καὶ τὰ ἔργα, ἀλλὰ δεῖ προηγεῖσθαι
+                        <seg type="lemma" xml:id="app44">τὸ ἔργον</seg><note type="apparatus" target="#app44">τὸ ἔργον Pt Pc Pb Ma My Ha Va] τῶν ἔργων Pd Ab</note>
+                        τὸ
+                        <seg type="lemma" xml:id="app45">ἀνώτατον</seg><note type="apparatus" target="#app45">ἀνώτατον Pt Pc Pb Pd My Ha Va Ab] ἀνώτατον ἡ πίστις Ma</note>.
+                        <quote>καὶ γὰρ <name type="org">Ἰουδαίων</name> ποτὲ λεγόντων πρὸς τὸν κύριον·
+                            τί
+                                <seg type="lemma" xml:id="app46">ποιήσομεν</seg>, ἵνα ἐργασώμεθα τὰ ἔργα τοῦ θεοῦ;
+                            ἀπεκρίνατο πρὸς αὐτούς·
+                            Τοῦτό ἐστι τὸ ἔργον τοῦ θεοῦ, ἵνα πιστεύσητε εἰς ὃν ἀπέστειλεν ἐκεῖνος.
+                     <ref/>
+                  </quote><note type="apparatus" target="#app46">ποιήσομεν Pc Pb Pd Ma Va] ποιήσωμεν Pt My Ha Ab</note>
+                  <seg type="lemma" xml:id="app47">ὁρᾷς</seg><note type="apparatus" target="#app47">ὁρᾷς Pb Ha Va] ὅρᾳ Pd ; ὅρα Pt Pc Ma My Ab</note>, πῶς τὴν πίστιν ἔργον ἐκάλεσεν; οὐκοῦν ἅμα ἐπίστευσας, ἅμα καὶ τοῖς ἔργοις
+                        <seg type="lemma" xml:id="app48">ἐκόμασας</seg><note type="apparatus" target="#app48">ἐκόμασας Pt Pc Pd Ma My Ab] ἐκόμησας Pb Ha Va</note>, οὐχ ὅτι δὲ
+                        <seg type="lemma" xml:id="app49">ἐλλείπει</seg><note type="apparatus" target="#app49">ἐλλείπει Pt Pc Pb Pd My Ha Va Ab] ἐλλείπῃ Ma</note>
+                        πρὸς τὰ
+                        <pb n="331r"/>ἔργα, ἀλλʼ ὅτι καθʼ ἑαυτὴν
+                        <seg type="lemma" xml:id="app50">ἡ</seg><note type="apparatus" target="#app50">ἡ Pc Pb My Ha Va] om. Pt Pd Ma Ab</note>
+                        πίστις
+                        <seg type="lemma" xml:id="app51">πλήρης</seg><note type="apparatus" target="#app51">πλήρης Pt Pc Pb Pd Ma Ha Va Ab] πλήρις (orth.) My</note>
+                        ἐστὶν
+                        <seg type="lemma" xml:id="app52">ἔργων ἀγαθῶν</seg><note type="apparatus" target="#app52">ἔργων ἀγαθῶν Pt Pc Pd My Ab] ἀγαθῶν ἔργων Ma Ha ; ἀγαθῶν Pb Va</note>; τὰ μὲν
+                        <seg type="lemma" xml:id="app53">γὰρ</seg><note type="apparatus" target="#app53">γὰρ Pt Pc Pb Pd Ma My Va Ab] om. Ha</note>
+                        ἔργα εἰς ἀνθρώπους καὶ ἐξ ἀνθρώπων, ἡ δὲ πίστις
+                        <note type="apparatus">add.] οὐκ Pt Pc Pd My Ab ; Ma (m1) ; om. Pb Ha Va Pt Pc Pd My</note>
+                        ἐξ ἀνθρώπων πρὸς
+                        <note type="apparatus">add.] τὸν Ha ; om. Pt Pc Pb Pd Ma My Va Ab</note>
+                        θεόν· ἡ πίστις
+                        <seg type="lemma" xml:id="app56">τὸν</seg><note type="apparatus" target="#app56">τὸν Pt Pc Pd Pb Ma My Ha Va] τὸ Ab</note>
+                        ἐπιστρεφόμενον πολίτην οὐρανῶν ἀποδείκνυσιν· ἡ πίστις τὸν ἀπὸ γῆς ἄνθρωπον θεοῦ συνόμιλον ἀπεργάζεται· οὐδέν ἐστιν ἔξω πίστεως ἀγαθόν. ἐοίκασι δέ μοι, ἀδελφοί, ἵνα
+                        <seg type="lemma" xml:id="app57">εἰκόνι</seg><note type="apparatus" target="#app57">εἰκόνι Pt Pc Pb Pd Ma Ha Va Ab] εἰκόνη (orth.) My</note>
+                        τινὶ
+                        <seg type="lemma" xml:id="app58">χρήσωμαι</seg><note type="apparatus" target="#app58">χρήσωμαι Pt Pc Pb Ma My Ha Va] χρήσομαι (orth.) Pd Ab</note>
+                  <note type="apparatus">add.] Ma ; om. Pt Pc Pb Pd Ha My Va Ab</note>
+                        τοῦ λόγου, ἐοίκασιν οἱ ἔργοις κομῶντες ἀγαθοῖς καὶ τὸν θεὸν τῆς εὐσεβείας
+                        <seg type="lemma" xml:id="app60">ἀγνοήσαντες</seg><note type="apparatus" target="#app60">ἀγνοήσαντες Pt Pc Pd Pb Ma My Ha Va] om. Ab</note>
+                        λειψάνοις νεκρῶν καλὰ μὲν ἐνδεδυμένοις, αἴσθησιν δὲ τῶν καλῶν οὐκ ἔχουσι. τί γὰρ
+                        <seg type="lemma" xml:id="app61">ὄφελος</seg><note type="apparatus" target="#app61">ὄφελος Pt Pc Pb Pd Ma Ha Va Ab] ὤφελος (orth.) My</note>
+                        ψυχῆς νεκρᾶς τῷ μὲν θεῷ
+                        <seg type="lemma" xml:id="app62">λόγῳ νενεκρωμένης</seg><note type="apparatus" target="#app62">λόγῳ νενεκρωμένης Pt Pc Pb Pd Ma My Ha Va] λόγων νεκρωμένης Ab</note>, τοῖς δὲ ἀγαθοῖς ἔργοις περιβεβλημένης· τὰ ἔργα ἐπʼ ἐλπίδι γίνεται ἀμοιβῆς καὶ στεφάνων. εἰ δὲ τὸν
+                        <seg type="lemma" xml:id="app63">ἀγωνοθέτην</seg><note type="apparatus" target="#app63">ἀγωνοθέτην Pt Pc Pb Pd Ma Ha Va Ab] ἀγονοθέτην (orth.) My</note>
+                        ἀγνοεῖς, ὑπὲρ τίνος ἀθλεῖς; οὐ δεῖ μὲν τὴν πίστιν γυμνὴν εἶναι τῶν ἔργων, ἵνα μὴ
+                        <seg type="lemma" xml:id="app64">ὑβρίζηται</seg><note type="apparatus" target="#app64">ὑβρίζηται Pt Pc Pb Ma My Ha Va] ὑβρίζεται (orth.) Pd Ab</note>· πλὴν ἀνωτέρα τῶν ἔργων
+                        <seg type="lemma" xml:id="app65">ἡ</seg><note type="apparatus" target="#app65">ἡ Pt Pc Pd Pb Ma My Ha Va] om. Ab</note>
+                        πίστις. ὥσπερ γὰρ ἐν
+                        <seg type="lemma" xml:id="app66">τιμῇ</seg><note type="apparatus" target="#app66">τιμῇ Pt Pc Pb Pd Ma Ha Va] τημῇ (orth.) My</note>
+                        τοῖς ἀνθρώποις
+                        <seg type="lemma" xml:id="app67">ἔδει</seg><note type="apparatus" target="#app67">ἔδει Pt Pc Pd Pb Ma My Ha Va] ἔδει Ab</note>
+                        πρῶτον προηγεῖσθαι τὸ ζῇν καὶ οὕτως τὸ τρέφεσθαι – τὸ γὰρ
+                        <seg type="lemma" xml:id="app68">συνέχον</seg><note type="apparatus" target="#app68">συνέχον Pt Pc Pd Pb Ma My Ha Va] συνέχων (orth.) Ab</note>
+                        τὴν ζωὴν ἡμῶν ἐστὶν ἡ τροφή –, οὕτως
+                        <seg type="lemma" xml:id="app69">δεῖ</seg><note type="apparatus" target="#app69">δεῖ Pt Pc Pb Ma My Ha Va] δὴ (orth.) Pd Ab</note>
+                        προηγεῖσθαι ἡμῶν τῆς ζωῆς τὴν εἰς
+                        <note type="apparatus">add.] τὸν Ab ; om. Pt Pc Pd Pb Ma My Ha Va</note>
+                        Χριστὸν ἐλπίδα, τρέφεσθαι
+                        <seg type="lemma" xml:id="app71">δὲ</seg><note type="apparatus" target="#app71">δὲ Pt Pc Pd Pb Ma My Ha Va] om. Ab</note>
+                        καὶ τοῖς ἔργοις τοῖς ἀγαθοῖς. τὸν μὴ τρεφόμενον
+                        <seg type="lemma" xml:id="app72">καθʼ ἑκάστην
+                                <supplied reason="omitted">ἡμέραν</supplied>
+                     </seg><note type="apparatus" target="#app72">καθʼ ἑκάστην ἡμέραν coni. AvS] καθʼ ἑκάστην Pb Ha Va ; om. Pt Pc Pd Ma My Ab</note>
+                        ἐγχωρεῖ
+                        <seg type="lemma" xml:id="app73">ζῇν</seg><note type="apparatus" target="#app73">ζῇν Pt Pc Pb Ma My Ha Va] ζωὴν Pd Ab</note>
+                        πολλάκις, τὸν δὲ μὴ ζῶντα οὐκ ἐγχωρεῖ
+                        <note type="apparatus">add.] ζῇν My ; om. Pt Pc Pb Pd Ma Ha Va Ab</note>
+                        τρέφεσθαι.
+                        ἐνήστευσε
+                            <name type="person">Μωϋσῆς</name>
+                            ἡμέρας τεσσαράκοντα,<ref/>
+                  
+                  <pb n="331v"/>
+                        ἀλλʼ ἐπειδὴ εἶχεν ἐν ἑαυτῷ τὸν ζῶντα λόγον, οὐδὲν αὐτὸν ἐζημίωσεν ἡ τῶν γηΐνων ἔνδεια. οὕτως καὶ ἐπὶ τῆς κατὰ
+                        <note type="apparatus">add.] τὴν Pt Pc Ma ; om. Pb Pd My Ha Va Ab</note>
+                        ψυχὴν καταστάσεως· δεῖ μὲν τοῖς ἔργοις τρέφεσθαι, δεῖ δὲ
+                        <seg type="lemma" xml:id="app76">πρὸ τῶν</seg><note type="apparatus" target="#app76">πρὸ τῶν Pt Pc Pb Ma Ha Va Ab] προτῶν (orth.) Pd ; πρωτῶν (orth.) My</note>
+                        ἔργων τὴν πίστιν ἐνδύεσθαι· ἄνευ πίστεως τὸν ἐργαζόμενον ἔργα δικαιοσύνης οὐ δύνῃ παραστῆσαι ζήσαντα, ἄνευ δὲ ἔργων τὸν πιστὸν δύναμαι δεῖξαι καὶ ζήσαντα καὶ βασιλείας
+                        <seg type="lemma" xml:id="app77">οὐρανῶν</seg><note type="apparatus" target="#app77">οὐρανῶν Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>
+                        ἀξιωθέντα. οὐδεὶς ἄνευ πίστεως ἔζησεν·
+                        ὁ δὲ λῃστὴς πιστεύσας μόνον ἐδικαιώθη
+                            παρὰ τῷ φιλανθρώπῳ θεῷ<note type="apparatus">παρὰ … θεῷ Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>.<ref/>
+                  
+                        καὶ μή μοι λέγε·
+                        <quote type="direct">οὐκ ἔσχε καιρὸν
+                            <seg type="lemma" xml:id="app79">πολιτεύσασθαι</seg>
+                     <seg type="lemma" xml:id="app80">καλῶς</seg>.</quote><note type="apparatus" target="#app79">πολιτεύσασθαι Pt Pc Pb Pd My Ha Va Ab] πολιτεύεσθαι Ma</note><note type="apparatus" target="#app80">καλῶς Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>
+                        οὐδὲ γὰρ ἐγὼ τοῦτο φιλονεικῶ, ἀλλʼ
+                        <seg type="lemma" xml:id="app81">ἐκεῖνο</seg><note type="apparatus" target="#app81">ἐκεῖνο Pt Pc Pb Pd Ma Ha Va Ab] ἐκεῖνω (orth.) My</note>
+                  <seg type="lemma" xml:id="app82">μόνον</seg><note type="apparatus" target="#app82">μόνον Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>
+                        παρέστησα, ὅτι ἡ πίστις
+                        <seg type="lemma" xml:id="app83">μόνη</seg><note type="apparatus" target="#app83">μόνη Pb Ha Va] om. Pt Pc Pd Ma My Ab</note>
+                        καθʼ ἑαυτὴν ἔσωσεν. <note type="apparatus">Pa Be lacuna ends</note> εἰ γὰρ ἐπέζησε τῇ πίστει καὶ ἔργων ἠμέλησεν,
+                        ἐξέπιπτε τῆς σωτηρίας. τὸ δὲ σκοπούμενον νῦν καὶ ζητούμενον, ὅτι
+                        <seg type="lemma" xml:id="app85">καὶ</seg><note type="apparatus" target="#app85">καὶ Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        ἡ πίστις καθ’ ἑαυτὴν ἔσωσεν, ἔργα δὲ καθʼ ἑαυτὰ οὐδαμοῦ
+                        <seg type="lemma" xml:id="app86">τοὺς</seg><note type="apparatus" target="#app86">τοὺς Pt Pc Pa Be Pb Ma My Ha Va] om. Pd Ab</note>
+                        ἐργάτας
+                        <seg type="lemma" xml:id="app87">ἐδικαίωσεν</seg><note type="apparatus" target="#app87">ἐδικαίωσεν Pt Pc Pa Be Pb Pd Ma My Va Ab] ἐδικαίωσαν Ha</note>. καὶ
+                        <seg type="lemma" xml:id="app88">θέλεις</seg><note type="apparatus" target="#app88">θέλεις Pt Pc Pa Be Pb Pd Ma Ha Va Ab] θέλης (orth.) My</note>
+                        ἰδεῖν ἀκριβῶς, ὅτι ἔργα ἄνευ πίστεως οὐ ζωοποιεῖ;
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="3">
+               <p>
+                  
+                     <note type="apparatus">Ecl114 starts</note> μεμαρτύρητο 
+                            <name type="person">Κορνήλιος</name>
+                            ἐπὶ
+                            ἐλεημοσύναις<note type="apparatus">ἐλεημοσύναις Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἐλαιημοσύναις (orth.) My</note>
+                            καὶ προσευχαῖς·<ref/>
+                  
+                        ἀλλὰ Χριστὸν ἠγνόει
+                        <seg type="lemma" xml:id="app91">θεῷ</seg><note type="apparatus" target="#app91">θεῷ Pt Pc Pa Be Pb Pd Ma My Va Ab] θεὸν Ha</note>
+                        μὲν πιστεύων, τὸν δὲ τοῦ θεοῦ
+                        <note type="apparatus">add.] θεὸν Pt Pc Ma ; om. Pa Be Pb Va Ha Pd My Ab</note>
+                        λόγον οὐδέπω μεμαθηκώς. καὶ ἐπειδὴ ἔργα ἦν
+                        <seg type="lemma" xml:id="app93">καλὰ</seg><note type="apparatus" target="#app93">καλὰ Pt Pc Pa Be Pb Pd My Ha Va Ab] πολλὰ Ma</note>
+                        καὶ θαυμαστὰ, ἤρεσκε μὲν τῷ τῶν ἀγαθῶν βραβευτῇ καὶ ἐραστῇ θεῷ· ἀλλʼ
+                        <seg type="lemma" xml:id="app94">ἐπειδὴ</seg><note type="apparatus" target="#app94">ἐπειδὴ Pa Be Pb Va Ha Ab] ἐπειδὴ (starts) Cat1 ; ἐπεὶ Pt Pc Pd Ma My</note>
+                        εἶδεν ὁ τῆς
+                        <seg type="lemma" xml:id="app95">δικαιοσύνης καὶ τῆς ἀληθείας</seg><note type="apparatus" target="#app95">δικαιοσύνης … ἀληθείας Pa Be Pb Va Ha] ἀληθείας Pt Pc Pd Ma My Ab Cat1</note>
+                  <seg type="lemma" xml:id="app96">μέγας ὀφθαλμὸς, ὁ ἀπροσωπόληπτος καὶ δίκαιος κριτὴς</seg><note type="apparatus" target="#app96">μέγας … κριτὴς Pa Be Pb Va Ha] ὀφθαλμὸς, ὁ μέγας κριτὴς Pt Pc Pd Ma My Ab Cat1</note>, ὅτι καλὰ μὲν
+                        <pb n="332r"/>τὰ ἔργα, νεκρὰ δέ ἐστιν οὐκ ἔχοντα πίστιν, ἀποστέλλει
+                        <seg type="lemma" xml:id="app97">ἄγγελον θεῖον</seg><note type="apparatus" target="#app97">ἄγγελον θεῖον Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab Cat1</note>
+                        βραβεύοντα τοῖς ἔργοις
+                        <note type="apparatus">add.] ἄγγελον Pt Pc Pd Ma My Ab Cat1 ; om. Pa Be Pb Va Ha</note>, ὥστε τὸν καλῶς ἀθλοῦντα στεφανῶσαι τῇ πίστει·
+                        <seg type="lemma" xml:id="app99">ὅς</seg><note type="apparatus" target="#app99">ὅς Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ὥς (orth.) My Cat1</note>
+                        φησι πρὸς αὐτόν·
+                        <quote type="direct">
+                     
+                        <name type="person">Κορνήλιε</name>,
+                     αἱ προσευχαί σου καὶ
+                                <seg type="lemma" xml:id="app100">αἱ</seg>
+                                ἐλεημοσύναι σου ἀνέβησαν εἰς μνημόσυνον ἐνώπιον τοῦ θεοῦ.<ref/>
+                     
+                     εἰ τοίνυν εἰσηκούσθη ἡ δέησις,
+                                φησὶ, καὶ
+                                αἱ
+                                ἐλεημοσύναι
+                                ἐδέχθησαν, τί μοι τὸ λεῖπον εἰς δικαιοσύνην;
+                            
+                     
+                        <seg type="lemma" xml:id="app104">πέμψον οὖν</seg>
+                                εἰς
+                                <name type="place" ref="https://pleiades.stoa.org/places/687931">
+                           Ἰόππην
+                        </name>,
+                                <seg type="lemma" xml:id="app106">φησί</seg>, καὶ
+                                <seg type="lemma" xml:id="app107">μετακάλεσαι</seg>
+                        <ref/>
+                     
+                     ὃς ἐλθὼν λαλήσει σοι
+                                
+                                ῥήματα, ἐν οἷς
+                                σωθήσῃ
+                                σὺ καὶ ὅλος ὁ οἶκός σου.
+                  </quote><note type="apparatus" target="#app100">αἱ Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] om. Cat1</note><note type="apparatus">φησὶ Pa Be Pb Va Ha Pt Pc Ma My] om. Pd Ab Cat1</note><note type="apparatus">αἱ Pa Pb Ha Pt Pc Pd Ma My] om. Ab Cat1 ; αἱ Va</note><note type="apparatus">ἐδέχθησαν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] ἀνέβησαν Cat1</note><note type="apparatus" target="#app104">πέμψον οὖν Pa Be Pb Va Ha] ἀλλὰ πέμψον Pt Pc Pd Ma My Ab Cat1</note><note type="apparatus">Ἰόππην Pt Pc Pa Be Pd Ma My Ha Ab] Ἰόπην (orth.) Pb Va</note><note type="apparatus" target="#app106">φησί Pt Pc Pa Be Pb Ma My Ha Va] om. Pd Ab</note><note type="apparatus" target="#app107">μετακάλεσαι Pt Pc Pa Be Pb Pd Ma Ha Va Ab] μετακάλεσε (orth.) My</note><note type="apparatus">add.] τὰ Pt Pc Pd Ab ; My (m1) ; om. Pa Be Pb Va Ha Ma Cat1</note><note type="apparatus">σωθήσῃ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] σωθήσει (orth.) My</note>
+                        οὐκοῦν οὐκ
+                        <seg type="lemma" xml:id="app110">εἶχε</seg><note type="apparatus" target="#app110">εἶχε Pt Pc Pa Be Pb Ma My Ha Va Ab Cat1] εἶχον Pd</note>
+                        τὰ ἔργα σωτηρίαν· εἰ γὰρ, ἐξ ὧν κηρύττει
+                        <name type="person">Πέτρος</name>, σώζεται καὶ αὐτὸς καὶ ὁ οἶκος αὐτοῦ, οὐκ εἶχεν
+                        <seg type="lemma" xml:id="app111">οὐδέπω</seg><note type="apparatus" target="#app111">οὐδέπω Pa Be Pb Va Ha Cat1] οὐδέποτε Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app112">ὁ
+                                <name type="person">Κορνήλιος</name>
+                     </seg><note type="apparatus" target="#app112">ὁ Κορνήλιος Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab Cat1</note>
+                  <seg type="lemma" xml:id="app113">ἐκ τῶν</seg><note type="apparatus" target="#app113">ἐκ τῶν Pt Pc Pd Pa Be Pb Ma My Ha Va Cat1] om. Ab ; (Ab: Maiuskelfehler (Korrektur vermeintlicher Dittographie)?)</note>
+                        ἔργων τὴν σωτηρίαν, ἕως αὐτῷ τοῖς ἔργοις ἐβράβευσεν ἡ πίστις. 
+                        <note type="apparatus">Ecl114 ends</note> διὰ τοῦτο καὶ
+                        <name type="person">Πέτρος</name>,
+                        <seg type="lemma" xml:id="app115">ὁ μακάριος καὶ τίμιος Χριστοῦ ἀπόστολος</seg><note type="apparatus" target="#app115">ὁ … ἀπόστολος Pa Be Ha Va] ὁ μακάριος καὶ φίλος Χριστοῦ καὶ τίμιος Χριστοῦ ἀπόστολος Pb ; om. Pt Pc Pd Ma My Ab Cat1</note>, ἐλθὼν ἐκ τῆς
+                        <name type="place" ref="https://pleiades.stoa.org/places/687931">
+                     Ἰόππης
+                  </name><note type="apparatus">Ἰόππης Pt Pc Pa Be Pd Ma My Ha Va Ab Cat1] Ἰόππης (orth.) Pb</note>
+                        καὶ θεασάμενος
+                        <seg type="lemma" xml:id="app117">τοῦ θεοῦ τὴν χάριν</seg><note type="apparatus" target="#app117">τοῦ … χάριν Pt Pa Be Pb Pd Ma Ha Va Ab Cat1] tr. τὴν χάριν τοῦ θεοῦ Pc My</note>
+                  <seg type="lemma" xml:id="app118">ἐκχυθεῖσαν</seg><note type="apparatus" target="#app118">ἐκχυθεῖσαν Pa Be Pb Va Ha Cat1] ἐκχεθεῖσαν Pt Pc Pd Ma My Ab</note>
+                        ἐν τοῖς τότε νενομισμένοις ἀλλοφύλοις
+                        <seg type="lemma" xml:id="app119">ἐπιγνώμων</seg><note type="apparatus" target="#app119">ἐπιγνώμων Pt Pc Pa Be Pb Pd Ma Ha Va Ab Cat1] ἐπιγνώμον (orth.) My</note>
+                        γενόμενος τῆς τοῦ θεοῦ κρίσεως
+                        
+                     <ref>λέγει·</ref>
+                     <quote>ἐπʼ ἀληθείας
+                                <seg type="lemma" xml:id="app120">καταλαμβάνομαι</seg>, ὅτι οὐκ ἔστι προσωπολήπτης ὁ θεός·
+                                <seg type="lemma" xml:id="app121">ἀλλʼ</seg>
+                                ἐν παντὶ ἔθνει ὁ
+                                <seg type="lemma" xml:id="app122">ποιῶν</seg>
+                        δικαιοσύνην δεκτὸς αὐτῷ
+                                ἐστίν.</quote><note type="apparatus" target="#app120">καταλαμβάνομαι Pt Pc Pa Be Pb Pd Ma Ha Va Ab Cat1] καταλαμβάνωμαι (orth.) My</note><note type="apparatus" target="#app121">ἀλλʼ Pt Pc Pa Be Pb Ma My Ha Va Cat1] ὅτι Pd</note><note type="apparatus" target="#app122">ποιῶν Pt Pc Pa Be Pd Ma My Ha Va Ab] φοβούμενος αὐτὸν καὶ ποιῶν Pb ; φοβούμενος αὐτὸν καὶ ἐργαζόμενος Cat1 ; ἐργαζόμενος Cat1</note>
+                  
+                        οὐκ εἶπεν
+                        <note type="apparatus">add.] ὅτι Pb ; om. Pt Pc Pa Pd Ma My Va</note>
+                  ἐν παντὶ ἔθνει ὁ ποιῶν
+                     <note type="apparatus">om. Cat1 Be Ab</note>
+                            δικαιοσύνην σώζεται,
+                        <seg type="lemma" xml:id="app125">ἀλλὰ δεκτός
+                                <quote>
+                           
+                           
+                                    ἐστι,<ref/>
+                        </quote>
+                        
+                        τουτέστιν
+                                ἄξιος γίνεται τοῦ δεχθῆναι</seg><note type="apparatus">add.] αὐτῷ Pb ; om. Pa Va Pt Pc Pd Ma My Ab Cat1</note><note type="apparatus">om. Ha</note><note type="apparatus">τουτέστιν Pt Pc Pa Pb Pd Ma Ha Va Ab Cat1] om. My</note><note type="apparatus" target="#app125">ἀλλὰ … δεχθῆναι Pa Pb Va Pt Pc Pd Ma My Ab Cat1] om. Be</note>. 
+                        δεῖ τοίνυν προλάμπειν τῶν ἔργων τὴν πίστιν καὶ ἀκολουθεῖν τῇ πίστει τὰ ἔργα. καὶ μή τις
+                        <pb n="332v"/>τὴν πίστιν ὑβριζέτω
+                        <seg type="lemma" xml:id="app129">διʼ ἀκαρπίαν</seg><note type="apparatus" target="#app129">διʼ ἀκαρπίαν Pa Be Pb Va Ha] τῇ ἀκαρπίᾳ Pt Pc Pd Ma My Ab Cat1</note>
+                        μήτε τὰ ἔργα ὑβριζέτω τῇ
+                        <seg type="lemma" xml:id="app130">ἀπιστίᾳ</seg><note type="apparatus" target="#app130">ἀπιστίᾳ Pa Be Pb Va Ha] ἀπιστίᾳ (ends) Cat1 ; ἀποστασίᾳ Pt Pc Pd Ma My Ab</note>. γενοῦ
+                        <quote>ἐλαία κατάκαρπος, ἀλλʼ ἐν τῷ οἴκῳ τοῦ θεοῦ.<ref/>
+                  </quote>
+                        τὸ μὲν γὰρ
+                        
+                     <seg type="lemma" xml:id="app131">ἐλαίαν</seg><note type="apparatus" target="#app131">ἐλαίαν Pt Pc Pd Pa Be Pb Ma My Ha Va Cat1] ἐλαία Ab</note>
+                            εἶναι κατάκαρπον
+                        ἑρμηνεύει κατὰ τὰ ἔργα, τὸ δὲ
+                        ἐν τῷ οἴκῳ τοῦ θεοῦ
+                        τὴν πίστιν
+                        <seg type="lemma" xml:id="app132">δείκνυσι</seg><note type="apparatus" target="#app132">δείκνυσι Pt Pc Pa Be Pb Pd Ma Ha Va Ab] δείκνυσει (orth.) My</note>.
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="4">
+               <p>
+                        Τίνα δὲ τὰ ἔργα τοῦ θεοῦ; ἅπαντες ἴσμεν, ἐὰν ἐργάζεσθαι θέλωμεν· οὐδὲν γάρ ἐστι κρυπτόν. τὰ μὲν γάρ τῶν δογμάτων
+                        <seg type="lemma" xml:id="app133">ἀμφιβάλλεται</seg><note type="apparatus" target="#app133">ἀμφιβάλλεται Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἀμφιβάλεται (orth.) My</note>, τὰ δὲ τῶν ἔργων οὐ κέκρυπται· ἡ γὰρ φύσις
+                        <seg type="lemma" xml:id="app134">ὑπαγορεύει</seg><note type="apparatus" target="#app134">ὑπαγορεύει Pa Be Pb Va Ha Pt Pc Pd My Ab] ἀ παγορεύει Ma</note>
+                        τοὺς νόμους. οἴδαμεν ἐξ ἑαυτῶν τί καλὸν καὶ τί πονηρόν. ἔθηκεν
+                        <note type="apparatus">add.] γὰρ Pt Pc Pd Ma My Ab ; om. Pa Be Pb Va Ha</note>
+                        ὁ θεὸς νόμον ἐν τῇ φύσει ἄγραφον, τὸν φωτίζοντα ἡμῶν τὰς διανοίας. μηδεὶς λεγέτω·
+                        <quote type="direct">οὐκ
+                            <seg type="lemma" xml:id="app136">ἀνέγνων</seg>
+                            νόμον, οὐκ οἶδα τὰ τοῦ νόμου·</quote><note type="apparatus" target="#app136">ἀνέγνων Pt Pc Pd Pa Be Pb Ma My Ha Va] ἀνέγνω Ab</note>
+                        ἐὰν γὰρ ἀρνήσῃ τὸν κοινὸν νόμον, ἐλέγχει σε ὁ τῆς φύσεως νόμος. <note type="apparatus">Ecl99 starts</note>
+                  <seg type="lemma" xml:id="app138">θέλεις</seg><note type="apparatus" target="#app138">θέλεις Pt Pc Pa Be Pb Pd Ma Ha Va Ab Ecl99] θέλης (orth.) My</note>
+                        μαθεῖν, ὅτι ἐν τῇ φύσει ἔπηξεν ὁ θεὸς τοὺς νόμους τοὺς διακρίνοντας, τί καλὸν καὶ τί πονηρόν; αὐτὴν ἡμῶν τὴν ἀναστροφὴν ἐρώτησον, πῶς ἅπαντες οἱ ποιοῦντες τὰ κακὰ φεύγουσι τῶν κακῶν τὴν
+                        <seg type="lemma" xml:id="app139">προσηγορίαν</seg><note type="apparatus" target="#app139">προσηγορίαν Pb Ha Va Pt Pc Pd Ma My Ab] προσηγορίαν καὶ ὅπως ἄκουε· Pa ; καὶ ὅπως ἄκουε Be Ha</note>· ὁ μοιχὸς μοιχεύει, μοιχὸς δὲ ἀκούων αἰσχύνεται. εἰπὲ τῷ
+                        <seg type="lemma" xml:id="app140">ὁμολογουμένῳ</seg><note type="apparatus" target="#app140">ὁμολογουμένῳ Pt Pa Be Pb Pd Ha Va Ab] ὁμολογημένῳ Ma ; ὁμολογουμένος My ; ὁμολογουμένως Pc² ; ὁμολογουμέν[…] Pc¹</note>
+                        μοιχῷ
+                        <quote type="direct">μοιχέ</quote>
+                        καὶ
+                        <seg type="lemma" xml:id="app141">ὃ</seg><note type="apparatus" target="#app141">ὃ Pt Pc Pa Be Pb Pd Ma My Va Ab] ὁ Pb Ha</note>
+                        ποιῶν ἥδεται
+                        <note type="apparatus">add.] τοῦτο Pd Ab ; om. Pa Be Pb Va Ha Pt Pc Ma My</note>, ἀκούων
+                        <seg type="lemma" xml:id="app143">αἰσχύνεται</seg><note type="apparatus" target="#app143">αἰσχύνεται Pt Pc Pd Pa Be Pb Ma My Ha Va] del. σχύνεται Ab</note>.
+                        <seg type="lemma" xml:id="app144">καίτοι</seg><note type="apparatus" target="#app144">καίτοι Pa Be Pb Va Ha] καὶ τί Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app145">εἰ</seg><note type="apparatus" target="#app145">εἰ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἡ (orth.) My</note>
+                        καλὸν ἡγῇ τὴν ἁμαρτίαν, τί φεύγεις τὴν προσηγορίαν; εἰπὲ τῷ ἐπιόρκῳ
+                        <quote type="direct">ἐπίορκε</quote>
+                        καὶ εἰς ὕβριν λαμβάνει
+                        <seg type="lemma" xml:id="app146">τὴν</seg><note type="apparatus" target="#app146">τὴν Pt Pc Pa Be Pb Pd Ma My Va Ab] τὰ Ha</note>
+                        προσηγορίαν τῶν ἰδίων ἔργων· οὕτως αὐτὴ ἡ φύσις κράζει, ὅτι τὸ φαῦλον ἀλλότριον τοῦ ἔργου τοῦ θεοῦ.
+                        <quote>καὶ ὃ ἐποίησεν ὁ θεὸς καλὸν
+                            <seg type="lemma" xml:id="app147">καὶ</seg>
+                            καλὸν λίαν<ref/>
+                  </quote><note type="apparatus" target="#app147">καὶ Pt Pa Be Pb Pd Ma Ha Va Ab] om. Pc My</note>
+                        καὶ οὕτω καλὸν, ὅτι καὶ τοῖς κακοῖς ἐμφύρεται καὶ τὴν κακίαν
+                        <seg type="lemma" xml:id="app148">αἰσχύνεται</seg><note type="apparatus" target="#app148">αἰσχύνεται Pt Pc Pa Be Pb Pd My Ha Va Ab] αἰσχύνει Ma</note>.
+                        <seg type="lemma" xml:id="app149">
+                                εἰπὲ τῷ σώφρονι
+                                <quote type="direct">σῶφρον</quote>
+                                καὶ
+                                ᾧ τῷ ἔργῳ
+                        ἥδεται
+                        
+                                οὐδὲ τὴν προσηγορίαν αἰσχύνεται</seg><note type="apparatus">ᾧ τῷ ἔργῳ Pa Ha] οὐ τῷ ἔργῳ Va ; τῷ ἔργῳ Pc My ; οὐ τῷ ἔργῳ Pb ; οὐδὲ τὸ ἔργον Pt Pd Ma Ab</note><note type="apparatus">ἥδεται Pc Pa Pb Ma My Ha Va] αἰδεῖται (orth.) Pt Pd Ab</note><note type="apparatus">add.] ὡς Pc ; καὶ My ; om. Pa Be Pb Va Ha Pt Pd Ma Ab</note><note type="apparatus" target="#app149">εἰπὲ … αἰσχύνεται Pa Pb Va Pt Pc Pd Ha Ma My Ab] om. Be</note>. 
+                        κάλεσον τὸν δίκαιον
+                        <quote type="direct">δίκαιον</quote>
+                        καὶ τῷ ἔργῳ στεφανοῦται καὶ τῇ προσηγορίᾳ σεμνύνεται· κἂν γὰρ διʼ εὐλάβειαν παραιτήσηται τὸ ὄνομα, ἀλλʼ ἐν τῇ ψυχῇ δέχεται
+                        <seg type="lemma" xml:id="app153">τὴν εὐφημίαν</seg><note type="apparatus" target="#app153">τὴν εὐφημίαν Pt Pc Pa Be Pd Ma My Ha Va Ab] τῇ εὐφημίᾳ Pb</note>.
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="5">
+               <p>
+                        Ἐννόησον,
+                        <seg type="lemma" xml:id="app154">ὅση</seg><note type="apparatus" target="#app154">ὅση Pa Be Pb Va Ha] ὡς ἡ Pt Pc Pd Ma My ; πῶς ἡ Ab</note>
+                        κακία ἐν κόσμῳ πολιτεύεται καὶ πρόσωπον οὐκ ἔχει. καὶ πῶς οὐκ ἔχει πρόσωπον; ἐὰν
+                        <seg type="lemma" xml:id="app155">λεπτομερῶς</seg><note type="apparatus" target="#app155">λεπτομερῶς Pa Be Pb Va Ha] λεπτῶς Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app156">ἐρευνήσῃς</seg><note type="apparatus" target="#app156">ἐρευνήσῃς Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἐρευνήσις (orth.) My</note>,
+                        <seg type="lemma" xml:id="app157">οὐδεμίαν
+                                εὑρήσεις
+                     </seg><note type="apparatus">εὑρήσεις Pt Pc Pa Be Pd Ma My Ha Va] εὑρήσῃς (orth.) Pb</note><note type="apparatus" target="#app157">οὐδεμίαν εὑρήσεις Pt Pc Pa Pb Be Pd Ma My Ha Va] om. Ab</note>
+                        κακίαν ἐξ οἰκείου προσώπου
+                        <seg type="lemma" xml:id="app159">φαινομένην</seg><note type="apparatus" target="#app159">φαινομένην Pt Pc Pa Be Pb Pd Ma Ha Va Ab] φαινομαίνην (orth.) My</note>· ἀλλʼ ἐὰν μὴ
+                        <seg type="lemma" xml:id="app160">δανείσηται</seg><note type="apparatus" target="#app160">δανείσηται Pt Pc Pa Be Pb Pd Ma Ha Va] δανήσηται (orth.) Ab ; δυνήσεται My</note>
+                        πρόσωπον ἀρετῆς, οὐ φαίνεται· καὶ
+                        <seg type="lemma" xml:id="app161">ὅπως</seg><note type="apparatus" target="#app161">ὅπως Pa Be Pb Va Ha] πῶς Pt Pc Pd Ma My Ab</note>, ἄκουε· ὁ ψευδόμενος οὐχ
+                        <seg type="lemma" xml:id="app162">ὁμολογῶν</seg><note type="apparatus" target="#app162">ὁμολογῶν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ὁμολογὸν (orth.) My</note>
+                        τὸ ψεῦδος
+                        <seg type="lemma" xml:id="app163">ψεύδεται</seg><note type="apparatus" target="#app163">ψεύδεται Pc Pa Be Pb Ma My Ha Va] φαίνεται Pt Pd Ab</note>, ἀλλʼ ἀληθείαν ὑποκρινόμενος ἀπατᾷ· ὁ
+                        <seg type="lemma" xml:id="app164">ψευδόμενος</seg><note type="apparatus" target="#app164">ψευδόμενος Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] coni. ἀδικῶν Sav</note>
+                        οὐ κηρύττει ὅ ἐστιν, ἀλλὰ σχηματίζεται ὃ μὴ ἔστι, καὶ τότε τὴν ἀδικίαν
+                        <seg type="lemma" xml:id="app165">ἐργάζεται</seg><note type="apparatus" target="#app165">ἐργάζεται Pt Pc Pa Be Pb Ma My Ha Va] ἀπεργάζεται Pd Ab</note>. ὁμοίως
+                        <seg type="lemma" xml:id="app166">ὁ</seg><note type="apparatus" target="#app166">ὁ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] καὶ My</note>
+                        δόλιος οὐ δείκνυσι τὸν δόλον, ἀλλὰ σχηματίζεται τὴν φιλίαν καὶ πραγματεύεται τὴν πονηρίαν· ὁ μοιχὸς οὐχ ὁμολογήσας τὴν ἄθεσμον μοιχείαν
+                        <seg type="lemma" xml:id="app167">ἐπιπηδᾷ</seg><note type="apparatus" target="#app167">ἐπιπηδᾷ Pa Be Pb Va Ha] ἐπειπηδᾷ Pd ; ἐπει πηδᾷ My ; ἐπεισπηδᾷ Pt Pc Ma Ab</note>
+                        τῷ οἴκῳ, ἀλλὰ πλάσμα σωφροσύνης
+                        <seg type="lemma" xml:id="app168">ἐνδυόμενος</seg><note type="apparatus" target="#app168">ἐνδυόμενος Pa Be Pb Va Ha] ἐνδυσάμενος Pt Pc Pd Ma My Ab</note>
+                        εἰς τὸ στόμα
+                        <seg type="lemma" xml:id="app169">ἐνυβρίζει</seg><note type="apparatus" target="#app169">ἐνυβρίζει Pa Be Pb Va Ha] κἂν ὑβρίζη Pt Pc Pd Ma My Ab</note>
+                        τὰ θεῖα. ὁρᾷς, ὅτι
+                        <seg type="lemma" xml:id="app170">οἰκεῖον οὐκ ἔχει</seg><note type="apparatus" target="#app170">οἰκεῖον οὐκ ἔχει Pt Pa Be Pb Pd Ma Ha Va Ab] tr. οὐκ ἔχει οἰκεῖον Pc My</note>
+                        πρόσωπον ἡ κακία. ὁμοίως
+                        <seg type="lemma" xml:id="app171">καὶ</seg><note type="apparatus" target="#app171">καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ὁ συκοφάντης, ὅταν
+                        <seg type="lemma" xml:id="app172">εἰσέλθῃ</seg><note type="apparatus" target="#app172">εἰσέλθῃ Pc Be Pb Pd Ma Ha Va Ab] εἰσέλθει (orth.) My ; εἰσέθη (orth.) Pa ; εἰσέλθῃ P</note>
+                        εἰς δικαστήριον, οὐ τοῦτο ὁμολογήσας ὅπερ ἐστὶν εἰσέρχεται, ἀλλὰ μάρτυρα ἀληθείας προστησάμενος τῷ σχήματι, διὰ
+                        <pb n="333v"/>τοῦ ψεύδους τὸν μάρτυρα τῆς κακίας ἐνδείκνυται. οὕτω κακία πρόσωπον ἴδιον οὐκ ἔχει, ἐάν μὴ
+                        <seg type="lemma" xml:id="app173">δανείσηται</seg><note type="apparatus" target="#app173">δανείσηται Pt Pc Pa Be Pb Pd Ma Ha Va Ab] δανήσηται (orth.) My</note>
+                        πρόσωπον ἀρετῆς.
+                        
+                     <ref>διὰ τοῦτο ὁ σωτὴρ ἔλεγεν·</ref>
+                     <quote>ἐλεύσονται πρὸς ὑμᾶς ἐν ἐνδύμασι προβάτων, ἔσωθεν δέ εἰσι
+                                <seg type="lemma" xml:id="app174">λύκοι</seg>
+                                ἅρπαγες.</quote><note type="apparatus" target="#app174">λύκοι Pt Pa Be Pb Pd Ma Ha Va Ab] λοίκοι (orth.) My</note>
+                  
+               </p>
+               <p>ἀλλ’ εἰς τὸ προκείμενον ἐπανέλθωμεν.</p>
+            </div>
+            <div type="textpart" subtype="section" n="6">
+               <p>Θέλεις ἰδεῖν, ἀδελφὲ, ὅσον δύναται ἔμφυτος νόμος; καὶ ἡ ψυχὴ ἡ ἡμετέρα, κἂν ἐν κακίαις
+                        <seg type="lemma" xml:id="app175">ἐμφύρηται</seg><note type="apparatus" target="#app175">ἐμφύρηται Pt Pc Pa Be Pb Pd My Ha Va Ab] ἐμφύρεται Ma</note>, τὸ ὄνομα τὸ ἀγαθὸν ἀσπάζεται. πολλοὶ πολλάκις δυνάσται πλεονεξίαν πνέοντες καὶ μηδὲν
+                        <seg type="lemma" xml:id="app176">ἕτερον</seg><note type="apparatus" target="#app176">ἕτερον Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἕταιρον (orth.) My</note>
+                        ἐννοοῦντες ἢ ἁρπαγὴν καὶ ἀδικίαν δυσωποῦνται παρά τινων ἢ ἀνιέναι τῷ πένητι τὴν ἐπικειμένην ἀνάγκην ἢ συγχωρῆσαί τι τοῦ χρέους ἢ
+                        <del>μὴ</del>
+                        ἀμύνασθαι τοὺς λυπήσαντας ἢ
+                        <seg type="lemma" xml:id="app177">λυπεῖν</seg><note type="apparatus" target="#app177">λυπεῖν Pc Pa Be Pb Pd Ma My Ha Va Ab] λυπεῖ P</note>
+                        νομισθέντας. καὶ ὁ ἐλθὼν καλῶς πρεσβεῦσαι παρὰ ἀνδρὶ δυνάστῃ καὶ πονηρῷ οὐκ εὐθέως ἀπὸ τῆς ἀληθείας ἄρχεται· οὐ λέγει αὐτῷ, ὅ ἐστιν, ἀλλὰ προστίθησιν
+                        <seg type="lemma" xml:id="app178">αὐτῷ</seg><note type="apparatus" target="#app178">αὐτῷ Pt Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        ὄνομα ἀρετῆς.
+                        <seg type="lemma" xml:id="app179">ἢ οὐκ οἶδας πῶς ἀεὶ σχηματίζονται οἱ καλῶς πρεσβεύοντες</seg><note type="apparatus" target="#app179">ἢ … πρεσβεύοντες Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] del. Migne</note>;
+                        <quote type="direct">ἀνὴρ εἶ, φησὶν, ἀγαθός· διαβεβόηταί σου τὸ ὄνομα, πάντες σου τάς εὐπραγίας ᾄδουσι·</quote>
+                        καὶ πολλὰ τοιαῦτα συνάπτει
+                        <seg type="lemma" xml:id="app180">τῇ παρακλήσει</seg><note type="apparatus" target="#app180">τῇ παρακλήσει Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>, ἵνα καμφθῇ τῇ εὐφημίᾳ καὶ φύγῃ τὴν πονηρίαν. ὅρα, πῶς ἡ κακία νικᾶται ταῖς εὐφημίαις τῆς ἀρετῆς. οὐδεὶς κακὸς
+                        <seg type="lemma" xml:id="app181">κακὸς</seg><note type="apparatus" target="#app181">κακὸς Pt Pc Pa Pb Pd Ma My Ha Va Ab] κακῶς (orth.) Be</note>
+                        ἀκούειν
+                        <pb n="334r"/>βούλεται· ἡ γὰρ φύσις τὸ ἴδιον ἀσπάζεται,
+                        <seg type="lemma" xml:id="app182">εἰ</seg><note type="apparatus" target="#app182">εἰ Pt Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        καὶ ἡ προαίρεσις τὸ ἐναντίον αἱρεῖται.<note type="apparatus">Ecl99 ends</note>
+               </p>
+            </div>
+            <div type="textpart" subtype="section" n="7">
+               <p>γενώμεθα οὖν,
+                        <seg type="lemma" xml:id="app184">ἀγαπητοὶ</seg><note type="apparatus" target="#app184">ἀγαπητοὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>,
+                        <quote>ἐλαία κατάκαρπος<ref/>
+                  </quote>
+                        καὶ ἔργοις καὶ καρποῖς καὶ φύλλοις κομῶντες· φύλλα
+                        <note type="apparatus">add.] γὰρ Ha ; om. Pa Be Pb Va Pt Pc Pd Ma My Ab</note>
+                        ἡμῶν οἱ λόγοι, καρποὶ ἡ πολιτεία.
+                        <seg type="lemma" xml:id="app186">γένοιτό</seg><note type="apparatus" target="#app186">γένοιτό Pa Be Pb Va Ha] γένηταί Pc My ; γενέσθω Pt Pd Ma Ab</note>
+                        σου καὶ ὁ λόγος σεμνὸς καὶ ἡ πολιτεία ἔγκαρπος· παρὰ γὰρ τῷ εὐσεβεῖ οὐδὲ τὸ φύλλον ἀπόβλητον·
+                            <quote>Τὸ γὰρ φύλλον αὐτοῦ,
+                                <seg type="lemma" xml:id="app187">φησὶν ὁ
+                                        <name type="person">Δαυῒδ</name>
+                        </seg>, οὐκ
+                                <seg type="lemma" xml:id="app188">ἀπορρυήσεται</seg>
+                                καὶ πάντα, ὅσα ἂν ποιῇ, κατευοδωθήσεται.<ref/>
+                  </quote><note type="apparatus" target="#app187">φησὶν ὁ Δαυῒδ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app188">ἀπορρυήσεται Pt Pa Be Pb Pd Ma Ha Va Ab] ἀπορυήσεται (orth.) My</note>
+                        ἀλλ’ ὢ τοῦ θαύματος.
+                        <seg type="lemma" xml:id="app189">ἐνενόησα</seg><note type="apparatus" target="#app189">ἐνενόησα Pa Be Pt Pc Pd Ma My Ab] ἐννόησον Pb Ha Va</note>
+                  πῶς
+                            ὁ<note type="apparatus">ὁ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                     <name type="person">Ἀδὰμ</name>
+                            γυμνὸς ἐξῆλθε τοῦ παραδείσου<ref/>
+                  
+                        καὶ πῶς
+                        
+                     <note type="apparatus">add.] ὁ Ha ; om. Pa Be Pb Va Pt Pc Pd Ma My Ab</note>
+                     <name type="person">Δαυῒδ</name>
+                            κομᾷ ἐν τῷ οἴκῳ τοῦ θεοῦ.<ref/>
+                  
+                        ὁ μὲν
+                        <note type="apparatus">add.] γὰρ Pt Pc Pd Ma My Ab ; om. Pa Be Pb Va Ha</note>
+                        ἐξῆλθε γυμνὸς διὰ τὴν παράβασιν,
+                        
+                     <ref>ὁ δὲ ἐνδυσάμενος
+                                ἀρετὰς
+                                βοᾷ·</ref><note type="apparatus">ἀρετὰς Pa Be Pb Va Ha] ἀρετὴν Pt Pc Pd Ma My Ab</note>
+                     <quote>ἐγὼ δὲ ὡσεὶ ἐλαία κατάκαρπος.</quote>
+                  
+                        οὐδὲν
+                        <seg type="lemma" xml:id="app194">ἡμᾶς οὕτως</seg><note type="apparatus" target="#app194">ἡμᾶς οὕτως Pt Pc Pa Pb Pd Ma My Ha Va Ab] tr. οὕτως ἡμᾶς Be¹ ; ἡμᾶς οὕτως Be²</note>
+                        ἀποδύει
+                        <seg type="lemma" xml:id="app195">ὡς ἀκαρπία καὶ οὐδὲν
+                                ἡμᾶς οὕτως
+                                ἐνδύει</seg><note type="apparatus">ἡμᾶς οὕτως Pa Be Pb Va Ha Pd Ma] tr. οὕτως ἡμᾶς Pt Pc My</note><note type="apparatus" target="#app195">ὡς … ἐνδύει Pa Be Pb Va Ha Pd Ma Pt Pc My] om. Ab</note>
+                        ὡς καρποφορία
+                        <seg type="lemma" xml:id="app197">διʼ ἔργων χρηστῶν</seg><note type="apparatus" target="#app197">διʼ ἔργων χρηστῶν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>. ὁ
+                        <name type="person">Ἀδὰμ</name>
+                  <quote>ἐπλάσθη·<ref/>
+                  </quote>
+                        δεῖ γὰρ
+                        <seg type="lemma" xml:id="app198">καὶ νῦν</seg><note type="apparatus" target="#app198">καὶ νῦν Pt Pc Pa Be Pb Pd Ma My Va Ab] om. Ha</note>
+                        ἐπαναλαβεῖν τὰ
+                        <seg type="lemma" xml:id="app199">εἰρημένα</seg><note type="apparatus" target="#app199">εἰρημένα Pa Be Pb Va Ha] προειρημένα Pt Pc Pd Ma My Ab</note>,<note type="editorial">Anspielung auf frühere Homilie.</note>
+                  <seg type="lemma" xml:id="app200">ἐπειδήπερ</seg><note type="apparatus" target="#app200">ἐπειδήπερ Pa Be Pb Va Ha] ἐπείπερ Pt Pc Pd Ma My Ab</note>
+                        ἡ τῶν ἀγαθῶν ἐπανάληψις
+                        <seg type="lemma" xml:id="app201">βεβαιοῖ</seg><note type="apparatus" target="#app201">βεβαιοῖ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] βαιβαιοῖ (orth.) My</note>
+                        ταῖς ψυχαῖς
+                        <seg type="lemma" xml:id="app202">τὴν</seg><note type="apparatus" target="#app202">τὴν Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        διδασκαλίαν. ὥσπερ γὰρ τὰ
+                        <seg type="lemma" xml:id="app203">βαπτόμενα</seg><note type="apparatus" target="#app203">βαπτόμενα Pt Pc Pa Be Pb Pd Ma Ha Va Ab] βαπτώμενα (orth.) My</note>
+                        ἔρια συνεχῶς ταῖς βαφαῖς ἐμβάλλεται, ἵνα εἰς βάθος διαδῷ τὴν οἰκείαν ἐνέργειαν ἡ βαφή, οὕτω
+                        <seg type="lemma" xml:id="app204">δεῖ</seg><note type="apparatus" target="#app204">δεῖ Pa Be Va Pt Pc Pd Ma My] δὴ (orth.) Pb Ha Ab</note>
+                  <seg type="lemma" xml:id="app205">καὶ</seg><note type="apparatus" target="#app205">καὶ Pa Be Pb Va Ha Pc] om. Pt Pd Ma My Ab</note>
+                        τὰς ἡμετέρας ψυχὰς συνεχῶς τοῖς
+                        <seg type="lemma" xml:id="app206">θείοις λόγοις</seg><note type="apparatus" target="#app206">θείοις λόγοις Pa Be Pb Va Ha] λόγοις τοῖς θείοις Pt Pc Pd Ma My Ab</note>
+                        ἐμβάλλεσθαι, ἵνα
+                        <seg type="lemma" xml:id="app207">ἀποπλυνθῇ</seg><note type="apparatus" target="#app207">ἀποπλυνθῇ Pa] ἀποπλυθῇ Pt Pc Pb Pd Ma Ha Va Ab ; ἀποπληθῆ Be ; ἀποθῇ My</note>
+                  <seg type="lemma" xml:id="app208">μὲν</seg><note type="apparatus" target="#app208">μὲν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        τὸ ἀρχαῖον
+                        <seg type="lemma" xml:id="app209">ὄνειδος</seg><note type="apparatus" target="#app209">ὄνειδος Pa Be Pb Va Ha] εἶδος Pt Pc Pd Ma My Ab</note>, ἐνδυσώμεθα δὲ τὸ νέον κάλλος. καὶ γὰρ ἐκεῖνα τὰ ἔρια,
+                        <pb n="334v"/>ἐπὰν δέξηται τὴν βαφὴν, ἀποτίθεται τῆς φύσεως τὸ ὄνομα καὶ δέχεται τῆς
+                        <seg type="lemma" xml:id="app210">βαφῆς</seg><note type="apparatus" target="#app210">βαφῆς Pt Pc Pa Be Pb Ma My Ha Va Ab] γραφῆς Pd</note>
+                        τὴν προσηγορίαν· καὶ οὐκ ἔτι καλεῖς
+                        <seg type="lemma" xml:id="app211">αὐτὴν</seg><note type="apparatus" target="#app211">αὐτὴν Pt Pc Pd Ma My Ab] om. Pa Be Pb Va Ha</note>
+                  <seg type="lemma" xml:id="app212">ἐρέαν</seg><note type="apparatus" target="#app212">ἐρέαν Pc Pa Be Pb My Va] ἐραίαν (orth.) Pt Pd Ma Ha Ab</note>, ἀλλὰ πορφύραν ἢ κόκκινον ἢ πράσινον ἢ τι τοιοῦτον, οἷον ἡ βαφὴ παρέσχε τῷ βαφέντι τὸ κάλλος
+                        <note type="apparatus">add.] καὶ Ma ; om. Pa Be Pb Va Ha Pt Pc Pd Ma My Ab</note>.
+                        <seg type="lemma" xml:id="app214">εἰ ἡ</seg><note type="apparatus" target="#app214">εἰ ἡ Pc My] εἰ ἡ Ma ; εἰ οὖν ἡ Pa Be Ha ; εἰ Pt Pd Va ; ἡ Pb Ab</note>
+                        βαφὴ μεταβάλλει φύσεως ὄνομα
+                        <note type="apparatus">add.] πόσω μᾶλλον Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>, θεοῦ φύσις οὐ
+                        <seg type="lemma" xml:id="app216">μεταβάλλει</seg><note type="apparatus" target="#app216">μεταβάλλει Pc Pa Be Pb Pd Ma My Ha Va] μεταβαλεῖ P Ab</note>
+                        τὸν ἄνθρωπον, ὥστε τὸν αὐτὸν πρὸ μὲν τῆς βαφῆς εἶναι εἰκόνα χοϊκὴν, μετὰ δὲ τὴν βαφὴν εἰκόνα λαμπρὰν
+                        <note type="apparatus">add.] καὶ Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                        ἐπουράνιον;<note type="editorial">Ähnliches Beispiel CPG 4236.4 (PG 59,544) und CPG 4212, § 12.</note>
+                  <quote>ἐπλάσθη<ref/>
+                  </quote>
+                        τοίνυν ὁ
+                        <name type="person">Ἀδὰμ</name>
+                  <seg type="lemma" xml:id="app218">πτωχὸς</seg><note type="apparatus" target="#app218">πτωχὸς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ἀπὸ γῆς·
+                        <quote>χοῦν
+                            γὰρ
+                                λαβὼν
+                     
+                            ὁ θεὸς
+                            
+                            ἔπλασεν<ref/>
+                  </quote><note type="apparatus">λαβὼν Pa Be Pb Va Ha] ἔλαβεν Pt Pc Pd Ma My Ab</note><note type="apparatus">add.] καὶ Pt Pc Pd Ma My Ab ; om. Pa Be Pb Va Ha</note>
+                        αὐτόν.
+                        <note type="apparatus">Ecl337 starts</note> ἀλλʼ οὐκ εἶδεν
+                        <seg type="lemma" xml:id="app222">ὁ
+                                <name type="person">Ἀδὰμ</name>
+                                πῶς ἐπλάσθη</seg><note type="apparatus" target="#app222">ὁ … ἐπλάσθη Pc Pb Be Ma My Ha Va] ὁ Ἀδὰμ πῶς ἐπλάσθη Pa ; tr. πῶς ἐπλάσθη ὁ Ἀδὰμ Pt Pd Ab</note>, ὡς ἔφθην εἰπών·<note type="editorial">Verweis auf früheren Text?</note>
+                        οὐ γὰρ ἐχρῆν αὐτὸν μάρτυρα παρεῖναι τῶν γινομένων, ἵνα μὴ ἐπαίρηται κατὰ τοῦ θεοῦ. εἰ γὰρ τοσαύτῃ ταπεινώσει περιβεβλημένος ἐπαίρεται καὶ ἀγνοεῖ τὸν κτίσαντα καὶ ἀθετεῖ τὸν πλάσαντα, εἰ ἔλαβε τὸ ὑπὲρ
+                        <seg type="lemma" xml:id="app223">τὴν</seg><note type="apparatus" target="#app223">τὴν Pt Pc Pa Be Pb Ma My Ha Va] om. Pd Ab</note>
+                        φύσιν, τίς
+                        <seg type="lemma" xml:id="app224">ἂν ἐχώρησεν</seg><note type="apparatus" target="#app224">ἂν ἐχώρησεν Pt Pc Pa Be Pb Pd Ma My Va Ab] ἂν ἐχώρησεν Ha² ; συνεχώρησεν Ha¹</note>
+                        αὐτοῦ τῆς ὑπερηφανίας τὴν ἀμετρίαν; διὰ τοῦτο ὁ θεὸς πλάσας τὸν ἄνθρωπον καὶ δυνάμεις μεγάλας ἐνέθηκε τῷ πλάσματι καὶ ταπεινώσεις πολλὰς, ἵνα διὰ
+                        <seg type="lemma" xml:id="app225">μὲν τῆς</seg><note type="apparatus" target="#app225">μὲν τῆς Pt Pc Pa Be Pb Pd My Ha Va Ab] tr. τῆς μὲν Ma</note>
+                        ἐγκειμένης δυνάμεως ἡ χάρις τοῦ τεχνίτου θαυμάζηται, διὰ
+                        <seg type="lemma" xml:id="app226">δὲ</seg><note type="apparatus" target="#app226">δὲ Pt Pc Pa Be Pb Pd My Ha Va Ab] δὲ Ma</note>
+                        τῆς ταπεινώσεως τὸ φρόνημα τὸ ἀνθρώπινον
+                        <seg type="lemma" xml:id="app227">καταστέλληται</seg><note type="apparatus" target="#app227">καταστέλληται Pt Pc Pa Be Pb Ma My Va Ha] καταστέλλεται Pd Ab</note>. ἔδωκεν αὐτῷ γλῶτταν φθεγγομένην, θεὸν ὑμνοῦσαν,
+                        <pb n="335r"/>τὰ θεῖα ᾄδουσαν, ἑρμηνεύουσαν τὰ κάλλη τῆς κτίσεως.
+                        <seg type="lemma" xml:id="app228">διαλέγεται</seg><note type="apparatus" target="#app228">διαλέγεται Pt Pa Be Pb Pd Ma Ha Va Ab] διαλέγεσθαι Pc My</note>
+                        περὶ οὐρανοῦ καὶ γῆς μικρὸν
+                        <seg type="lemma" xml:id="app229">σαρκίον</seg><note type="apparatus" target="#app229">σαρκίον Pt Pc Pa Be Pb Pd My Ha Va Ab] σαρκεῖον (orth.) Ma</note>, ἡ
+                        <seg type="lemma" xml:id="app230">γλῶσσα</seg><note type="apparatus" target="#app230">γλῶσσα Pa Be Pb Va Ha] γλῶττα Pt Pc Pd Ma My Ab</note>, οὐδὲ δύο δακτύλων ἔχουσα μέτρον· καὶ τί λέγω δακτύλων; οὐδὲ ἄκρον ὄνυχος· ἀλλὰ τὸ ἄκρον ἐκεῖνο τὸ μικρὸν
+                        <seg type="lemma" xml:id="app231">καὶ εὐτελὲς</seg><note type="apparatus" target="#app231">καὶ εὐτελὲς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        φθέγγεται περὶ οὐρανοῦ καὶ γῆς.
+                        <seg type="lemma" xml:id="app232">καὶ</seg><note type="apparatus" target="#app232">καὶ Pt Pc Pa Be Pb Pd Ma My Ha Va] om. Ab</note>
+                        ἵνα μὴ
+                        <seg type="lemma" xml:id="app233">νομίσῃ</seg><note type="apparatus" target="#app233">νομίσῃ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] νομήση (orth.) My</note>
+                        ὅτι μεγάλη τίς ἐστι καὶ ὑπὲρ τὴν ἑαυτῆς φύσιν ἐπαίρηται, πολλάκις καὶ φύματα καὶ τραύματα αὐτῇ περιπλέκεται, ἵνα μάθῃ ὅτι θνητὴ οὖσα περὶ τῶν
+                        <seg type="lemma" xml:id="app234">ἀϊδίων καὶ</seg><note type="apparatus" target="#app234">ἀϊδίων καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ἀθανάτων
+                        <seg type="lemma" xml:id="app235">λαλεῖ</seg><note type="apparatus" target="#app235">λαλεῖ Pt Pc Pa Be Pb Ma My Ha Va] λαλῇ (orth.) Pd Ab</note>
+                        καὶ ὀφείλει γνωρίζειν, τίς μὲν ἡ τοῦ κηρυττομένου δύναμις
+                        <seg type="lemma" xml:id="app236">καὶ τίς</seg><note type="apparatus" target="#app236">καὶ τίς Pt Pc Pa Be Pd Ma My Ha Ab] τίς δὲ Pb Va</note>
+                        ἡ ἀσθένεια τοῦ κηρύττοντος. ἔδωκεν αὐτῷ ὀφθαλμὸν, τὴν μικρὰν ἐκείνην κέγχρον· τὸ μέσον γάρ ἐστι τὸ
+                        <seg type="lemma" xml:id="app237">βλέπον</seg><note type="apparatus" target="#app237">βλέπον Pt Pc Pa Be Pb Pd Ma Ha Va Ab] βλέπων (orth.) My</note>, τῆς κόρης τὸ
+                        <seg type="lemma" xml:id="app238">μεσαίτατον</seg><note type="apparatus" target="#app238">μεσαίτατον Pc Pa Be Pb My Ha Va] μεσό τατον Ab ; μεσότατον Pt Pd Ma</note>·
+                        <seg type="lemma" xml:id="app239">καὶ</seg><note type="apparatus" target="#app239">καὶ Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        ὅμως διὰ τῆς μικρᾶς ἐκείνης κέγχρου καθορᾷ πᾶσαν τὴν κτίσιν. καὶ ἵνα μὴ περιλαμβάνων
+                        <seg type="lemma" xml:id="app240">τῇ ὄψει πᾶσαν</seg><note type="apparatus" target="#app240">τῇ ὄψει πᾶσαν Pa Be Pb Pd Ha Va Ab] tr. πᾶσαν τῇ ὄψει Pt Pc Ma My</note>
+                        τὴν κτίσιν ἐπαίρηται, πολλάκις καὶ ὀφθαλμίαι καὶ λῆμαι καὶ δάκρυα καὶ ὅσα θολοῖ τὴν
+                        <seg type="lemma" xml:id="app241">ὄψιν</seg><note type="apparatus" target="#app241">ὄψιν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ὄψην (orth.) My</note>
+                        ἐπιγεννᾶται,
+                        <seg type="lemma" xml:id="app242">ἵνα</seg><note type="apparatus" target="#app242">ἵνα Pa Be Pb Va Ha Ab] ἵνʼ (orth.) Pt Pc Pd Ma My</note>
+                        ἀπὸ μὲν τῆς ἀσθενείας ἑαυτὸν
+                        <seg type="lemma" xml:id="app243">γνωρίσῃ</seg><note type="apparatus" target="#app243">γνωρίσῃ Pa Be Pb Va Ha] γνωρίζῃ Pt Pc Pd Ma My Ab</note>, ἀπὸ δὲ τῆς δημιουργίας τὸν τεχνίτην
+                        <seg type="lemma" xml:id="app244">ἐκθειάσῃ</seg><note type="apparatus" target="#app244">ἐκθειάσῃ Pa Be Pb Va Ha] ἐκθειάζη Pc My ; ἐκθιάζη (orth.) Pt Ma Ab ; ἐκθίζη Pd</note>. <note type="apparatus">Ecl337 ends</note> ἔδωκεν αὐτῷ καρδίαν λογιζομένην, ῥίζαν ἐνθυμημάτων, πηγὴν λογισμῶν· ἀλλʼ ἐν αὐτοῖς τοῖς
+                        <seg type="lemma" xml:id="app246">τόποις</seg><note type="apparatus" target="#app246">τόποις Pa Be Pb Va Ha] τύποις Pt Pc Pd Ma My Ab</note>
+                        ἐποίησε καὶ τὴν τῶν
+                        <seg type="lemma" xml:id="app247">ἐντέρων</seg><note type="apparatus" target="#app247">ἐντέρων Pt Pc Pa Be Pd My Ha Va] ἑτέρων Pb Ma Ab</note>
+                        διάπλασιν, ἅτινα καὶ
+                        <seg type="lemma" xml:id="app248">κόπρων</seg><note type="apparatus" target="#app248">κόπρων Pa Be Pb Va Ha My] κόπρον Pt Pc Pd Ma Ab</note>
+                        καὶ
+                        <seg type="lemma" xml:id="app249">πάσης</seg><note type="apparatus" target="#app249">πάσης Pt Pc Pa Be Pb Pd Ma Ha Va Ab] πάσις (orth.) My</note>
+                  <seg type="lemma" xml:id="app250">ἄλλης</seg><note type="apparatus" target="#app250">ἄλλης Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ἀηδίας πλη<pb n="335v" break="no"/>ροῦται, διʼ ὧν ὁ ἄνθρωπος ἐσθίει, ἵνα, ὅταν ἐπαίρηται ἡ καρδία,
+                        <seg type="lemma" xml:id="app251">καταστέλλῃ</seg><note type="apparatus" target="#app251">καταστέλλῃ Pc Pa Be Pb Pd My Ha Va Ab] καταστέλλει (orth.) Pt Ma</note>
+                        αὐτὴν ἡ γαστήρ· ὥστε
+                        <seg type="lemma" xml:id="app252">καὶ</seg><note type="apparatus" target="#app252">καὶ Pc Pa Be Pb Pd Ma My Ha Va Ab] om. P</note>
+                        ἡ γαστὴρ καὶ ἡ κόπρος ἀναγκαία πρὸς παιδαγωγίαν. εἰ γὰρ κόπρον περιφέρων
+                        <note type="apparatus">add.] ὁ Ha ; om. Pa Be Pb Va Pt Pc Pd Ma My Ab</note>
+                        ἄνθρωπος τολμᾷ θρασύνεσθαι καὶ οὐχ ἀπλῶς θρασύνεσθαι, ἀλλὰ
+                        <seg type="lemma" xml:id="app254">καὶ</seg><note type="apparatus" target="#app254">καὶ Pt Pa Be Pb Pd Ma My Ha Va Ab] καὶ Pc² ; om. Pc¹</note>
+                        κατὰ
+                        <seg type="lemma" xml:id="app255">τοῦ</seg><note type="apparatus" target="#app255">τοῦ Pt Pc Pa Pb Pd Ma Ha Va Ab] om. My</note>
+                        θεοῦ,
+                        
+                     <ref>ὡς ἐτόλμησέ τις βάρβαρος βασιλεὺς εἰπεῖν·</ref>
+                     <quote>ἐπάνω τῶν ἄστρων θήσω τὸν θρόνον μου καὶ
+                                <seg type="lemma" xml:id="app256">ἔσομαι</seg>
+                                ὅμοιος τῷ ὑψίστῳ·</quote><note type="apparatus" target="#app256">ἔσομαι Pt Pc Pa Be Pb Pd Ha Va Ab] ἔσωμαι (orth.) My ; γένομαι Ma</note>
+                  
+                        εἰ τοσαύτην κόπρον καὶ ἀηδίαν περιφέρων οὕτω
+                        <seg type="lemma" xml:id="app257">λαλεῖ</seg><note type="apparatus" target="#app257">λαλεῖ Pt Pc Pa Pb Pd Ma My Ha Va Ab] λαλεῖς Be</note>, εἰ ταύτης παντελῶς ἀπήλλακτο τῆς ἀσθενείας
+                        <seg type="lemma" xml:id="app258">καὶ εὐτελείας</seg><note type="apparatus" target="#app258">καὶ εὐτελείας Pa Be Ha Va] καὶ εὐτελίας (orth.) Pb ; om. Pt Pc Pd Ma My Ab</note>, τίς
+                        <seg type="lemma" xml:id="app259">ἂν αὐτὸν</seg><note type="apparatus" target="#app259">ἂν αὐτὸν Pt Pc Pa Be Pb Pd Ma My Va Ab] tr. αὐτὸν ἂν Ha</note>
+                        ἤνεγκεν ἐπαιρόμενον; διὰ τοῦτο
+                        
+                     <ref>
+                        ὁ μέγας
+                        Ἠσαΐας
+                                πρὸς τοὺς ὑπερηφάνους φησί·
+                            </ref><note type="apparatus">ὁ μέγας Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                     <quote>Τί
+                                <seg type="lemma" xml:id="app261">ἀλαζονεύεται</seg>
+                                γῆ καὶ σποδός;</quote><note type="apparatus" target="#app261">ἀλαζονεύεται Pc Pa Be Ma My Ha] ἀλαζονεύη Pt Pb Pd Va ; ἀλαζονεύει (orth.) Ab</note>
+                  
+               </p>
+               <p>Ἀλλὰ πάλιν εἰς τὸ προκείμενον ἐπανέλθωμεν·
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="8">
+               <p>
+                  <quote>Ὁ θεὸς ἔκτισε τὸν ἄνθρωπον ἀπὸ χοός·
+                            <ref/>
+                  </quote>
+                        ἀλλʼ οὐκ εἶδεν
+                        <seg type="lemma" xml:id="app262">ὁ ἄνθρωπος</seg><note type="apparatus" target="#app262">ὁ ἄνθρωπος Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>, ὅπως
+                        <seg type="lemma" xml:id="app263">ἐγένετο</seg><note type="apparatus" target="#app263">ἐγένετο Pt Pc Pd Ma My Ha Ab] ἐγίνετο Pa Be Pb Va</note>·
+                        <note type="apparatus">Ecl419 starts</note> διὰ τοῦτο καὶ ἠγνόησεν
+                        <seg type="lemma" xml:id="app265">αὐτοῦ</seg><note type="apparatus" target="#app265">αὐτοῦ Pt Pc Pa Be Pb Pd My Ha Va Ab] ἑαυτοῦ Ma</note>
+                        τὴν εὐτέλειαν. ὁ θεὸς γάρ, ὡς ἔφθην εἰπών<note type="editorial">Wo? Anspielung auf früheren Text?</note>, οὐ προγενεστέραν ἐποίησε τὴν ψυχὴν τοῦ σώματος,
+                        <seg type="lemma" xml:id="app266">ἵνα</seg><note type="apparatus" target="#app266">ἵνα Pt Pc Pa Be Pb Pd Ma My Ha Va] ἵ Ab</note>
+                        μὴ
+                        <seg type="lemma" xml:id="app267">βλέπῃ</seg><note type="apparatus" target="#app267">βλέπῃ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] βλέπει (orth.) My</note>
+                        τὴν δημιουργίαν.
+                        <note type="apparatus">Ecl419 ends</note> πλὴν ἐπειδήπερ ὅλως οὐκ οἶδεν ἐξ οἵας ταπεινώσεως ἀνέστη καὶ ὅτι αὐτὸν ὁ δημιουργὸς ἀπὸ γῆς ἔπλασεν,
+                        <seg type="lemma" xml:id="app269">ἀποστρέφει</seg><note type="apparatus" target="#app269">ἀποστρέφει Pt Pc Pa Be Pb Pd Ma My Ha Va] ἀποστρέφῃ (orth.) Ab</note>
+                        αὐτὸν εἰς τὴν γῆν, ἐξ ἧς ἐλήφθη, ἵνα πάλιν τῆς ἑαυτοῦ ἀσθενείας
+                        <seg type="lemma" xml:id="app270">πειραθεὶς</seg><note type="apparatus" target="#app270">πειραθεὶς Pt Pc Pa Be Pb Pd Ma My Va Ab] πεισθεὶς Ha</note>
+                        ἐπιγνῷ καὶ τὴν ἀρχαίαν εὐεργεσίαν καὶ τὴν μέλλουσαν φιλανθρωπίαν. ὅτε μὲν γὰρ ἐπλάσθη, οὐκ
+                        <seg type="lemma" xml:id="app271">εἶδεν</seg><note type="apparatus" target="#app271">εἶδεν Pt Pc Pa Be Pb Pd Ma Va Ab] εἴδη My ; οἶδεν Ha</note>, ὅτι ἀ<pb n="336r" break="no"/>πὸ
+                        <note type="apparatus">add.] τῆς ? ; om. Pa Be Pb Va Ha Pt Pc Pd Ma My Ab</note>
+                        γῆς ἐγένετο. πρόσεχε ἀκριβῶς,
+                        <seg type="lemma" xml:id="app273">μὴ σε παραδράμῃ
+                                τὸ
+                                νόημα</seg><note type="apparatus">τὸ Pa Pb Ha Va] om. Be</note><note type="apparatus" target="#app273">μὴ … νόημα Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>.
+                        <note type="apparatus">Ecl419 starts</note> ὅτε ἐπλάττετο
+                        <seg type="lemma" xml:id="app276">ὁ</seg><note type="apparatus" target="#app276">ὁ Pc Pa Be Pb Ma Ha Va] om. Pt Pd My Ab</note>
+                  <name type="person">Ἀδὰμ</name>, οὐκ εἶδεν, ὅτι ἀπὸ γῆς ἀνέστη· ὅτε μέντοι ἐγείρεται ἐν τῇ ἀναστάσει,
+                        <seg type="lemma" xml:id="app277">οἶδεν</seg><note type="apparatus" target="#app277">οἶδεν Pt Pc Pa Be Pb Pd Ma My Va Ab] εἶδεν Ha</note>, ὅτι χοῦν ἀποδυσάμενος ἐγείρεται· εἰ γὰρ καὶ ἑαυτὸν
+                        <seg type="lemma" xml:id="app278">μὴ</seg><note type="apparatus" target="#app278">μὴ Pt Pc Pa Pb Pd Ma My Va Ha Ab] οὐ Be</note>
+                  <seg type="lemma" xml:id="app279">βλέπει</seg><note type="apparatus" target="#app279">βλέπει Pt Pc Be Pb Ma My Ab] βλέπει Va² ; βλέπῃ Pa Pd Ha</note>
+                        ὁ νεκρός, ἀλλὰ τὸν πρὸ
+                        <seg type="lemma" xml:id="app280">ἑαυτοῦ</seg><note type="apparatus" target="#app280">ἑαυτοῦ Pa Be Pb Va Ha] αὐτοῦ Pt Pc Pd Ma My Ab</note>
+                        ὁρᾷ. βλέπομεν ἡμεῖς τοὺς τεθνηκότας καὶ εἰς χοῦν ἀναλυθέντας καὶ διʼ ὧν ὁρῶμεν παιδευόμεθα. οὐκ εἶδες πολλάκις θρασεῖς ἄνδρας καὶ
+                        <seg type="lemma" xml:id="app281">ὑπερηφάνους</seg><note type="apparatus" target="#app281">ὑπερηφάνους Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ὑπεριφάνους (orth.) My</note>, πῶς
+                        <seg type="lemma" xml:id="app282">ταπεινοὶ καὶ</seg><note type="apparatus" target="#app282">ταπεινοὶ καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        κατεσταλμένοι εἰσὶν ἐν τοῖς θανάτοις;
+                        <seg type="lemma" xml:id="app283">ἀπαγγέλλεται</seg><note type="apparatus" target="#app283">ἀπαγγέλλεται Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἀπαγγέλεται (orth.) My</note>
+                        θάνατος καὶ πάντων ἡ καρδία πτήσσει, πάντων ὑποπίπτει
+                        <seg type="lemma" xml:id="app284">τὸ φρόνημα</seg><note type="apparatus" target="#app284">τὸ φρόνημα Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>· καὶ φιλοσοφοῦμεν περὶ τά μνήματα, ὅταν
+                        <seg type="lemma" xml:id="app285">ἴδωμεν</seg><note type="apparatus" target="#app285">ἴδωμεν Pt Pc Pa Be Pb Pd Ma Ha Va] εἴδωμεν (orth.) My ; δῶμεν Ab</note>
+                  <note type="apparatus">add.] τὰ Pt Pc Pd Ma My Ab ; om. Pa Be Pb Va Ha</note>
+                  <seg type="lemma" xml:id="app287">ὀστέα</seg><note type="apparatus" target="#app287">ὀστέα Pt Pc Pa Be Pb Pd My Ha Va Ab] ὀστᾶ Ma</note>
+                  <seg type="lemma" xml:id="app288">γυμνὰ καὶ τὴν ἀνθρωπίνην φύσιν διαβεβρωμένην καὶ διαλελυμένην κατανοήσωμεν</seg><note type="apparatus" target="#app288">γυμνὰ … κατανοήσωμεν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>, εὐθέως πρὸς ἀλλήλους φιλοσοφοῦμεν·
+                        <quote type="direct">
+                     <seg type="lemma" xml:id="app289">ἴδε</seg>
+                            τί γινόμεθα
+                            <seg type="lemma" xml:id="app290">καὶ ποῦ ἀπερχόμεθα</seg>
+                  </quote><note type="apparatus" target="#app289">ἴδε Pa Be Pb Va Ha] om. Pt Pc Pd My Ab ; λέγοντες Ma</note><note type="apparatus" target="#app290">καὶ ποῦ ἀπερχόμεθα Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>·
+                        <seg type="lemma" xml:id="app291">καὶ</seg><note type="apparatus" target="#app291">καὶ Pc Pa Be Pb My Va] om. Pt Pd Ma Ha Ab</note>
+                  <seg type="lemma" xml:id="app292">φλυαροῦμεν</seg><note type="apparatus" target="#app292">φλυαροῦμεν Pa Be Pb Va Ha Pc My] om. Pt Pd Ma Ab</note>·
+                        <quote type="direct">
+                     <seg type="lemma" xml:id="app293">ἐξήλθομεν</seg>
+                            τῶν τάφων καὶ
+                            <seg type="lemma" xml:id="app294">ἐπελαθόμεθα</seg>
+                            τῆς ταπεινώσεως.</quote><note type="apparatus" target="#app293">ἐξήλθομεν Pt Pc Pa Be Pb Ma My Ha Va] ἐξήλθωμεν Pd Ab</note><note type="apparatus" target="#app294">ἐπελαθόμεθα Pt Pc Pa Be Pb Pd Ma My Ha Va] ἐπελαθώμεθα Ab</note>
+                        ἐν τῷ τάφῳ πρὸς τὸν πλησίον ἕκαστος ὧδέ
+                        <seg type="lemma" xml:id="app295">πη</seg><note type="apparatus" target="#app295">πη Pc Pa Be Pb Ma My Ha Va] πως Pt Pd Ab</note>
+                        φθέγγεται·
+                        <quote type="direct">ὤ τῆς ταλαιπωρίας. ὢ τῆς οἰκτρᾶς ἡμῶν ζωῆς. ὅρα τί γινόμεθα.</quote>
+                        καὶ
+                        <seg type="lemma" xml:id="app296">ὅλως</seg><note type="apparatus" target="#app296">ὅλως Pt Pc Pa Be Pb Pd My Ha Va Ab] ὅμως Ma</note>
+                        κἂν
+                        <seg type="lemma" xml:id="app297">φθεγγώμεθα</seg><note type="apparatus" target="#app297">φθεγγώμεθα Pt Pa Be Pb Pd Ma Ha Va Ab] φθεγγόμεθα (orth.) Pc My</note>
+                        καὶ ἁρπάζομέν
+                        <seg type="lemma" xml:id="app298">τι</seg><note type="apparatus" target="#app298">τι Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        καὶ
+                        <seg type="lemma" xml:id="app299">βοῶμεν καὶ</seg><note type="apparatus" target="#app299">βοῶμεν καὶ Pa Be Pb Va Ha] βοῶμέν τι καὶ Pt Pc Pd My Ab ; om. Ma</note>
+                        μνησικακοῦμεν.
+                        <seg type="lemma" xml:id="app300">καὶ</seg><note type="apparatus" target="#app300">καὶ Pc Pa Be Pb Ma My Ha Va] ἀλλʼ Pt Pd Ab</note>
+                        ἕκαστος ἁπλῶς οὕτω φιλοσοφεῖ, ὡς μέλλων πάντῃ τῇ κακίᾳ ἀποτάττεσθαι· καὶ ἔσω μὲν λόγοις φιλοσοφεῖ, ἔξω δὲ τοῖς ἔργοις θεομαχεῖ.
+                        <note type="apparatus">Ecl419 ends</note> διὰ τοῦτο ὁ θεὸς
+                        <seg type="lemma" xml:id="app302">πανταχοῦ</seg><note type="apparatus" target="#app302">πανταχοῦ Pa Be Pb Va Ha] πανταχῆ Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app303">παγῆναι</seg><note type="apparatus" target="#app303">παγῆναι Pt Pc Pa Be Pb Ma My Ha Va] πηγῆναι Pd Ab</note>
+                        τὰ μνήματα παρεσκεύασε τὰ ὑπομιμνήσκοντα ἡμᾶς τὴν ἑαυτῶν ἀσθένειαν·
+                        <pb n="336v"/>διὸ πᾶσα πόλις, πᾶσα κώμη πρὸ τῶν εἰσόδων
+                        <note type="apparatus">add.] τοὺς Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                        τάφους ἔχει.
+                        <note type="apparatus">Ecl419 starts</note> ἐπείγεταί τις εἰσελθεῖν εἰς πόλιν βασιλεύουσαν καὶ κομῶσαν πλούτῳ καὶ
+                        <seg type="lemma" xml:id="app306">δυναστείᾳ</seg><note type="apparatus" target="#app306">δυναστείᾳ Pa Be Pb Va Ha] δυναστείαις Pt Pc Pd Ma My Ab</note>
+                        καὶ τοῖς ἄλλοις ἀξιώμασι· καὶ πρὶν
+                        <seg type="lemma" xml:id="app307">ἴδῃ</seg><note type="apparatus" target="#app307">ἴδῃ Pt Pc Be Pb Pd Ma Ha Va Ab] ἴδει (orth.) Pa My</note>, ὃ φαντάζεται, βλέπει πρῶτον, ὃ γίνεται· τάφοι
+                        <seg type="lemma" xml:id="app308">πρὸ τῶν</seg><note type="apparatus" target="#app308">πρὸ τῶν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] πρωτῶν (orth.) My</note>
+                  <seg type="lemma" xml:id="app309">πυλῶν</seg><note type="apparatus" target="#app309">πυλῶν Pa Be Pb Va Ha] πόλεων Pt Pc Pd Ma My Ab</note>, τάφοι πρὸ τῶν ἀγρῶν· πανταχοῦ τὸ διδασκάλιον τῆς ταπεινώσεως ἡμῶν πρόκειται καὶ παιδευόμεθα πρῶτον, εἰς τί καταλήγομεν, καὶ τότε ὁρᾷν τὰ ἔσω φαντάσματα· καὶ οὐ τοῦτο μόνον, ἀλλὰ καὶ μέλλοντες εἰσέρχεσθαι πολλάκις εἰς βίου κοινωνίαν τῆς φύσεως τὴν
+                        <seg type="lemma" xml:id="app310">ἄκραν</seg><note type="apparatus" target="#app310">ἄκραν Pa Be Pb Va Ha] αὐτὴν Pt Pc Pd Ma My Ab</note>
+                        παιδευόμεθα ταπείνωσιν· ἀνὴρ πολλάκις, ἐπειδὰν γυναῖκα θέλῃ λαβεῖν, ὑπαγορεύει τῷ
+                        <seg type="lemma" xml:id="app311">νομογράφῳ</seg><note type="apparatus" target="#app311">νομογράφῳ Sav] τῷ νομῳ γράφει Pt Pa Pb Pd Ma Ha Va ; τῷ νόμῳ γράφει Be Ab ; τὸν νόμον γράφει Pc ; τὸν νόμων γράφει (orth.) My</note>
+                        τὰ προικῷα.
+                        <seg type="lemma" xml:id="app312">καὶ</seg><note type="apparatus" target="#app312">καὶ Pt Pc Pb Pd Ma My Va Ab] om. Pa Be Ha</note>
+                        οὐδέπω συνάφεια καὶ θάνατος εὐθὺς ἀναγράφεται· οὐδέπω τῆς
+                        <seg type="lemma" xml:id="app313">συμβιώσεως</seg><note type="apparatus" target="#app313">συμβιώσεως Pt Pc Pa Be Pd Ma My Ha Va Ab] συμβηώσεως (orth.) Pb</note>
+                  <seg type="lemma" xml:id="app314">ἀπέλαυσε</seg><note type="apparatus" target="#app314">ἀπέλαυσε Ab²] ἀπήλαυσε Pt Pc Pa Be Pb Pd Ma Ha ; om. My</note>
+                  <seg type="lemma" xml:id="app315">καὶ</seg><note type="apparatus" target="#app315">καὶ Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] del. Pb</note>
+                        τοῦ
+                        <note type="apparatus">add.] τοῦ Pb Va ; om. Pa Be Ha Pt Pc Pd Ma My Ab</note>
+                        γάμου
+                        <note type="apparatus">add.] ἀπήλαυσεν My ; om. Pa Be Pb Va Ha Pt Pc Pd Ma Ab</note>
+                        καὶ τὸν θάνατον εὐθέως ὁρίζεται· οὐδέπω εἶδε τὴν
+                        <seg type="lemma" xml:id="app318">γαμετὴν</seg><note type="apparatus" target="#app318">γαμετὴν Pa Be Pb Va Ha] γυναῖκα Pt Pc Pd Ma My Ab</note>
+                        καὶ θανάτου ψήφους καθʼ ἑαυτοῦ καὶ κατʼ ἐκείνης προϋποτίθεται καὶ γράφει τοιαῦτα· ἐὰν δὲ ἀποθάνῃ ὁ ἀνὴρ πρὸ τῆς γυναικὸς, ἐὰν ἡ γυνὴ πρὸ τοῦ ἀνδρὸς, τὸ καὶ τὸ
+                        <seg type="lemma" xml:id="app319">διατυποῦται</seg><note type="apparatus" target="#app319">διατυποῦται Pt Pc Pa Be Pb Pd Ma My Ha Va] διατυποῦνται Ab</note>. οὕτως ἔπηξαν οἱ ἀρχαῖοι νόμοι πανταχοῦ
+                        <seg type="lemma" xml:id="app320">τοῖς</seg><note type="apparatus" target="#app320">τοῖς Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                        πᾶσι τῆς φύσεως τὰ ὑπομνήματα· καὶ οὐ μόνον
+                        <seg type="lemma" xml:id="app321">περὶ τῶν ὄντων καὶ ζώντων</seg><note type="apparatus" target="#app321">περὶ … ζώντων Pt Pc Pa Be Pd My Ab] περὶ τῶν ὄντων καὶ τῶν ζώντων Pb Ha ; περὶ τῶν ὄντων καὶ τῶν τῶν ζώντων Va ; tr. περὶ τῶν ζώντων καὶ ὄντων Ma</note>
+                        αἱ τοῦ θα<pb n="337r" break="no"/>νάτου τίθενται ψῆφοι, ἀλλὰ
+                        <seg type="lemma" xml:id="app322">καὶ</seg><note type="apparatus" target="#app322">καὶ Pt Pc Pa Be Pb Pd Ma My Va Ab] om. Ha</note>
+                        κατὰ τῶν οὐδέπω γεγονότων. τί γάρ φησιν; ἐὰν δὲ τὸ
+                        <seg type="lemma" xml:id="app323">τεχθησόμενον</seg><note type="apparatus" target="#app323">τεχθησόμενον Pa Be Pb Va Ha] τεχθὲν Pt Pc Pd Ma My Ab</note>
+                        παιδίον
+                        <seg type="lemma" xml:id="app324">ἀποθάνῃ</seg><note type="apparatus" target="#app324">ἀποθάνῃ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἀποθάνει (orth.) My</note>. οὔπω ὁ καρπὸς καὶ ἡ ἀπόφασις ἔδραμεν. εἶτα ἐν μὲν τοῖς
+                        <seg type="lemma" xml:id="app325">γραμματείοις</seg><note type="apparatus" target="#app325">γραμματείοις Pc Pa Be Pb Ma My Ha Va] γραμματίοις (orth.) P Pd Ab</note>
+                        ἐπιγινώσκει τὴν φύσιν· ἐὰν δέ τι τῶν κατὰ ἄνθρωπον πάθῃ ἢ τὸ γύναιον ἀποθάνῃ, ἐπιλανθάνεται ὧν ἔγραψε καὶ ἕτερα τραγῳδίας
+                        <seg type="lemma" xml:id="app326">προφέρει</seg><note type="apparatus" target="#app326">προφέρει Pt Pc Pa Be Pb Pd Ma Ha Va Ab] προσφέρει My</note>
+                        ῥήματα·
+                        <quote type="direct">καὶ ταῦτα, φησὶν, ἔδει με παθεῖν; ταῦτα ἐγὼ
+                            <seg type="lemma" xml:id="app327">προσεδόκησα</seg>
+                            πάσχειν, καὶ ἀποστερεῖσθαι τῆς συζυγίας;</quote><note type="apparatus" target="#app327">προσεδόκησα Pt Pc Pa Be Pb Pd Ma Ha Va Ab] προσεδώκησα (orth.) My</note>
+                  <seg type="lemma" xml:id="app328">τί οὖν</seg><note type="apparatus" target="#app328">τί οὖν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>; ἐπελάθου
+                        <note type="apparatus">add.] καὶ Pb Va ; om. Pa Be Ha Pt Pc Pd Ma My Ab</note>
+                        ὧν
+                        <seg type="lemma" xml:id="app330">ἔγραψας</seg><note type="apparatus" target="#app330">ἔγραψας Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἔγραψες My</note>; καὶ ὅτε
+                        <seg type="lemma" xml:id="app331">μὲν</seg><note type="apparatus" target="#app331">μὲν Pt Pc Pa Be Pb Ma My Ha Va] om. Pd Ab</note>
+                        ἔξω ἦς τῶν πραγμάτων, ἐπεγίνωσκες τοὺς ὅρους τῆς φύσεως; ὅτε
+                        <seg type="lemma" xml:id="app332">δὲ</seg><note type="apparatus" target="#app332">δὲ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app333">περιέπεσας</seg><note type="apparatus" target="#app333">περιέπεσας Pa Be Ha] περιέπεσες Pt Pc Pb Pd My Va Ab</note>
+                        τοῖς πάθεσιν, ἐπελάθου τῶν νόμων τῆς φύσεως;
+                        <note type="apparatus">Ecl419 ends</note> ταῦτα
+                        <note type="apparatus">add.] οὖν Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                  <seg type="lemma" xml:id="app336">λέγεται</seg><note type="apparatus" target="#app336">λέγεται Pt Pc Pa Be Pd Ma My Ha Ab] λέγετε (orth.) Pb Va</note>
+                        εἰς σωφρονισμὸν ἁπάντων, εἰς τὸ πάντας πάντα φέρειν γενναίως τὰ προσπίπτοντα, εἰς τὸ μὴ ζημίαν ἡγεῖσθαι
+                        <seg type="lemma" xml:id="app337">τὰ τοῦ θεοῦ</seg><note type="apparatus" target="#app337">τὰ τοῦ θεοῦ Pa Be Pb Va Ha] tr. τοῦ θεοῦ τὰ Pt Pc Pd Ma My Ab</note>
+                        κρίματα. μὴ φιλοσόφει ἔξω τῶν παθῶν,
+                        <seg type="lemma" xml:id="app338">ἀλλʼ ὅταν ἐντὸς γένῃ τῶν παθῶν</seg><note type="apparatus" target="#app338">ἀλλʼ … παθῶν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] om. My</note>, τὴν μεγαλοψυχίαν ἐπίδειξαι· ὅταν λυπῇ, μνήσθητι τῶν λόγων, διʼ ὧν παραμυθῇ τὸν λυπούμενον. τίσι κεχρήμεθα λόγοις πρὸς τοὺς λυπουμένους; οὐ ταῦτα πρὸς αὐτοὺς φιλοσοφοῦμεν;
+                        <quote type="direct">ἀνθρώπινα ταῦτα
+                            <seg type="lemma" xml:id="app339">τὰ τῶν συμφορῶν</seg>· οὐ μόνος ὑπέστης
+                            <seg type="lemma" xml:id="app340">τὴν συμφορὰν</seg>, οὐ μόνος τοῦ θανάτου τὴν βίαν ὑπέμεινας· ταῦτα καὶ βασιλεῖς
+                            <pb n="337v"/>φέρουσιν, ἐζημιώθησαν πολλάκις ἄρχοντες, ζημιοῦνται καὶ δυνάσται· ἐπίγνωθι σεαυτοῦ τὴν
+                            <seg type="lemma" xml:id="app341">ψῆφον</seg>, ἄνθρωπος
+                            <seg type="lemma" xml:id="app342">εἶ</seg>· μετὰ πάντων
+                            <seg type="lemma" xml:id="app343">καὶ αὐτὸς</seg>
+                            τῶν κοινῶν τῆς φύσεως
+                            <seg type="lemma" xml:id="app344">ἀπολαύεις</seg>
+                            νόμων.</quote><note type="apparatus" target="#app339">τὰ τῶν συμφορῶν Pa Be Pb Va Ha] τῶν συμφορῶν Pt Pd Ma Ab ; τὰς συμφορὰς Pc My</note><note type="apparatus" target="#app340">τὴν συμφορὰν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app341">ψῆφον Pa Be Pb Va Ha] φύσιν Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app342">εἶ Pa Be Pb Va Ha] ὢν Pc My ; om. Pt Pd Ma Ab</note><note type="apparatus" target="#app343">καὶ αὐτὸς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app344">ἀπολαύεις Pa Be Ha Pt Pc Pd Ma My Ab] ἀπολάβεις Pb Va</note>
+               </p>
+            </div>
+            <div type="textpart" subtype="section" n="9">
+               <p>ταῦτα
+                        <seg type="lemma" xml:id="app345">καὶ τούτων πλείονα</seg><note type="apparatus" target="#app345">καὶ τούτων πλείονα Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        φθέγγῃ, ὅταν
+                        <seg type="lemma" xml:id="app346">ἄλλον</seg><note type="apparatus" target="#app346">ἄλλον Pt Pc Pa Be Pb Pd Ma My Ha Va] ἄλλων (orth.) Ab</note>
+                        παρακαλῇς.
+                        <seg type="lemma" xml:id="app347">ἢ</seg><note type="apparatus" target="#app347">ἢ Pa Be Pb Va Ha] εἰ Pt Pc Pd Ma My Ab</note>
+                        γὰρ ἄλλων μὲν διδάσκαλος γενναῖος
+                        <seg type="lemma" xml:id="app348">εἶ</seg><note type="apparatus" target="#app348">εἶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>, σεαυτῷ
+                        <seg type="lemma" xml:id="app349">δὲ</seg><note type="apparatus" target="#app349">δὲ Pt Pa Be Pb Pd Ma My Ha Va Ab] om. Pc</note>
+                  <seg type="lemma" xml:id="app350">οὐδὲ</seg><note type="apparatus" target="#app350">οὐδὲ Pa Be Pb Va Ha Pc My] οὔτε Pt Pd Ma ; om. Ab</note>
+                        οἰκτρὸς μαθητής· μεγάλης ἐστὶ καὶ γενναίας ψυχῆς, τὸ ἐν
+                        <seg type="lemma" xml:id="app351">τῇ</seg><note type="apparatus" target="#app351">τῇ Pb Pt Pc Pd Ma My Ab] om. Pa Be Ha Va</note>
+                        ἀκμῇ τῶν παθῶν φιλοσοφεῖν. εἴ τις δύναται ἐφʼ ἑκάστης συμφορᾶς ἢ λύπης ἢ ζημίας λέγειν·
+                        <quote>δίκαιος εἶ, κύριε, καὶ εὐθεῖς αἱ κρίσεις σου·<ref/>
+                  </quote>
+                        ζημιοῦται μὲν ὡς ἄνθρωπος, στεφανοῦται δὲ ὡς
+                        <seg type="lemma" xml:id="app352">φιλόθεος</seg><note type="apparatus" target="#app352">φιλόθεος Pt Pc Pa Be Pb Pd Ma My Ha Va] φιλόθεως (orth.) Ab</note>. ὁ βίος, ἀδελφοὶ,
+                        <seg type="lemma" xml:id="app353">πολλῆς</seg><note type="apparatus" target="#app353">πολλῆς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app354">γέμει</seg><note type="apparatus" target="#app354">γέμει Pt Pc Pa Be Pb Pd Ma Ha Va Ab] γέμη (orth.) My</note>
+                        δυσκολίας καὶ δεῖ πάντως
+                        <seg type="lemma" xml:id="app355">καὶ δίκαιον</seg><note type="apparatus" target="#app355">καὶ δίκαιον Pt Pc Pa Be Pb Pd Ma My Ha Va] om. Ab</note>
+                        καὶ ἄδικον καὶ εὐσεβῆ καὶ ἀσεβῆ θλίβεσθαι. ἀλλὰ πολλὴ
+                        <seg type="lemma" xml:id="app356">ἡ</seg><note type="apparatus" target="#app356">ἡ Pc Pa Be Pb Pd Ma My Ha Va Ab] om. P</note>
+                        διαφορά·
+                        <seg type="lemma" xml:id="app357">ἄλλο</seg><note type="apparatus" target="#app357">ἄλλο Pt Pc Pa Be Pb Pd Ma My Va Ab] ἄλλον Ha</note>
+                        γάρ ἐστιν, ὡς οἰκεῖον παιδεύεσθαι,
+                        <seg type="lemma" xml:id="app358">καὶ</seg><note type="apparatus" target="#app358">καὶ Pa Be Pb Va Ha Ma] om. Pt Pc Pd My Ab</note>
+                        ἄλλο, ὡς ἀλλότριον
+                        <seg type="lemma" xml:id="app359">μαστίζεσθαι</seg><note type="apparatus" target="#app359">μαστίζεσθαι Pt Pc Pa Be Pb Pd Ma Ha Va Ab] μαστήζεσθαι (orth.) My</note>.
+                        <seg type="lemma" xml:id="app360">τύπτεται υἱός, τύπτεται καὶ οἰκέτης</seg><note type="apparatus" target="#app360">τύπτεται … οἰκέτης Pa Be Ha] τύπτεται καὶ υἱός, τύπτεται καὶ οἰκέτης Pb Va ; τύπτεται καὶ οἰκέτης, τύπτεται καὶ υἱός Pt Pc Pd Ma My Ab</note>· ἀλλʼ ὁ μὲν ὡς δοῦλος ἁμαρτήσας, ὁ δὲ
+                        <seg type="lemma" xml:id="app361">ὡς ἐλεύθερος καὶ</seg><note type="apparatus" target="#app361">ὡς ἐλεύθερος καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                        ὡς υἱὸς ἐπιστροφῆς δεόμενος· οὐ ποιοῦσιν αἱ πληγαὶ τὴν ὁμοτιμίαν. οὐκ, ἐὰν πάθῃ εὐσεβὴς ἃ πάσχει ἀσεβὴς, ὁμότιμος γίνεται τοῦ ἀσεβοῦς· ἀλλὰ λογίζεται
+                        <seg type="lemma" xml:id="app362">τούτῳ</seg><note type="apparatus" target="#app362">τούτῳ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] τοῦτο (orth.) My</note>
+                  <seg type="lemma" xml:id="app363">ἡ</seg><note type="apparatus" target="#app363">ἡ Pt Pa Be Pb Pd Ma My Ha Va Ab] εἰ (orth.) Pc</note>
+                  <seg type="lemma" xml:id="app364">παιδεία</seg><note type="apparatus" target="#app364">παιδεία Pt Pc Pa Be Pb Pd Ma Ha Va Ab] παιδία (orth.) My</note>
+                        εἰς
+                        <seg type="lemma" xml:id="app365">θλῖψιν</seg><note type="apparatus" target="#app365">θλῖψιν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] θλῖψην (orth.) My</note>
+                        καὶ δοκιμασίαν, τῷ δὲ
+                        <seg type="lemma" xml:id="app366">ἀσεβεῖ</seg><note type="apparatus" target="#app366">ἀσεβεῖ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἀσεβῆ (orth.) My</note>
+                        εἰς
+                        <seg type="lemma" xml:id="app367">μάστιγας</seg><note type="apparatus" target="#app367">μάστιγας Pt Pc Pa Be Pb Pd Ma Ha Va Ab] μάστηγας My</note>
+                        καὶ τιμωρίαν. διὰ τοῦτο
+                        <seg type="lemma" xml:id="app368">ταύτας</seg><note type="apparatus" target="#app368">ταύτας Pa Be Va] ταυτας Ha ; ταὐτὰς Pb ; αὐτὰς Pt Pc Pd Ma My Ab</note>
+                        τὰς δυσκολίας εἰδὼς
+                        
+                     <ref>ὁ μακάριος
+                                Δαυῒδ
+                        περὶ μὲν τῶν δικαίων
+                                        λέγει·</ref><note type="apparatus">περὶ … λέγει Pt Pc Pa Be Pb Pd My Ha Va Ab] οὑτωσί πως φησιν Ma</note>
+                     <quote>πολλαὶ αἱ θλίψεις τῶν δικαίων.</quote>
+                  
+                        ἀλλʼ ὅρα 
+                     <ref>τὸ ἐπαγόμενον·</ref>
+                     <quote>καὶ ἐκ πασῶν αὐτῶν ῥύσεται αὐτοὺς ὁ κύριος.
+                            </quote>
+                  
+                  <seg type="lemma" xml:id="app370">οὔπω</seg><note type="apparatus" target="#app370">οὔπω Pa Be Pb Va Ha] οὐδέπω Pt Pc Pd Ma My Ab</note>
+                        εἶπε τὴν θλῖψιν καὶ ὑπέδειξε τὴν ἴασιν. περὶ δὲ τῶν ἐναντίων·
+                        <quote>πολλαὶ αἱ
+                            <seg type="lemma" xml:id="app371">μάστιγες</seg>
+                            τοῦ ἁμαρτωλοῦ·<ref/>
+                  </quote><note type="apparatus" target="#app371">μάστιγες Pt Pc Pa Be Pb Pd Ma Ha Va Ab] μάστηγαις (orth.) My</note>
+                        καὶ οὐδὲν τὸ ἐπαγόμενον.
+                        <quote>τῶν
+                            <seg type="lemma" xml:id="app372">δὲ</seg>
+                            δικαίων πολλαὶ μὲν αἱ θλίψεις, ἐκ δὲ πασῶν αὐτῶν ῥύσεται αὐτοὺς ὁ κύριος.<ref/>
+                  </quote><note type="apparatus" target="#app372">δὲ Pt Pc Pa Be Pb Pd Ma Ha Va Ab] om. My</note>
+                        ταῦτα δέ τις ἀκούων μὴ
+                        <seg type="lemma" xml:id="app373">ἑαυτοῦ</seg><note type="apparatus" target="#app373">ἑαυτοῦ Pa Be Pb Va Ha] ἑαυτὸν Pt Pc Pd Ma My Ab</note>
+                        ἀπογινωσκέτω μηδὲ λεγέτω·
+                        <quote type="direct">εἰ τοίνυν ὡς ἁμαρτωλὸς μαστίζομαι ἐλπίδα μὴ ἔχων, ἄκαρπός μοί ἐστιν ἡ παιδεία.</quote>
+                  <seg type="lemma" xml:id="app374">ἁμαρτωλὸν</seg><note type="apparatus" target="#app374">ἁμαρτωλὸν Pt Pc Pa Be Ma My Va Ab] ἁμαρτολὸν (orth.) Pb Pd Ha</note>
+                        γὰρ ἐκάλεσε νῦν ἡ γραφὴ
+                        <note type="apparatus">add.] οὐ Pa Be Ha ; om. Pb Va Pt Pc Pd Ma My Ab</note>
+                        τὸν
+                        <seg type="lemma" xml:id="app376">πάντη</seg><note type="apparatus" target="#app376">πάντη Pt Pc Pa Be Pb Pd Ma Ha Va Ab] πάντι (orth.) My</note>
+                        τῆς εὐσεβείας ἀλλότριον,
+                        <seg type="lemma" xml:id="app377">ἀλλʼ οὐ τὸν δίκαιον τὸν θλιβόμενον</seg><note type="apparatus" target="#app377">ἀλλʼ … θλιβόμενον Pt Pc Pb Pd My Va Ab] ἀλλʼ οὐ Ma ; ἀλλὰ τὸν θλιβόμενον Pa ; ἀλλὰ τὸν θλιβόμενον Ha Be</note>,
+                        <seg type="lemma" xml:id="app378">τὸν</seg><note type="apparatus" target="#app378">τὸν Pt Pa Be Pb Pd Ma Ha Va Ab] καὶ My ; καὶ Pc²</note>
+                        εὐσεβείας
+                        <note type="apparatus">add.] μὲν Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                        μετέχοντα, πράγμασι δὲ
+                        <seg type="lemma" xml:id="app380">ἀνθρωπίνοις</seg><note type="apparatus" target="#app380">ἀνθρωπίνοις Pt Pc Pa Be Pb Pd Ma My Va Ab] om. Ha</note>
+                        ὀλισθαίνοντα. ἐπεὶ ὅτι ἁμαρτωλοὺς ἐλεεῖ ὁ θεός, μεστὴ πᾶσα
+                        <seg type="lemma" xml:id="app381">ἡ</seg><note type="apparatus" target="#app381">ἡ Pt Pc Pd Ma My Ha Ab] om. Pa Be Pb Va</note>
+                        γραφὴ τῶν ἐνεχύρων τῆς τοῦ θεοῦ φιλανθρωπίας.
+                        
+                     <ref>φησὶ γάρ·</ref>
+                     <quote>Ζῶ ἐγὼ, λέγει κύριος
+                                , οὐ βούλομαι τὸν θάνατον τοῦ ἁμαρτωλοῦ,
+                                <seg type="lemma" xml:id="app383">ὡς τὸ ἐπιστρέψαι καὶ ζῆν αὐτόν</seg>.</quote><note type="apparatus">add.] ὅτι Pt Pc Pd Ma My Ab ; om. Pa Be Pb Va Ha</note><note type="apparatus" target="#app383">ὡς … αὐτόν Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                  
+                  <seg type="lemma" xml:id="app384">ὄμνυσιν</seg><note type="apparatus" target="#app384">ὄμνυσιν Pt Pc Pa Be Pb Pd My Ha Va Ab] ὤμνυσιν (orth.) Ma</note>
+                        ὁ θεὸς οὐχ ὡς ἑαυτῷ ἀπιστῶν, ἀλλὰ τὴν ἡμετέραν ἀπιστίαν εἰς πίστιν ἐκβιαζόμενος.
+                        <seg type="lemma" xml:id="app385">λεγέτω τοίνυν πᾶς ἄνθρωπος
+                                εἰς θλίψεις
+                                ἐξεταζόμενος</seg><note type="apparatus">εἰς θλίψεις Pa Be Pb Va Ha] ἐν θλίψει Pt Pc Pd Ma My</note><note type="apparatus" target="#app385">λεγέτω … ἐξεταζόμενος Pa Be Pb Va Ha Pt Pc Pd Ma My] om. Ab</note>·
+                        <quote>δίκαιος εἶ,
+                            <seg type="lemma" xml:id="app387">κύριε</seg>, καὶ εὐθεῖς αἱ κρίσεις σου·<ref/>
+                  </quote><note type="apparatus" target="#app387">κύριε Pt Pc Pa Be Pb Pd Ma My Va Ha] om. Ab</note>
+                        καὶ ὁμοῦ καὶ τὴν γενναίαν ἔδειξε ψυχὴν καὶ τὴν εὐσέβειαν οὐκ ἔλυσεν.
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="10">
+               <p>
+                        οἷος ἦν ὁ μακάριος
+                        <name type="person">Ἰὼβ</name>
+                        ὁ στρατηγήσας κατὰ πάν<pb n="338v" break="no"/>των τῶν παθῶν, ὁ πάντα νικὴσας τοῦ διαβόλου τὰ φόβητρα, ὁ πᾶσαν
+                        <seg type="lemma" xml:id="app388">αὐτοῦ</seg><note type="apparatus" target="#app388">αὐτοῦ Pt Pc Pa Pb Pd Ma My Va Ha Ab] αὐτῶν Be</note>
+                        τὴν μανίαν
+                        <seg type="lemma" xml:id="app389">ἐκλύσας</seg><note type="apparatus" target="#app389">ἐκλύσας Pt Pc Pa Be Pd Ma Va] ἑλκύσας Pb My Ha Ab</note>, ὁ
+                        <seg type="lemma" xml:id="app390">τῇ</seg><note type="apparatus" target="#app390">τῇ Pt Pa Be Pb Pd Ma Ha Va Ab] τῆς Pc My</note>
+                        στεῤῥότητι τῆς γνώμης τὰ κύματα
+                        <seg type="lemma" xml:id="app391">τοῦ διαβόλου</seg><note type="apparatus" target="#app391">τοῦ διαβόλου Pt Pc Pa Be Pb Pd My Ha Va Ab] αὐτοῦ Ma</note>
+                  <seg type="lemma" xml:id="app392">διαλύσας</seg><note type="apparatus" target="#app392">διαλύσας Pt Pc Pa Be Pb Pd Ma My Va Ab] καταλύσας Ha</note>, ὁ πάντων ὁμοῦ στερηθεὶς καὶ
+                        <seg type="lemma" xml:id="app393">τὸν</seg><note type="apparatus" target="#app393">τὸν Pt Pc Pa Be Pb Pd Ma Ha Va Ab] τῶν (orth.) My</note>
+                        πάντων κύριον οὐκ
+                        <seg type="lemma" xml:id="app394">ἀρνηθείς</seg><note type="apparatus" target="#app394">ἀρνηθείς Pt Pa Be Pb Pd Ma Ha Va Ab] ἀρνησάμενος Pc My</note>. ἀλλὰ τὰ ἐκείνου στρατηγήματα ἴδιον λήψεται λόγον·<note type="editorial">Verweis auf weitere Homilie.</note>
+                        καὶ γὰρ ἀληθῶς ἰδίου δεῖται καιροῦ πρὸς ἐξέτασιν, μὴ τῇ παραδρομῇ τῶν λόγων ὑβρίσωμεν τὰ
+                        <seg type="lemma" xml:id="app395">ἐκείνου</seg><note type="apparatus" target="#app395">ἐκείνου Pa Be Pb Va Ha] γενναία Pt Pc Pd Ma My Ab</note>
+                        παλαίσματα· ἐκεῖνα δὲ πρὸ ὀφθαλμῶν
+                        <seg type="lemma" xml:id="app396">ἔχωμεν</seg><note type="apparatus" target="#app396">ἔχωμεν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] ἔχ ω μεν Ha</note>, ἅπερ εἶπεν
+                        <seg type="lemma" xml:id="app397">
+                        ὁ γενναῖος ἐκεῖνος
+                                καὶ μέγας ἀγωνιστής</seg><note type="apparatus">ὁ γενναῖος ἐκεῖνος Pa Pb Ha Va] tr. ἐκεῖνος ὁ γενναῖος Be¹ ; ὁ γενναῖος ἐκεῖνος Be²</note><note type="apparatus" target="#app397">ὁ … ἀγωνιστής Pa Pb Ha Va Be] ὁ μέγας ἐκεῖνος καὶ γενναῖος ἀγωνιστής Pt Pc Pd Ma My Ab</note>· ἐπειδὴ γὰρ σφραγῖδα τοῖς εἰρημένοις
+                        <note type="apparatus">add.] ἐπιθεὶς οὑτωσί πως Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                        ἐπάγει
+                        <note type="apparatus">add.] καὶ Ma ; om. Pa Be Pb Va Ha Pt Pc Pd My Ab</note>. πάντων
+                        <note type="apparatus">add.] γὰρ Pt Pd Ab ; om. Pa Be Pb Va Ha Pc Ma My</note>
+                        γυμνωθεὶς ἑαυτὸν εὐσεβείας οὐκ ἐγύμνωσεν,
+                        <seg type="lemma" xml:id="app402">ἀλλά</seg><note type="apparatus" target="#app402">ἀλλά Pt Pc Pa Be Pb Pd My Ha Va Ab] om. Ma</note>
+                  
+                     <ref>φησιν
+                                ·</ref><note type="apparatus">add.] γἀρ Ma ; om. Pa Be Pb Va Ha Pt Pc Pd My Ab</note>
+                     <quote>ὁ κύριος ἔδωκεν, ὁ κύριος ἀφείλετο· ὡς τῷ κυρίῳ ἔδοξεν, οὕτω καὶ ἐγένετο.</quote>
+                  
+                        καλὸν τὸ
+                        ἔδοξε· παραχωρεῖ
+                        <seg type="lemma" xml:id="app404">τῇ αὐθεντίᾳ</seg><note type="apparatus" target="#app404">τῇ αὐθεντίᾳ Pc Pb Ha] τῇ αὐθεντίᾳ Va² ; τῇ αὐθεντείᾳ (orth.) Pc² ; τῇ αὐθεντείᾳ (orth.) Pt Pa Ma Va ; τὴν αὐθεντείαν Pd Ab</note>, οὐ περιεργάζεται τὴν διοίκησιν· οὐκ εἶπεν ὡς ἡμεῖς·
+                        <quote type="direct">διὰ τί νέοι ἀποθνήσκουσι καὶ γέροντες
+                            <seg type="lemma" xml:id="app405">ἑφθοὶ</seg>
+                            μένουσι; ποία διοίκησις αὕτη; ἐπιθυμεῖ
+                            <seg type="lemma" xml:id="app406">γέρων</seg>
+                            θανάτου λελυμένος ταῖς σαρξὶν ἐνδεής
+                            <seg type="lemma" xml:id="app407">τε</seg>
+                            χρημάτων καὶ
+                            <seg type="lemma" xml:id="app408">πάσης</seg>
+                     <seg type="lemma" xml:id="app409">ἄλλης</seg>
+                            παραμυθίας καὶ οὐ τυγχάνει
+                            <seg type="lemma" xml:id="app410">τῆς ἐπιθυμίας</seg>· καὶ παῖς
+                            <seg type="lemma" xml:id="app411">ἐπέραστον</seg>
+                     <seg type="lemma" xml:id="app412">ἔχων</seg>
+                            κάλλος
+                            <seg type="lemma" xml:id="app413">ποθεινὸς</seg>
+                     <seg type="lemma" xml:id="app414">τοῖς</seg>
+                            γονεῦσιν
+                            <seg type="lemma" xml:id="app415">ἄωρος</seg>
+                            ἁρπάζεται;</quote><note type="apparatus" target="#app405">ἑφθοὶ Pt Pc Pd Ma My Ab] om. Pa Be Pb Va Ha</note><note type="apparatus" target="#app406">γέρων Pt Pc Pa Be Pb Pd Ma Ha Va Ab] γέρον (orth.) My</note><note type="apparatus" target="#app407">τε Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app408">πάσης Pt Pc Pa Be Pb Pd Ma Ha Va Ab] πᾶσι (orth.) My</note><note type="apparatus" target="#app409">ἄλλης Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app410">τῆς ἐπιθυμίας Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app411">ἐπέραστον Pc Pa Be Pb Ma My Ha Va] ἐράσμιον Pt Pd Ab</note><note type="apparatus" target="#app412">ἔχων Pt Pc Pa Be Pb Pd Ma My Va Ha] om. Ab</note><note type="apparatus" target="#app413">ποθεινὸς Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ποθινὸς (orth.) My</note><note type="apparatus" target="#app414">τοῖς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note><note type="apparatus" target="#app415">ἄωρος Pa Be Pb Va Ha Pc] ἀώρως (orth.) P Ab ; ἄωρως (orth.) My ; ἀόρως (orth.) Pd Ma</note>
+                        μάθε μὴ τοιαῦτα ζητεῖν, μάθε λέγειν·
+                        <quote>τὰ κρίματά σου
+                            <pb n="339r"/>ἄβυσσος πολλή·<ref/>
+                  </quote>
+                        μάθε λέγειν·
+                        <quote>δίκαιος εἶ, κύριε, καί εὐθεῖς αἱ κρίσεις σου·<ref/>
+                  </quote>
+                        μάθε λέγειν·
+                        <quote>ὡς τῷ κυρίῳ ἔδοξεν, οὕτω καὶ ἐγένετο·<ref/>
+                  </quote>
+                        γνώριζε τὴν
+                        <seg type="lemma" xml:id="app416">αὐθεντίαν</seg><note type="apparatus" target="#app416">αὐθεντίαν Pc Pb Pd My Va] αὐθεντείαν (orth.) Pt Pa Be Ma Ha Ab ; αὐθεντείαν Pc² Pd²</note>, ἵνα γνωρίσῃς τὴν εὐσέβειαν.
+                    </p>
+            </div>
+            <div type="textpart" subtype="section" n="11">
+               <note type="editorial">Auf Grund der armenischen Übersetzung vermutet Lehmann, dass das Folgende ursprünglich zur Homilie CPG 4210 gehört.</note>
+               <p>Ἀλλʼ ἐπειδὴ παρενέπεσεν ὁ λόγος εἰς δόξαν τοῦ ἁγίου πνεύματος, εἴπωμέν τι καὶ τῶν δογματικῶν εἰς ἀσφάλειαν
+                        <seg type="lemma" xml:id="app417">ἡμετέραν</seg><note type="apparatus" target="#app417">ἡμετέραν Pt Pa Be Pb Pd Ma Va Ab] τὴν ἡμετέραν Ha ; ὑμετέραν (orth.) Pc My</note>
+                        καὶ βεβαίωσιν. ὥσπερ γὰρ
+                        
+                     <ref>ὁ
+                                Ἰὼβ
+                                εἰρηκὼς</ref>
+                     <quote>ὡς τῷ
+                                <seg type="lemma" xml:id="app418">κυρίῳ</seg>
+                                ἔδοξε
+                                
+                     </quote><note type="apparatus" target="#app418">κυρίῳ Pt Pc Pa Pb Pd Ma My Va Ha Ab] θεῷ Be</note><note type="apparatus">add.] οὕτω καὶ ἐγένετο Ma ; om. Pa Be Pb Va Ha Pt Pc Pd My Ab</note>
+                  
+                        τὴν
+                        <seg type="lemma" xml:id="app420">αὐθεντίαν</seg><note type="apparatus" target="#app420">αὐθεντίαν Pc Pb Va] αὐθεντείαν (orth.) Pt Pa Be Be Pd Ma My Ha Ab ; αὐθεντείαν Pc²</note>
+                        ἔδειξε
+                        <seg type="lemma" xml:id="app421">καὶ τὴν κυριότητα</seg><note type="apparatus" target="#app421">καὶ τὴν κυριότητα Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>, οὕτω καὶ
+                        
+                     <ref>
+                        οἱ ἀπόστολοι τὴν δεσποτικὴν
+                                αὐθεντίαν
+                                τοῦ ἁγίου πνεύματος ἐνδεικνύμενοι φασίν·</ref><note type="apparatus">αὐθεντίαν Pb Va] αὐθεντείαν Pt Pc Pa Be Pd Ma My Ha Ab</note>
+                     <quote>ἔδοξε
+                                
+                        <seg type="lemma" xml:id="app424">τῷ ἁγίῳ πνεύματι</seg>
+                                μηδὲν ἐπιτίθεσθαι
+                                <seg type="lemma" xml:id="app425">ὑμῖν</seg>
+                                πλὴν
+                                <seg type="lemma" xml:id="app426">τῶν</seg>
+                                ἐπάναγκες.</quote><note type="apparatus">add.] γὰρ Pt Pd My Ab ; om. Pa Be Pb Va Ha Pc Ma</note><note type="apparatus" target="#app424">τῷ ἁγίῳ πνεύματι Pt Pc Pa Be Pb Pd My Ha Va Ab] τῷ πνεύματι τῷ ἁγίῳ Ma</note><note type="apparatus" target="#app425">ὑμῖν Pt Pc Pa Be Pb Pd Ma My Va Ab] ἡμῖν Ha</note><note type="apparatus" target="#app426">τῶν Pt Pc Pa Pb Pd Ma My Va Ha Ab] τὸ Be</note>
+                  
+                  ἔδοξε
+                            <seg type="lemma" xml:id="app427">τῷ ἁγίῳ πνεύματι</seg><note type="apparatus" target="#app427">τῷ ἁγίῳ πνεύματι Pa Be Pb Va Ha] τῷ πνεύματι τῷ ἁγίῳ Pt Pc Pd Ma My Ab</note>.
+                        εἰ ὑπόκειται, διὰ τί αὐτῷ ἔδοξεν; εἰ
+                        <seg type="lemma" xml:id="app428">ὑπὸ νόμον</seg><note type="apparatus" target="#app428">ὑπὸ νόμον Pc Pa Be Ma My Ha] ὑπονόμον (orth.) Pt Pb Pd Va Ab</note>
+                        ἐστὶ τὸ πνεῦμα καὶ δουλεύει, πῶς ἔδοξε τῷ ὑποκειμένῳ; οὐχ ἃ
+                        <note type="apparatus">add.] τὰ Pb Va ; om. Pa Be Ha Pt Pc Pd Ma My Ab</note>
+                        τῳ βασιλεῖ δοκεῖ, ταῦτα
+                        <seg type="lemma" xml:id="app430">καὶ</seg><note type="apparatus" target="#app430">καὶ Pt Pc Pa Be Pd Ma My Ha Ab] om. Pb Va</note>
+                        γίνεται, μὴ τὰ τοῖς ἀρχομένοις παριστάμενα;
+                        
+                     <quote>ὡς
+                                <seg type="lemma" xml:id="app431">τῷ</seg>
+                                κυρίῳ ἔδοξε</quote><note type="apparatus" target="#app431">τῷ Pt Pc Pa Pb Pd Ma My Va Ha Ab] om. Be</note>
+                     <ref>φησὶν ὁ
+                                Ἰώβ,</ref>
+                  
+                  
+                     <quote>ἔδοξε τῷ ἁγίῳ πνεύματι</quote>
+                     <ref>φασὶν οἱ ἀπόστολοι.</ref>
+                  
+                        ὁμότιμος ἡ
+                        <seg type="lemma" xml:id="app432">λέξις</seg><note type="apparatus" target="#app432">λέξις Pt Pc Pa Be Pb Pd Ma Ha Va Ab] λέξης (orth.) My</note>
+                        τῆς
+                        <seg type="lemma" xml:id="app433">αὐθεντίας</seg><note type="apparatus" target="#app433">αὐθεντίας Va Pc] αὐθεντείας Pt Pa Be Pb Pd Ma My Ha Ab ; αὐθεντείας Pc²</note>, ἐπειδὴ ἀμέριστος ἡ δόξα τῆς βασιλείας. ἀλλʼ εὑρίσκει πάλιν ἡ κακία τῶν <name type="org">αἱρετικῶν</name> παρείσδυσιν·
+                        <quote type="direct">ἆρα γὰρ, ἐπειδὴ
+                            <seg type="lemma" xml:id="app434">εἶπον</seg>,
+                            
+                        <ref>
+                           φησὶν, οἱ ἀπόστολοι,</ref>
+                        ἔδοξε τῷ ἁγίῳ πνεύματι,
+                                    ἐπήγαγον δὲ,
+                                    καὶ ἡμῖν,
+                     
+                            παρὰ τοῦτο
+                            <seg type="lemma" xml:id="app436">αὐθεντίαν</seg>
+                            ἔχουσι θεότητος <name type="org">οἱ ἀπόστολοι</name>;</quote><note type="apparatus" target="#app434">εἶπον Pt Pc Pa Be Pb Pd Ma Ha Va Ab] εἶπων (orth.) My</note><note type="apparatus">φησὶν Pt Pc Be Pb Pd Ma My Ha Va Ab] φασὶν Pa</note><note type="apparatus" target="#app436">αὐθεντίαν Pc Pb Va] αὐθεντείαν Pc² ; αὐθεντείαν Pt Pa Be Pd Ma My Ha Ab</note>
+                        ταῦτα μελετάσθω, ἵνα μὴ ἀγυμνάστοις ψυχαῖς
+                        <seg type="lemma" xml:id="app437">ἐμβάλωσι</seg><note type="apparatus" target="#app437">ἐμβάλωσι Pt Pc Pa Be Pb Pd Ma My Va Ab] ἐμβάλλωσι Ha</note>
+                        τὸν ἰὸν αὐτῶν τῆς
+                        <seg type="lemma" xml:id="app438">ἀπειθείας</seg><note type="apparatus" target="#app438">ἀπειθείας Pt Pc Pa Be Pb Pd Ma Ha Va Ab] ἀπηθείας (orth.) My</note>, ἵνα μὴ ταῖς ἀκοαῖς τῶν ἀκεραίων
+                        <pb n="339v"/>αἱρετικὴν ἀσέβειαν
+                        <seg type="lemma" xml:id="app439">ἐγχέωσι</seg><note type="apparatus" target="#app439">ἐγχέωσι Pa Be Ha] ἐκχέωσι Pt Pc Pb Pd Ma My Va Ab</note>. τοιαῦτα γὰρ πολλάκις σεμνολογοῦσι·
+                        <quote type="direct">
+                      μηδέν
+                            σε, φησὶν
+                            , ἀδελφὲ, ξενίσῃ τῶν εἰρημένων.</quote><note type="apparatus">Cat2 starts</note><note type="apparatus">add.] ὁ αἱρετικός Cat2 ; om. Pa Be Pb Va Ha Pt Pc Pd Ma My Ab</note>
+                        ὡς ἀδελφὸν
+                        <note type="apparatus">add.] σε Cat2 ; om. Pa Be Pb Va Ha Pt Pc Pd Ma My Ab</note>
+                        καλεῖ καὶ ὡς πολέμιον ἀναιρεῖ.
+                        <quote type="direct">μὴ
+                            <seg type="lemma" xml:id="app443">θαυμάσῃς</seg>, φησὶν, εἰ
+                            <seg type="lemma" xml:id="app444">περὶ</seg>
+                            τοῦ ἁγίου πνεύματος
+                            
+                        <ref>
+                           εἶπον
+                           οἱ ἀπόστολοι·</ref>
+                        ἔδοξε τῷ ἁγίῳ πνεύματι·
+                     
+                     <seg type="lemma" xml:id="app446">ἀλλʼ ὅρα
+                                    καὶ
+                                    τὸ ἐπαγόμενον·
+                                    ἔδοξε τῷ ἁγίῳ πνεύματι
+                        </seg>
+                            καὶ ἡμῖν,
+                            <seg type="lemma" xml:id="app449">ἔδοξε τοῖς <name type="org">ἀποστόλοις</name>
+                        </seg>. ἆρα
+                            
+                            θεοὶ οἱ <name type="org">ἀπόστολοι</name>;
+                            <seg type="lemma" xml:id="app451">ἆρα θεοῦ ἔχουσι τὴν
+                                    αὐθεντείαν
+                        </seg>;
+                        </quote><note type="apparatus" target="#app443">θαυμάσῃς Pt Pc Pa Be Pb Pd Ma Ha Va Ab Cat2] θαυμάσις (orth.) My</note><note type="apparatus" target="#app444">περὶ Pa Be Pb Va Ha Pt Pc Pd Ma My Ab Cat2] ὑπὲρ Cat2</note><note type="apparatus">εἶπον Pt Pc Pa Be Pb Pd My Ha Va Ab Cat2] εἶπον Ma² ; εἶπαν Ma</note><note type="apparatus">καὶ Pa Pb Pd Va] om. Pt Pc Ma My Ab Cat2</note><note type="apparatus">ἔδοξε … πνεύματι Pt Pc Pa Pb Pd Ma My Va Ab] om. Cat2</note><note type="apparatus" target="#app446">ἀλλʼ … πνεύματι Pt Pc Pa Pb Pd Ma My Va Cat2] om. Ha Be</note><note type="apparatus" target="#app449">ἔδοξε τοῖς ἀποστόλοις Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] γάρ φησιν Cat2</note><note type="apparatus">add.] οὖν Cat2 ; om. Pa Be Pb Va Ha Pt Pc Pd Ma My</note><note type="apparatus">αὐθεντείαν Pt Pa Be Pb Pd Ma My Ha Ab] αὐθεντείαν Pc² ; αὐθεντίαν Va ; αὐθεντίαν Pc¹</note><note type="apparatus" target="#app451">ἆρα … αὐθεντείαν Pt Pa Be Pb Pd Ma My Ha Ab Pc Va] om. Cat2</note>
+                        ὅταν ταῦτα
+                        <seg type="lemma" xml:id="app453">λέγῃ</seg><note type="apparatus" target="#app453">λέγῃ Pt Pc Pa Be Pb Pd Ma Ha Va Cat2] λέγει (orth.) My Ab</note>
+                  <note type="editorial">Eine derartige Argumentation findet sich bei Eunomianern, cf. die vergleichbare, aber anders laufende Argumentation bei Bas., c.Eun. V (PG 29,741A)</note>
+                  <seg type="lemma" xml:id="app454">ὁ <name type="org">αἱρετικὸς</name>, ἡμεῖς</seg><note type="apparatus" target="#app454">ὁ αἱρετικὸς, ἡμεῖς Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab Cat2</note>
+                        ἀπὸ τῆς
+                        <seg type="lemma" xml:id="app455">ἁγίας</seg><note type="apparatus" target="#app455">ἁγίας Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] om. Cat2</note>
+                  <seg type="lemma" xml:id="app456">γραφῆς</seg><note type="apparatus" target="#app456">γραφῆς Pt Pc Pa Be Pb Pd My Ha Va Ab Cat2] πίστεως Ma</note>
+                        τὰ βέλη
+                        <seg type="lemma" xml:id="app457">προφέρωμεν</seg><note type="apparatus" target="#app457">προφέρωμεν Pa Be Pb Va Ha Pc My] προφέρομεν (orth.) Pt Pd Ab Cat2 ; προσφέρομεν Cat2 ; προφέρει ἡ γραφή Ma</note>·
+                        <quote>
+                     <seg type="lemma" xml:id="app458">τὰ γὰρ βέλη τοῦ δυνατοῦ ἠκονημένα ἐν καρδίᾳ τῶν ἐχθρῶν τοῦ βασιλέως πεμπόμενα</seg>.
+                            <ref/>
+                  </quote><note type="apparatus" target="#app458">τὰ … πεμπόμενα Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] om. Cat2</note>
+                        τί οὖν ἔστι πρὸς
+                        <seg type="lemma" xml:id="app459">αὐτὸν</seg><note type="apparatus" target="#app459">αὐτὸν Pc Pa Be Pb Ma My Ha Va] αὐτοὺς Pt Pd Ab Cat2</note>
+                        εἰπεῖν; εἰ
+                        <seg type="lemma" xml:id="app460">τὸ</seg><note type="apparatus" target="#app460">τὸ Pt Pc Pa Pb Pd Ma My Va Ha Ab] τῷ (orth.) Be</note>
+                        συνῆφθαι <name type="org">τοὺς ἀποστόλους</name> τῷ ἁγίῳ πνεύματι ἐλαττοῖ τοῦ πνεύματος τὴν
+                        <seg type="lemma" xml:id="app461">ἀξίαν</seg><note type="apparatus" target="#app461">ἀξίαν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] δόξαν Cat2</note>, οὐκοῦν
+                        <note type="apparatus">add.] καὶ Pa ; om. Be Pb Ha Va Pt Pc Pd Ma My Ab</note>
+                        τὸ συνῆφθαι
+                        <name type="person">
+                     Μωϋσῆν
+                  </name><note type="apparatus">Μωϋσῆν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] Μωσῆν Cat2</note>
+                        τῷ θεῷ ἐλαττοῖ τοῦ θεοῦ τὴν
+                        <seg type="lemma" xml:id="app464">ἀξίαν</seg><note type="apparatus" target="#app464">ἀξίαν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] δόξαν Cat2</note>.
+                        <seg type="lemma" xml:id="app465">οἷόν τι λέγω· ἐὰν μὴ μέγα νομίσῃς τὸ
+                                ἔδοξε τῷ ἁγίῳ πνεύματι<ref/>
+                        , διὰ τὸ συνῆφθαι <name type="org">τοὺς ἀποστόλους</name>, οὐκ ἄρα
+                                μεγάλην δυνήσῃ λέγειν
+                                οὐδὲ τὴν εἰς θεὸν πίστιν διὰ τὸ συνῆφθαι καὶ
+                                <name type="person">Μωϋσῆν</name>
+                                τῷ θεῷ</seg><note type="apparatus">μεγάλην δυνήσῃ λέγειν Pt Pc Pa Be Pb Pd Ma My Va Ab] tr. δυνήσῃ λέγειν μεγάλην Ha</note><note type="apparatus" target="#app465">οἷόν … θεῷ Pt Pc Pa Be Pb Pd Ma My Va Ab Ha] om. Cat2</note>. 
+                        
+                     <ref>
+                        λέγει
+                                γὰρ ἡ γραφή·</ref><note type="apparatus">λέγει Pa Be Pb Va Ha Pt Pc Pd Ma My Ab Cat2] λέγη (orth.) Cat2</note>
+                     <quote>ἐπίστευσεν ὁ λαὸς εἰς τὸν θεὸν καὶ εἰς
+                                <seg type="lemma" xml:id="app468">τὸν</seg>
+                        <name type="person">Μωϋσῆν</name>.</quote><note type="apparatus" target="#app468">τὸν Pa Be Pb Va Ha Ab] om. Pt Pc Pd Ma My Cat2</note>
+                  
+                        ἀλλὰ καὶ ἕτερον
+                        <seg type="lemma" xml:id="app469">προενέγκωμεν</seg><note type="apparatus" target="#app469">προενέγκωμεν Pa Be Pb Va Ha Cat2] προενέγκωμεν Be² ; προσενέγκωμεν Pt Pc Pd Ma My Ab ; προενέγκομεν (orth.) Be¹ ; προσενέγκομεν (orth.) Cat2</note>
+                        βέλος· εἰ καθαιρεῖ τοῦ πνεύματος τὴν ἀξίαν
+                        <seg type="lemma" xml:id="app470">συνημμένη</seg><note type="apparatus" target="#app470">συνημμένη Pa Be Pb Va Ha Pt Pc Pd Ma My Ab Cat2] συνηγμένη Cat2</note>
+                        ἡ δόξα <name type="org">τῶν ἀποστόλων</name>, ὑβρίζει
+                        <seg type="lemma" xml:id="app471">καὶ</seg><note type="apparatus" target="#app471">καὶ Pt Pc Pa Pb Pd My Ha Va Ab Cat2] om. Ma</note>
+                        τὸν θεὸν
+                        <seg type="lemma" xml:id="app472">καὶ ἐλαττοῖ αὐτοῦ τὴν ἀξίαν</seg><note type="apparatus" target="#app472">καὶ … ἀξίαν Pt Pc Pd Ma My Ab] om. Pa Be Pb Va Ha</note>
+                  <name type="person">Σαμουὴλ</name>
+                  <seg type="lemma" xml:id="app473">προσκείμενος</seg><note type="apparatus" target="#app473">προσκείμενος Pa Be Pb Va Ha Cat2] προκείμενος Pt Pc Pd Ma My Ab</note>·
+                        
+                     <ref>γέγραπται γάρ·</ref>
+                     <quote>καὶ ἐφοβή<pb n="340r" break="no"/>θη πᾶς
+                                <seg type="lemma" xml:id="app474">ὁ λαὸς</seg>
+                                τὸν κύριον καὶ τὸν
+                                <name type="person">Σαμουήλ</name>.</quote><note type="apparatus" target="#app474">ὁ λαὸς Pt Pc Pa Pb Pd My Ha Va Ab Cat2] ἄνθρωπος Ma</note>
+                  
+                        πάλιν καὶ τρίτον
+                        <seg type="lemma" xml:id="app475">ἄλλο</seg><note type="apparatus" target="#app475">ἄλλο Pc Pa Pb Ma My Ha Va Cat2] om. Pt Pd Ab</note>
+                        προσενέγκωμεν βέλος κατὰ τῆς ἀσεβείας. ἐλαττοῖ
+                        <seg type="lemma" xml:id="app476">τοῦ πνεύματος τοῦ ἁγίου</seg><note type="apparatus" target="#app476">τοῦ … ἁγίου Pa Be Pb Va Ha] τοῦ ἁγίου πνεύματος Pt Pc Pd Ma My Ab Cat2 ; τοῦ πνεύματος Cat2</note>
+                        τὴν ἀξίαν καὶ τὴν θεϊκὴν
+                        <seg type="lemma" xml:id="app477">αὐθεντείαν</seg><note type="apparatus" target="#app477">αὐθεντείαν Pt Pa Ma My Ha Ab Cat2] αὐθεντείαν Pc² ; αὐθεντίαν Pc Pb Va Cat2</note>
+                  <seg type="lemma" xml:id="app478">τὸ</seg><note type="apparatus" target="#app478">τὸ Pt Pc Pa Pb Ma My Ha Va Cat2] τῶ (orth.) Pd Ab</note>
+                        συνῆφθαι τῷ πνεύματι <name type="org">τοὺς ἀποστόλους</name>, ἐλαττοῖ
+                        <seg type="lemma" xml:id="app479">τοῦ θεοῦ τὴν ἀξίαν</seg><note type="apparatus" target="#app479">τοῦ … ἀξίαν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab Cat2] τὴν ἀξίαν τοῦ θεοῦ Cat2</note>
+                  <seg type="lemma" xml:id="app480">καὶ</seg><note type="apparatus" target="#app480">καὶ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab Cat2</note>
+                  <name type="person">Γεδεὼν</name>
+                  <seg type="lemma" xml:id="app481">προσκείμενος</seg><note type="apparatus" target="#app481">προσκείμενος Pt Pc Pa Pb Pd My Ha Va Ab Cat2] προκείμενος Ma</note>
+                        αὐτοῦ τῇ προσηγορία·
+                        
+                     <ref>ἐβόησε γὰρ
+                                πᾶς
+                                ὁ λαὸς
+                                πολεμῶν·</ref><note type="apparatus">πᾶς Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] ἅπας Cat2</note><note type="apparatus">πολεμῶν Pa Be Pb Va Ha Pt Pc Pd Ma My Ab] om. Cat2</note>
+                     <quote>
+                        <seg type="lemma" xml:id="app484">ῥομφαία</seg>
+                                τῷ κυρίῳ καὶ τῷ
+                                <name type="person">Γεδεών</name>.</quote><note type="apparatus" target="#app484">ῥομφαία Pa] ῥομφαίᾳ Pb Ha Va ; om. Pt Pc Pd Ma My Ab ; πόλεμος Cat2</note>
+                  
+                        ὥσπερ οὖν συνῆπται
+                        <name type="person">Μωϋσῆς</name>
+                        τῷ θεῷ οὐχ ὡς ὁμότιμος
+                        <seg type="lemma" xml:id="app485">τοῦ</seg><note type="apparatus" target="#app485">τοῦ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab Cat2</note>
+                        θεοῦ,
+                        <seg type="lemma" xml:id="app486">ἀλλʼ ὡς ὑπηρέτης θεοῦ</seg><note type="apparatus" target="#app486">ἀλλʼ … θεοῦ Pc Pa Ma My Ha Va Cat2] ἀλλʼ ὡς ὑπηρέτης Pt Pd Ab ; om. Pb</note>, καὶ
+                        <name type="person">Σαμουὴλ</name>
+                        τῷ θεῷ οὐχ ὡς ὁμότιμος
+                        <note type="apparatus">add.] τοῦ θεοῦ Ha ; θεοῦ Pd Ab ; om. Pa Be Pb Va Pt Pc Ma My Cat2</note>, ἀλλʼ ὡς προφήτης
+                        <note type="apparatus">add.] θεοῦ Ha ; om. Pa Be Va Pt Pc Pd Ma My Ab Cat2</note>,
+                        <seg type="lemma" xml:id="app489">καὶ</seg><note type="apparatus" target="#app489">καὶ Pc Pa Pb Pd Ma My Ha Va Ab Cat2] καὶ P²</note>
+                  <name type="person">Γεδεὼν</name>
+                        τῷ θεῷ οὐχ ὡς ὁμότιμος, ἀλλʼ ὡς στρατηγὸς τοῦ πολέμου, οὕτω
+                        <seg type="lemma" xml:id="app490">καὶ</seg><note type="apparatus" target="#app490">καὶ Pa Be Pb Va Ha Cat2] om. Pt Pc Pd Ma My Ab</note>
+                  <name type="org">οἱ ἀπόστολοι</name> τῷ πνεύματι ὡς κήρυκες τοῦ εὐαγγελίου.
+                        <seg type="lemma" xml:id="app491">γνώριζε</seg><note type="apparatus" target="#app491">γνώριζε Pc Pa Pb My Ha Va Cat2] γνωριζέτω Pt Pd Ma Ab</note>
+                        τοίνυν τὴν
+                        <seg type="lemma" xml:id="app492">αὐθεντείαν</seg><note type="apparatus" target="#app492">αὐθεντείαν Pt Pa Pd Ma My Ha Ab Cat2] αὐθεντείαν Pc² Cat2² ; αὐθεντίαν Pc Pb Va Cat2</note>
+                        καὶ μὴ
+                        <seg type="lemma" xml:id="app493">ὕβριζε</seg><note type="apparatus" target="#app493">ὕβριζε Pc Pa Pb My Ha Va Cat2] ὑβριζέτω Pt Pd Ma Ab</note>
+                        τοῦ πνεύματος τὴν ἀξίαν· 
+                        <note type="apparatus">Cat2 ends</note> γνώριζε τῆς ἁγίας τριάδος τὴν ἔνθεον θεολογίαν πατρὸς
+                        <seg type="lemma" xml:id="app495">καὶ</seg><note type="apparatus" target="#app495">καὶ Pt Pc Pa Pd Ma My Ha] om. Pb Va Ab</note>
+                        υἱοῦ καὶ ἁγίου πνεύματος. αὕτη ἐστὶν ἡ ἄκτιστος φύσις, ἡ ἀληθινὴ ἀξία, ἡ ἀμέριστος βασιλεία, ἡ ἄσχιστος τιμὴ, ἡ ἀδιαίρετος ἐλπίς, ἡ
+                        <seg type="lemma" xml:id="app496">ἀκατάληπτος</seg><note type="apparatus" target="#app496">ἀκατάληπτος Pt Pa Pb Pd Ma Ha Va Ab] ἀκατάλειπτος (orth.) Pc My</note>
+                        δόξα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος·
+                        <seg type="lemma" xml:id="app497">ᾗ</seg><note type="apparatus" target="#app497">ᾗ Pa Be Pb Va Ha] ᾧ Pt Pc Pd My Ab ; αὐτῶ Ma</note>
+                  <seg type="lemma" xml:id="app498">πρέπει πᾶσα</seg><note type="apparatus" target="#app498">πρέπει πᾶσα Pa Be Pb Va Ha] ἡ Pt Pc Pd Ma My Ab</note>
+                        δόξα,
+                        <seg type="lemma" xml:id="app499">τιμὴ</seg><note type="apparatus" target="#app499">τιμὴ Pa Be Pb Va Ha] om. Pt Pc Pd Ma My Ab</note>
+                  <seg type="lemma" xml:id="app500">καὶ προσκύνησις</seg><note type="apparatus" target="#app500">καὶ προσκύνησις Pa Be Pb Va Ha] καὶ τὸ κράτος νῦν καὶ ἀεὶ καὶ Pc My ; om. Pt Pd Ma Ab</note>
+                        εἰς τοὺς
+                        <note type="apparatus">add.] ἀτελευτήτους Pc My Ab ; om. Pa Be Pb Va Ha Pt Pd Ma</note>
+                        αἰῶνας
+                        <seg type="lemma" xml:id="app502">τῶν αἰώνων</seg><note type="apparatus" target="#app502">τῶν αἰώνων Pc Pa Pb My Ha Va] om. Pt Pd Ma Ab</note>.</p>
+               <p>Ἀμήν.</p>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>

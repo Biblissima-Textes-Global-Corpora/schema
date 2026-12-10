@@ -142,5 +142,13 @@
   "genre": "prose",
   "lang": "fro",
   "focus": "Critical edition with a long apparatus: the variants of the manuscripts C1, C2, C3 as notes of their own colour (off by default for a long text)"
+ },
+ {
+  "id": "pta-apparatus",
+  "corpus": "pta_data",
+  "src": "corpora/pta_data/data/pta0001/pta001/pta0001.pta001.pta-grcBibex.xml",
+  "genre": "prose",
+  "lang": "grc",
+  "focus": "Critical edition with an apparatus: lemma + variants per manuscript (om., add., tr., orth.), witness starts and lacunae, notes on variants"
  }
 ]

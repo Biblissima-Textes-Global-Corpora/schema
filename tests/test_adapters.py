@@ -208,3 +208,25 @@ def test_editor_proposals_of_wauchier():
     assert tree.xpath("//t:supplied[@reason='omitted']", namespaces=ns)
     tree2 = etree.parse(str(adapt.adapt("EditionLiSeintConfessor", src, ROOT / "out/_corr2.xml", **{"corr-del": "del"})))
     assert tree2.xpath("//t:del[.='en']", namespaces=ns) and not tree2.xpath("//t:surplus", namespaces=ns)
+
+
+PTA_APP = ROOT / "corpora/pta_data/data/pta0001/pta001/pta0001.pta001.pta-grcBibex.xml"
+
+@pytest.mark.skipif(not PTA_APP.exists(), reason="pta_data not cloned under corpora/")
+def test_pta_apparatus_usages(tmp_path):
+    """PTA critical apparatus: rdgGrp, no lem, empty lem, om./add./tr., sigla as abbr, witness markers, witDetail, notes on variants."""
+    ns = {"t": TEI[1:-1]}
+    tree = etree.parse(str(adapt.adapt("pta_data", PTA_APP, tmp_path / "pta.xml")))
+    assert not tree.xpath("//t:app | //t:rdg | //t:lem | //t:rdgGrp | //t:witDetail", namespaces=ns)
+    notes = ["".join(n.itertext()) for n in tree.xpath("//t:note[@type='apparatus']", namespaces=ns)]
+    assert len(notes) > 400
+    assert any(n.startswith("add.] ") for n in notes)                       # empty lemma
+    assert any("] om. " in n for n in notes)                                  # empty reading
+    assert any("] tr. " in n for n in notes)                                  # transposition
+    assert any(n.endswith("starts (1)") for n in notes)                       # witStart marker
+    assert any("lacuna starts" in n for n in notes)
+    assert any("(Pa: Blattausfall.)" in n for n in notes)                     # witDetail
+    ids = set(tree.xpath("//@xml:id"))
+    assert all(t[1:] in ids for t in tree.xpath("//t:note[@type='apparatus']/@target", namespaces=ns))
+    lem = tree.xpath("//t:encodingDesc/t:editorialDecl/t:p", namespaces=ns)[0]
+    assert "Pa = Parisinus gr. 759" in "".join(lem.itertext())                # the siglum is not repeated

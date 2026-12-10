@@ -44,7 +44,7 @@
             estoit <lb/>entrepris de grant enfermet<reg>é</reg><reg>, </reg>si aloit
             que<lb/>rant <name type="person">seint <reg>M</reg>artin</name> por a<reg>v</reg>oir
               sant<reg>é</reg> <expan>et </expan>a<reg>ï</reg>de, <lb/>car li seint
-            home <seg type="lemma" xml:id="app5"><reg>v</reg>i<reg>v</reg>oi<corr>en</corr>t</seg><note type="apparatus" target="#app5">vivoient] vivoient C1</note> encore adonc<reg>. </reg><lb/><name type="person">Seinz
+            home <seg type="lemma" xml:id="app5"><reg>v</reg>i<reg>v</reg>oi<surplus>en</surplus>t</seg><note type="apparatus" target="#app5">vivoient] vivoient C1</note> encore adonc<reg>. </reg><lb/><name type="person">Seinz
               <reg>B</reg>rices</name> estoit lors d<reg>y</reg>acres. <expan>et </expan>si estoit <lb/>en la place ou cil demandoit
             le seint <seg type="lemma" xml:id="app6">arche<lb/><reg>v</reg>esqe</seg><note type="apparatus" target="#app6">arche vesqe] evesqe C2</note>. Qant <name type="person">seinz <reg>B</reg>rices</name> l'o<reg>ï</reg><reg>, </reg>il li dist : <quote type="direct"> Se <lb/>tu le <reg>v</reg>ius conoistre,
               regarde de loing<reg>, </reg>car <lb/>il est
@@ -143,7 +143,7 @@
             <hi rend="initial">E</hi><reg>i</reg>nsint fu aemplie la parole <name type="person">seint <lb/><reg>M</reg>artin</name>: qi li dist q'il a<reg>v</reg>eroit
             <expan>mout</expan> <lb/>de paines <expan>et </expan>de ad<reg>v</reg>ersitez en l'e<reg>v</reg>es<lb/>chi<reg>é</reg> <expan>et </expan>en la
             signorie. Qant <name type="person">seinz <reg>B</reg>rices</name> fu <lb/>
-            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tours, ville du centre de la France.</note>. <expan>et </expan><seg type="lemma" xml:id="app18"><corr>chaciez</corr></seg><note type="apparatus" target="#app18">chaciez] sachiez C1</note>, li citoi<expan>en</expan> <lb/>firent
+            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tours, ville du centre de la France.</note>. <expan>et </expan><seg type="lemma" xml:id="app18"><supplied reason="omitted">chaciez</supplied></seg><note type="apparatus" target="#app18">chaciez] sachiez C1</note>, li citoi<expan>en</expan> <lb/>firent
             arce<reg>v</reg>esqe de <name type="person" xml:id="justien"><reg>J</reg>ustinien</name><note type="person" target="#justien">Évêque de Tours, successeur de saint Brice suite à son exil.</note>. <expan>et </expan><name type="person">seinz
               <reg>B</reg>rice</name>s <lb/>s'en ala a <name type="place" xml:id="rome"><reg>R</reg>ome</name><note type="place" target="#rome">Ville italienne, capitale de l'empire romain d'occident.</note> a l'apostole<reg>, </reg>si li conta tout <lb/>em plorant coment
               l'oe<reg>v</reg>re de lui estoit a<lb/>lee. <expan>et </expan>si li dist qe ce estoit a bon

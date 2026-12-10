@@ -195,3 +195,16 @@ def test_variants_become_apparatus_notes():
     assert all(n.get("target")[1:] in ids for n in notes if n.get("target")), "a note points to a lemma that is not there"
     decl = " ".join(tree.xpath("string(//t:editorialDecl)", namespaces=ns).split())
     assert decl.startswith("Variants:") and "C3 =" in decl
+
+
+@pytest.mark.skipif(not (ROOT.parent / "EditionLiSeintConfessor/data/jns915.jns1743.ciham-fro1.xml").exists(), reason="Wauchier data not cloned next to this repository")
+def test_editor_proposals_of_wauchier():
+    """corr type=del (the editor removes text) -> surplus, so a plain-text export no longer reads it; corr type=add -> supplied (omitted)."""
+    ns = {"t": TEI[1:-1]}
+    src = ROOT.parent / "EditionLiSeintConfessor/data/jns915.jns1743.ciham-fro1.xml"
+    tree = etree.parse(str(adapt.adapt("EditionLiSeintConfessor", src, ROOT / "out/_corr.xml")))
+    assert not tree.xpath("//t:corr[@type]", namespaces=ns)
+    assert any("".join(s.itertext()) == "en" for s in tree.xpath("//t:surplus", namespaces=ns))
+    assert tree.xpath("//t:supplied[@reason='omitted']", namespaces=ns)
+    tree2 = etree.parse(str(adapt.adapt("EditionLiSeintConfessor", src, ROOT / "out/_corr2.xml", **{"corr-del": "del"})))
+    assert tree2.xpath("//t:del[.='en']", namespaces=ns) and not tree2.xpath("//t:surplus", namespaces=ns)

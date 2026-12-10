@@ -4,6 +4,8 @@
   <xsl:import href="../common/normalize.xsl"/>
   <xsl:import href="../modules/lists-to-notes.xsl"/>
   <!-- PTA: CC-BY fallback for files whose header states no licence (maintainers); version 4.0 assumed -->
+  <!-- the editor's preface (German or English) is not part of the text: it is dropped -->
+  <xsl:template match="tei:div[@type = 'praefatio']"/>
   <xsl:param name="app-lem-sigla" select="true()" as="xs:boolean"/>
   <xsl:param name="licence-target" select="'https://creativecommons.org/licenses/by/4.0/'"/>
   <xsl:param name="licence-label" select="'CC BY'"/>

@@ -233,12 +233,21 @@ def test_pta_apparatus_usages(tmp_path):
 
 
 def test_first_language_is_the_one_of_the_text(tmp_path):
-    """A Greek edition with a German preface, or declared 'eng grc' in the header, is Greek: the first language is the one of the edition div."""
+    """A Greek edition with a German commentary, or declared 'eng grc' in the header, is Greek: the first language is the one of the edition div."""
     ns = {"t": TEI[1:-1]}
     src = tmp_path / "in.xml"
     src.write_text(f'''<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>t</title></titleStmt><publicationStmt><p>x</p></publicationStmt><sourceDesc><p>x</p></sourceDesc></fileDesc>
       <profileDesc><langUsage><language ident="eng">English</language><language ident="grc">Greek</language></langUsage></profileDesc></teiHeader>
-      <text><body><div type="praefatio" xml:lang="deu"><p>Einleitung</p></div><div type="edition" xml:lang="grc" n="urn:x"><p>λόγος</p></div></body></text></TEI>''', encoding="utf-8")
+      <text><body><div type="commentary" xml:lang="deu"><p>Einleitung</p></div><div type="edition" xml:lang="grc" n="urn:x"><p>λόγος</p></div></body></text></TEI>''', encoding="utf-8")
     tree = etree.parse(str(adapt.adapt("pta_data", src, tmp_path / "out.xml")))
     langs = tree.xpath("//t:profileDesc/t:langUsage/t:language/@ident", namespaces=ns)
     assert langs[0] == "grc" and set(langs) == {"grc", "en", "de"}
+
+
+def test_pta_preface_is_dropped(tmp_path):
+    ns = {"t": TEI[1:-1]}
+    src = tmp_path / "in.xml"
+    src.write_text('''<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>t</title></titleStmt><publicationStmt><p>x</p></publicationStmt><sourceDesc><p>x</p></sourceDesc></fileDesc></teiHeader>
+      <text><body><div type="praefatio" xml:lang="deu"><p>Einleitung</p></div><div type="edition" xml:lang="grc" n="urn:x"><p>λόγος</p></div></body></text></TEI>''', encoding="utf-8")
+    tree = etree.parse(str(adapt.adapt("pta_data", src, tmp_path / "out.xml")))
+    assert not tree.xpath("//t:div[@type='praefatio']", namespaces=ns) and "Einleitung" not in "".join(tree.xpath("//t:text//text()", namespaces=ns))

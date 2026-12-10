@@ -139,8 +139,8 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-a--add[data-place^="above"]::after, .tx-a--add[data-place^="sup"]::after, .tx-a--add[data-place^="over"]::after { content: '´'; }
 .tx-a--supplied::before, .tx-a--supplied::after, .tx-a--surplus::before, .tx-a--surplus::after, .tx-a--del::before, .tx-a--del::after,
 
-/* editorial resolution of the source (expanded, corrected, regularised): italic with a dashed underline */
-.tx-a--expan, .tx-a--abbr, .tx-a--corr, .tx-a--reg { font-style: italic; text-decoration: underline dashed var(--k); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+/* editorial resolution of the source: expansion and normalisation are italic with a dashed underline; a correction stays upright on a soft green ground with a solid underline, so it reads as a change and not as emphasis */
+.tx-a--expan, .tx-a--abbr, .tx-a--reg { font-style: italic; text-decoration: underline dashed var(--k); text-underline-offset: .22em; text-decoration-thickness: 1px; }
 
 /* ------------------------------------------------------------------ margin notes */
 .tx-rail { position: relative; font-family: var(--bt-font-ui); font-size: var(--bt-fs-sm); min-height: 100%; }
@@ -232,3 +232,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .bt-ref[data-kind="note"] { text-decoration: none; }
 .tx-chip--app { --c: var(--tx-app); --c-bg: var(--tx-app-bg); } .tx-feat__item--app { --k: var(--tx-app); }
 html:not(.app-on) .bt-entries[data-kind="app"] .bt-entry:not(.is-active):not(.tx-pop) { display: none; }
+
+.tx-a--corr { font-style: normal; text-decoration: none; background: var(--tx-corr-bg); box-shadow: inset 0 -.12em 0 var(--tx-corr); padding-inline: .06em; border-radius: 2px; }
+.tx-a--corr:hover, .tx-a--corr.is-active { background: color-mix(in srgb, var(--tx-corr-bg) 60%, var(--tx-corr)); }

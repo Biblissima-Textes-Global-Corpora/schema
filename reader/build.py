@@ -60,9 +60,9 @@ LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-l
 <dt><span class="tx-a tx-a--unclear">a\u0323b\u0323c\u0323</span></dt><dd>unclear letters</dd>
 <dt><span class="tx-a tx-a--gap">[.3]</span> <span class="tx-a tx-a--gap">[---]</span></dt><dd>lost characters: counted, or unknown</dd>
 <dt><span class="tx-a tx-a--gap">...</span></dt><dd>illegible characters</dd>
-<dt><span class="tx-a tx-a--expan">abc</span></dt><dd>expanded abbreviation</dd>
-<dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
-<dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
+<dt><span class="tx-a tx-a--expan">abc</span></dt><dd>expansion of an abbreviation</dd>
+<dt><span class="tx-a tx-a--corr">abc</span></dt><dd>correction by the editor</dd>
+<dt><span class="tx-a tx-a--reg">abc</span></dt><dd>normalisation of the spelling</dd>
 <dt><span class="bt-ref" data-kind="note">1</span></dt><dd>note in the margin (editorial, or about a person or place)</dd>
 <dt class="tx-legend__app"><span class="bt-ref" data-kind="app" data-l="a">abc</span></dt><dd class="tx-legend__app">reading of the edition with variants of the manuscripts (sigla in the margin note)</dd>
 <dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>

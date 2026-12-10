@@ -93,7 +93,7 @@
       <f kind="note"     n="{count($t//note[not(@type = 'apparatus')])}" label="Editorial notes"/>
       <f kind="app"      n="{count($t//note[@type = 'apparatus'])}"    label="Variant readings"/>
       <f kind="corr"     n="{count($t//corr)}"                         label="Corrections"/>
-      <f kind="reg"      n="{count($t//reg)}"                          label="Regularised spellings"/>
+      <f kind="reg"      n="{count($t//reg)}"                          label="Normalisations"/>
       <f kind="expan"    n="{count($t//expan) + count($t//abbr)}"      label="Abbreviations"/>
       <f kind="supplied" n="{count($t//supplied)}"                     label="Supplied text"/>
       <f kind="gap"      n="{count($t//gap)}"                          label="Gaps and lacunae"/>
@@ -281,7 +281,7 @@
 
   <!-- Leiden conventions, drawn by the stylesheet: [lost]  ⟨omitted⟩  {surplus}  ⟦erased⟧  \added/  (expanded)  dotted letters = unclear -->
   <xsl:template match="corr | reg | expan | abbr | add | del | supplied | unclear | surplus">
-    <span class="tx-a tx-a--{local-name()}" title="{local-name()}{(@reason, @place)[1] ! concat(' (', ., ')')}">
+    <span class="tx-a tx-a--{local-name()}" title="{(map{'expan': 'Expansion', 'abbr': 'Abbreviation', 'corr': 'Correction', 'reg': 'Normalisation', 'add': 'Addition', 'del': 'Deletion', 'supplied': 'Supplied text', 'unclear': 'Unclear reading', 'surplus': 'Surplus text'})(local-name())}{(@reason, @place)[1] ! concat(' (', ., ')')}">
       <xsl:call-template name="lang-attr"/>
       <xsl:if test="@reason"><xsl:attribute name="data-reason" select="@reason"/></xsl:if>
       <xsl:if test="@place"><xsl:attribute name="data-place" select="@place"/></xsl:if>

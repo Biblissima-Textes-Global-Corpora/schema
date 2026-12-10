@@ -27,7 +27,7 @@
 
   <!-- 'manuscript' shows line breaks as lines by default -->
   <xsl:param name="genre" select="'prose'"/>
-  <xsl:param name="toc-max" select="160" as="xs:integer"/>
+  <xsl:param name="toc-max" select="600" as="xs:integer"/>
 
   <xsl:key name="by-id" match="*" use="generate-id()"/>
 
@@ -117,19 +117,32 @@
     </div>
   </xsl:template>
 
-  <!-- table of contents: divisions with a heading or a label, two levels below the edition -->
+  <!-- table of contents: the divisions that have a heading or a label, three levels below the edition (the edition div is not a level) -->
   <xsl:template name="toc">
-    <xsl:variable name="entries" select="(text/body//div[not(@type = 'edition')][head or @n or @subtype][count(ancestor::div) le 3])"/>
+    <xsl:variable name="entries" select="text/body//div[not(@type = 'edition')][head or @n or @subtype][count(ancestor::div[not(@type = 'edition')]) le 2]"/>
     <nav class="tx-toc" aria-label="Contents">
+      <xsl:if test="empty($entries)"><xsl:attribute name="hidden" select="'hidden'"/></xsl:if>
       <ol>
         <xsl:for-each select="subsequence($entries, 1, $toc-max)">
-          <li class="tx-toc__d{count(ancestor::div)}">
-            <a href="#d-{generate-id(.)}"><xsl:call-template name="div-label"/></a>
+          <li class="tx-toc__d{1 + count(ancestor::div[not(@type = 'edition')])}">
+            <a href="#d-{generate-id(.)}"><xsl:call-template name="toc-label"/></a>
           </li>
         </xsl:for-each>
         <xsl:if test="count($entries) gt $toc-max"><li class="tx-toc__more">… <xsl:value-of select="count($entries) - $toc-max"/> more</li></xsl:if>
       </ol>
     </nav>
+  </xsl:template>
+
+  <!-- the same kind of label for every division: "type n", plus the heading when there is one -->
+  <xsl:template name="toc-label">
+    <xsl:variable name="kind" select="string-join((@subtype, @type)[. != '' and not(. = ('textpart', 'edition'))][1 to 1], '')"/>
+    <xsl:variable name="n" select="string(@n[not(. = ('text', 'body', 'main'))])"/>
+    <xsl:variable name="struct" select="if ($n != '' and $kind != '' and starts-with($n, $kind)) then $n else normalize-space(concat($kind, ' ', $n))"/>
+    <xsl:variable name="h" select="normalize-space(string-join(head[1]//text()[not(ancestor::note)], ''))"/>
+    <xsl:variable name="h-short" select="if (string-length($h) gt 48) then concat(substring($h, 1, 46), '…') else $h"/>
+    <xsl:value-of select="if ($h != '' and $struct != '' and $n != '') then concat($struct, ' · ', $h-short)
+                          else if ($h != '') then $h-short
+                          else $struct"/>
   </xsl:template>
 
   <xsl:template name="div-label">

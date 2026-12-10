@@ -59,7 +59,7 @@
 .tx-feat__item--unclear { --k: var(--tx-unclear); } .tx-feat__item--add { --k: var(--tx-add); } .tx-feat__item--del { --k: var(--tx-del); }
 .tx-feat__item--stage { --k: var(--tx-stage); } .tx-feat__item--speaker { --k: var(--tx-speaker); } .tx-feat__item--lb { --k: var(--bt-ink-faint); } .tx-feat__item--pb { --k: var(--bt-blue); }
 
-.tx-toc ol { list-style: none; margin: 0; padding: 0; }
+.tx-toc ol { list-style: none; margin: 0; padding: 0; max-height: 60vh; overflow-y: auto; }
 .tx-toc a { display: block; padding: 2px 4px; border-radius: 3px; color: var(--bt-ink-soft); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tx-toc a:hover { background: var(--bt-blue-soft); color: var(--bt-navy); }
 .tx-toc a.is-current { background: var(--bt-blue-soft); color: var(--bt-navy); font-weight: 600; }

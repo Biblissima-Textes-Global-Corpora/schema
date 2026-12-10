@@ -138,9 +138,11 @@ def main():
             doc = etree.fromstring(body.encode("utf-8"), etree.HTMLParser(encoding="utf-8")).find(".//div[@class='tx-doc']")
             parts = {c.get("class").split()[0]: c for c in doc}
             def ser(e): return etree.tostring(e, encoding="unicode", method="html")
-            side = ('<section><h2>Find in the text</h2>%s</section><section><h2>Contents</h2>%s</section><section><h2>About this edition</h2>%s</section>'
-                    % (ser(parts["tx-feat"]), ser(parts["tx-toc"]), ser(parts["tx-meta"])))
-            side = side.replace('<section><h2>Contents</h2>', LEGEND + '<section><h2>Contents</h2>', 1)
+            toc = parts["tx-toc"]
+            toc_sec = '' if toc.get("hidden") is not None else '<section><h2>Contents</h2>%s</section>' % ser(toc)
+            side = ('<section><h2>Find in the text</h2>%s</section>%s<section><h2>About this edition</h2>%s</section>'
+                    % (ser(parts["tx-feat"]), toc_sec, ser(parts["tx-meta"])))
+            side = side.replace('</section><section><h2>Contents</h2>', '</section>' + LEGEND + '<section><h2>Contents</h2>', 1) if toc_sec else side.replace('</section><section><h2>About this edition</h2>', '</section>' + LEGEND + '<section><h2>About this edition</h2>', 1)
             page = page.replace('<aside class="tx-side" aria-label="Text information"></aside>', '<aside class="tx-side" aria-label="Text information">%s</aside>' % side)
             inner = '<div class="tx-doc">%s%s</div>' % (ser(parts["tx-text"]), ser(parts["tx-rail"]))
             # tx-doc must not break the grid: its children sit directly in .tx-reader

@@ -231,7 +231,8 @@ a.tx-aside__n { text-decoration: none; cursor: pointer; } a.tx-aside__n:hover { 
 
 /* critical apparatus: the variants of the manuscripts, a note of its own colour; the lemma it is about is dotted */
 .tx-a--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
-.tx-nref--app { background: var(--tx-app-bg); color: var(--tx-app); }
+.tx-nref--app { background: none; color: var(--tx-app); padding: 0 .12em; margin-inline: .05em; font-size: .72em; font-style: normal; font-weight: 700; border-radius: 2px; }
+.tx-nref--app:hover, .tx-nref--app.is-active { background: var(--tx-app-bg); }
 .tx-lemma { text-decoration: underline dotted var(--tx-app); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .tx-aside--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
 .tx-aside--app .tx-aside__b { border-inline-start-color: var(--tx-app); }

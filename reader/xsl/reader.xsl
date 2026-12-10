@@ -237,7 +237,7 @@
 
   <!-- ===================================================================== editorial interventions -->
   <xsl:template match="note[@type = 'apparatus']">
-    <a class="tx-a tx-a--app tx-nref tx-nref--app" id="r-{generate-id()}" href="#s-{generate-id()}" data-aside="{generate-id()}" title="variant readings"><xsl:number level="any" count="note[@type = 'apparatus']" from="body"/></a>
+    <a class="tx-a tx-a--app tx-nref tx-nref--app" id="r-{generate-id()}" href="#s-{generate-id()}" data-aside="{generate-id()}" title="variant readings"><xsl:number level="any" count="note[@type = 'apparatus']" from="div[not(@type = 'edition')][not(ancestor::div[not(@type = 'edition')])]" format="a"/></a>
   </xsl:template>
   <xsl:template match="note">
     <a class="tx-a tx-a--note tx-nref" id="r-{generate-id()}" href="#s-{generate-id()}" data-aside="{generate-id()}"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></a>
@@ -312,7 +312,7 @@
       <xsl:with-param name="kind" select="'app'"/>
       <xsl:with-param name="label" select="''"/>
       <xsl:with-param name="body">
-        <a class="tx-aside__n tx-aside__n--app" href="#r-{generate-id()}" title="Back to the text"><xsl:number level="any" count="note[@type = 'apparatus']" from="body"/></a>
+        <a class="tx-aside__n tx-aside__n--app" href="#r-{generate-id()}" title="Back to the text"><xsl:number level="any" count="note[@type = 'apparatus']" from="div[not(@type = 'edition')][not(ancestor::div[not(@type = 'edition')])]" format="a"/></a>
         <span class="tx-app__lem"><xsl:value-of select="substring-before($txt, ']')"/></span><span class="tx-app__br">]</span>
         <xsl:for-each select="tokenize(substring-after($txt, ']'), '\s;\s')">
           <xsl:variable name="w" select="tokenize(normalize-space(.), '\s+')"/>

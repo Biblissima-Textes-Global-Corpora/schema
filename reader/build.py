@@ -64,7 +64,7 @@ LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-l
 <dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
 <dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
 <dt><span class="tx-nref">1</span></dt><dd>note in the margin (editorial, or about a person or place)</dd>
-<dt class="tx-legend__app"><span class="tx-nref tx-nref--app">1</span></dt><dd class="tx-legend__app">variant readings of the manuscripts (critical apparatus), with the sigla</dd>
+<dt class="tx-legend__app"><span class="tx-nref tx-nref--app">a</span></dt><dd class="tx-legend__app">variant readings of the manuscripts (critical apparatus), with the sigla</dd>
 <dt class="tx-legend__app"><span class="tx-lemma">abc</span></dt><dd class="tx-legend__app">the reading of the edition the variants are about</dd>
 <dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>
 </dl></details></section>"""

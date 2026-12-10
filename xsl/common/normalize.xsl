@@ -137,6 +137,11 @@
             <!-- addition: nothing to wrap, the note follows the last word before it -->
             <note type="apparatus"><xsl:value-of select="concat('add.] ', string-join($rdgs ! bib:app-rdg(.), ' ; '))"/></note>
           </xsl:when>
+          <xsl:when test="ancestor::tei:lem or parent::*[self::tei:persName or self::tei:placeName or self::tei:orgName or self::tei:name or self::tei:num or self::tei:date or self::tei:ref or self::tei:foreign or self::tei:title or self::tei:term]">
+            <!-- seg is not allowed inside a name, a date or another lemma: the lemma stays plain and the note, with no target, follows it -->
+            <xsl:apply-templates select="$lem/node()"/>
+            <note type="apparatus"><xsl:value-of select="concat($short, '] ', string-join($rdgs ! bib:app-rdg(.), ' ; '))"/></note>
+          </xsl:when>
           <xsl:otherwise>
             <seg type="lemma" xml:id="{$id}"><xsl:apply-templates select="$lem/node()"/></seg>
             <note type="apparatus" target="#{$id}"><xsl:value-of select="concat($short, '] ', string-join($rdgs ! bib:app-rdg(.), ' ; '))"/></note>

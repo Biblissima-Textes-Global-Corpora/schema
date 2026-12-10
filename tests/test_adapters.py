@@ -191,5 +191,7 @@ def test_variants_become_apparatus_notes():
         assert "]" in text, text
         if n.get("target"):
             assert tree.xpath("count(//t:seg[@type='lemma'][@xml:id=$i])", i=n.get("target")[1:], namespaces=ns) == 1
+    ids = set(tree.xpath("//@xml:id"))
+    assert all(n.get("target")[1:] in ids for n in notes if n.get("target")), "a note points to a lemma that is not there"
     decl = " ".join(tree.xpath("string(//t:editorialDecl)", namespaces=ns).split())
     assert decl.startswith("Variants:") and "C3 =" in decl

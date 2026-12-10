@@ -36,11 +36,14 @@ def test_every_note_has_a_side_note(f, render):
     page = render(f)
     src = etree.parse(str(f))
     expected = sum(len(src.xpath("//t:text//t:%s[not(ancestor::t:note)]" % k, namespaces={"t": TEI[1:-1]})) for k in ANNOTATED)
-    anchors = page.xpath("//div[contains(@class,'tx-text')]//*[@data-aside]")
-    asides = page.xpath("//aside[@data-for]")
-    assert len(asides) == expected
-    assert len(anchors) == len(asides)
-    assert {a.get("data-aside") for a in anchors} == {a.get("data-for") for a in asides}
+    anchors = page.xpath("//div[contains(@class,'tx-text')]//*[@data-kind][contains(@class,'bt-ref')]")
+    entries = page.xpath("//section[@class='bt-entries']/aside[@class='bt-entry']")
+    assert len(entries) == expected
+    assert len(anchors) == len(entries)
+    assert {a.get("id") for a in anchors} == {e.get("data-ref") for e in entries}
+    assert all(e.get("id") == "e-" + e.get("data-ref")[2:] for e in entries)
+    for a in anchors:
+        assert a.get("href", "#" + a.get("data-entry", "")) == "#" + a.get("id").replace("r-", "e-", 1)
 
 @pytest.mark.parametrize("f", SAMPLES, ids=lambda p: p.stem)
 def test_no_text_is_lost(f, render):

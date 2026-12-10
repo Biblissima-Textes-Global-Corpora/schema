@@ -117,18 +117,18 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-hi--rubricated { color: var(--bt-accent); } .tx-hi--overline { text-decoration: overline; } .tx-hi--spaced { letter-spacing: .12em; }
 .tx-hi--initial { font-size: 1.9em; line-height: 1; color: var(--bt-accent); }   /* stays in the line: a floated initial jumps ahead of the text that precedes it */
 .tx-foreign { font-style: italic; } .tx-quote { quotes: '«\202F' '\202F»' '‹\202F' '\202F›'; }
-.tx-ref-inline { color: var(--bt-blue); } .tx-nref { font-family: var(--bt-font-ui); }
+.tx-ref-inline { color: var(--bt-blue); } .bt-ref[data-kind="note"] { font-family: var(--bt-font-ui); }
 
 /* ------------------------------------------------------------------ annotations */
 .tx-a { transition: background-color .12s; border-radius: 2px; }
-.tx-a:hover, .tx-a.is-active { background: var(--bg, var(--bt-hit)); }
-.tx-a--note { --k: var(--tx-note); --bg: var(--tx-note-bg); } .tx-a--corr { --k: var(--tx-corr); --bg: var(--tx-corr-bg); } .tx-a--reg { --k: var(--tx-reg); --bg: var(--tx-reg-bg); }
+.tx-a:hover, .tx-a.is-active, .bt-ref:hover, .bt-ref.is-active { background: var(--bg, var(--bt-hit)); }
+.bt-ref { --k: var(--tx-note); --bg: var(--tx-note-bg); } .bt-ref[data-kind="app"] { --k: var(--tx-app); --bg: var(--tx-app-bg); } .tx-a--corr { --k: var(--tx-corr); --bg: var(--tx-corr-bg); } .tx-a--reg { --k: var(--tx-reg); --bg: var(--tx-reg-bg); }
 .tx-a--expan, .tx-a--abbr { --k: var(--tx-expan); --bg: var(--tx-expan-bg); } .tx-a--supplied { --k: var(--tx-supplied); --bg: var(--tx-supplied-bg); }
 .tx-a--gap { --k: var(--tx-gap); --bg: var(--tx-gap-bg); } .tx-a--unclear { --k: var(--tx-unclear); --bg: var(--tx-unclear-bg); } .tx-a--add { --k: var(--tx-add); --bg: var(--tx-add-bg); }
 .tx-a--del, .tx-a--surplus { --k: var(--tx-del); --bg: var(--tx-del-bg); } .tx-a--stage { --k: var(--tx-stage); --bg: var(--tx-stage-bg); }
 
 /* Leiden conventions */
-.tx-nref { text-indent: 0; display: inline-block; vertical-align: super; font-size: .6em; font-weight: 600; line-height: 1; padding: .15em .4em; margin-inline: .15em; border-radius: 99px; background: var(--tx-note-bg); color: var(--tx-note); text-decoration: none; }
+.bt-ref[data-kind="note"] { text-indent: 0; display: inline-block; vertical-align: super; font-size: .6em; font-weight: 600; line-height: 1; padding: .15em .4em; margin-inline: .15em; border-radius: 99px; background: var(--tx-note-bg); color: var(--tx-note); text-decoration: none; }
 .tx-a--gap { color: var(--tx-gap); }
 .tx-a--supplied::before { content: '⟨'; } .tx-a--supplied::after { content: '⟩'; }
 .tx-a--supplied[data-reason="lost"]::before, .tx-a--supplied[data-reason="undefined"]::before { content: '['; }
@@ -144,18 +144,19 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 
 /* ------------------------------------------------------------------ margin notes */
 .tx-rail { position: relative; font-family: var(--bt-font-ui); font-size: var(--bt-fs-sm); min-height: 100%; }
-.tx-aside { position: absolute; inset-inline: 0; display: none; padding: 6px 10px 8px; background: var(--bt-surface); border: 1px solid var(--bt-border); border-inline-start: 3px solid var(--k, var(--bt-border-strong)); border-radius: 0 var(--bt-radius-lg) var(--bt-radius-lg) 0; line-height: 1.4; transition: box-shadow .12s, background-color .12s; }
-.tx-aside.is-shown { display: block; }
-.tx-aside:hover, .tx-aside.is-active { background: var(--bg, var(--bt-bg-sunken)); box-shadow: 0 2px 10px rgba(0,0,0,.12); z-index: 3; }
-.tx-aside__k { font-size: var(--bt-fs-xs); font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--k, var(--bt-ink-faint)); margin-block-end: 2px; }
-.tx-aside__b { color: var(--bt-ink); max-height: 14em; overflow-y: auto; }
-.tx-aside__b .tx-p { font-family: var(--bt-font-text); font-size: 1.05em; margin: 0 0 .4em; max-width: none; line-height: 1.45; }
-.tx-aside__q { font-family: var(--bt-font-text); font-size: 1.15em; }
-.tx-aside__m { display: block; color: var(--bt-ink-faint); font-size: var(--bt-fs-xs); }
-.tx-aside--note { --k: var(--tx-note); --bg: var(--tx-note-bg); } .tx-aside--corr { --k: var(--tx-corr); --bg: var(--tx-corr-bg); } .tx-aside--reg { --k: var(--tx-reg); --bg: var(--tx-reg-bg); }
-.tx-aside--expan { --k: var(--tx-expan); --bg: var(--tx-expan-bg); } .tx-aside--supplied { --k: var(--tx-supplied); --bg: var(--tx-supplied-bg); } .tx-aside--gap { --k: var(--tx-gap); --bg: var(--tx-gap-bg); }
-.tx-aside--unclear { --k: var(--tx-unclear); --bg: var(--tx-unclear-bg); } .tx-aside--add { --k: var(--tx-add); --bg: var(--tx-add-bg); } .tx-aside--del { --k: var(--tx-del); --bg: var(--tx-del-bg); }
-.tx-aside--stage { --k: var(--tx-stage); --bg: var(--tx-stage-bg); }
+.bt-entries { display: contents; }
+.bt-entry { position: absolute; inset-inline: 0; display: none; padding: 6px 10px 8px; background: var(--bt-surface); border: 1px solid var(--bt-border); border-inline-start: 3px solid var(--k, var(--tx-note)); border-radius: 0 var(--bt-radius-lg) var(--bt-radius-lg) 0; line-height: 1.4; max-height: 16em; overflow-y: auto; color: var(--bt-ink); transition: box-shadow .12s, background-color .12s; --bg: var(--tx-note-bg); }
+.bt-entry.is-shown { display: block; }
+.bt-entry:hover, .bt-entry.is-active { background: var(--bg, var(--bt-bg-sunken)); box-shadow: 0 2px 10px rgba(0,0,0,.12); z-index: 3; }
+.bt-entry .tx-p { font-family: var(--bt-font-text); font-size: 1.05em; margin: 0 0 .4em; max-width: none; line-height: 1.45; }
+.bt-entry__n { font-weight: 700; color: var(--tx-note); margin-inline-end: .3em; cursor: pointer; } .bt-entry__n:hover { text-decoration: underline; }
+/* variants: "lemma sigla] reading sigla" in a colour of their own; the lemma in the text is dotted, followed by a superscript letter */
+.bt-entries[data-kind="app"] .bt-entry { --k: var(--tx-app); --bg: var(--tx-app-bg); font-family: var(--bt-font-text); font-size: 1.02em; }
+.bt-entries[data-kind="app"] .bt-entry::before { content: attr(data-l); font-family: var(--bt-font-ui); font-weight: 700; font-size: .8em; color: var(--tx-app); margin-inline-end: .4em; cursor: pointer; }
+.bt-lem { font-style: italic; } .bt-lem::after { content: ']'; color: var(--tx-app); font-weight: 600; margin-inline: .1em .15em; font-style: normal; }
+.bt-rdg { font-style: italic; } .bt-rdg + .bt-rdg::before { content: '; '; color: var(--bt-ink-faint); font-style: normal; }
+.bt-wit { font-family: var(--bt-font-ui); font-style: normal; font-size: .82em; font-weight: 600; color: var(--tx-app); letter-spacing: .02em; }
+.bt-entry[data-loc]::after { content: attr(data-loc); float: inline-end; font-family: var(--bt-font-ui); font-size: .7em; color: var(--bt-ink-faint); margin-inline-start: .6em; }
 /* when the rail has no room (narrow screens), an aside is shown as a popover under the clicked word */
 .tx-pop { position: absolute; z-index: 50; inline-size: min(320px, 90vw); box-shadow: var(--bt-shadow-pop); }
 
@@ -217,7 +218,6 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .tx-side details > summary { cursor: pointer; font-size: var(--bt-fs-xs); text-transform: uppercase; letter-spacing: .06em; color: var(--bt-ink-faint); font-weight: 600; }
 
 /* a margin note has no header: only its number, to find the marker */
-.tx-aside__n { margin-inline-end: .5em; font-size: var(--bt-fs-xs); font-weight: 600; line-height: 1.7; color: var(--tx-note); }
 
 /* a verse line has a hanging indent; boxes drawn inside it (pills, markers) must not inherit it */
 .tx-l__t * { text-indent: 0; }
@@ -225,20 +225,10 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 /* a correction that removes something (empty corr) leaves a caret, so it can be found */
 .tx-a--corr:empty::before { content: '\2038'; font-style: normal; color: var(--tx-corr, currentColor); }
 
-/* the note number is a link back to the text */
-a.tx-aside__n { text-decoration: none; cursor: pointer; } a.tx-aside__n:hover { text-decoration: underline; }
-.tx-nref { scroll-margin-top: calc(var(--bt-header-h) + 90px); }
-
-/* critical apparatus: the variants of the manuscripts, a note of its own colour; the lemma it is about is dotted */
-.tx-a--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
-.tx-nref--app { background: none; color: var(--tx-app); padding: 0 .12em; margin-inline: .05em; font-size: .72em; font-style: normal; font-weight: 700; border-radius: 2px; }
-.tx-nref--app:hover, .tx-nref--app.is-active { background: var(--tx-app-bg); }
-.tx-lemma { text-decoration: underline dotted var(--tx-app); text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.tx-aside--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
-.tx-aside--app .tx-aside__b { border-inline-start-color: var(--tx-app); }
-a.tx-aside__n--app { color: var(--tx-app); }
-.tx-app__lem { font-style: italic; } .tx-app__br { color: var(--tx-app); font-weight: 600; margin-inline: .1em; }
-.tx-app__r { font-style: italic; } .tx-app__sep { color: var(--bt-ink-faint); }
-.tx-app__w { font-family: var(--bt-font-ui); font-size: .85em; font-weight: 600; color: var(--tx-app); letter-spacing: .02em; }
+/* the anchors of the variants: the lemma is the anchor */
+.bt-ref[data-kind="app"] { font: inherit; cursor: pointer; }   /* the words keep the style of the text; only the letter after them is drawn */
+.bt-ref[data-kind="app"]::after { content: attr(data-l); vertical-align: super; font-family: var(--bt-font-ui); font-size: .62em; font-weight: 700; color: var(--tx-app); margin-inline-start: .1em; }
+.bt-ref { scroll-margin-top: calc(var(--bt-header-h) + 90px); }
+.bt-ref[data-kind="note"] { text-decoration: none; }
 .tx-chip--app { --c: var(--tx-app); --c-bg: var(--tx-app-bg); } .tx-feat__item--app { --k: var(--tx-app); }
-html:not(.app-on) .tx-aside--app:not(.is-active):not(.tx-pop) { display: none; }
+html:not(.app-on) .bt-entries[data-kind="app"] .bt-entry:not(.is-active):not(.tx-pop) { display: none; }

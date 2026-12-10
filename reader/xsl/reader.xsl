@@ -15,12 +15,12 @@
   Because the profile keeps one reading per duet (sic/corr, orig/reg, abbr/expan), the asides say
   what was done to the text ("corrected", "expanded") but not what the source had.
 -->
-<xsl:stylesheet version="3.0"
+<xsl:stylesheet xmlns:bt="https://biblissima.fr/ns/reader" version="3.0"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   xmlns:tei="http://www.tei-c.org/ns/1.0"
   xpath-default-namespace="http://www.tei-c.org/ns/1.0"
-  exclude-result-prefixes="xs tei">
+  exclude-result-prefixes="xs tei bt">
 
   <xsl:output method="html" html-version="5" indent="no" encoding="UTF-8"/>
   <xsl:strip-space elements="TEI text body div lg sp castList"/>
@@ -41,8 +41,17 @@
         <xsl:apply-templates select="text/body"/>
       </div>
       <div class="tx-rail" aria-label="Notes">
-        <!-- what sits inside a note is shown inside that note, not as a side note of its own -->
-        <xsl:apply-templates select="text//note[not(ancestor::note)]" mode="aside"/>
+        <!-- what sits inside a note is shown inside that note, not as an entry of its own -->
+        <xsl:if test="text//note[not(ancestor::note)][not(@type = 'apparatus')]">
+          <section class="bt-entries" data-kind="note">
+            <xsl:apply-templates select="text//note[not(ancestor::note)][not(@type = 'apparatus')]" mode="aside"/>
+          </section>
+        </xsl:if>
+        <xsl:if test="text//note[not(ancestor::note)][@type = 'apparatus']">
+          <section class="bt-entries" data-kind="app">
+            <xsl:apply-templates select="text//note[not(ancestor::note)][@type = 'apparatus']" mode="aside"/>
+          </section>
+        </xsl:if>
       </div>
     </div>
   </xsl:template>
@@ -236,16 +245,38 @@
   </xsl:template>
 
   <!-- ===================================================================== editorial interventions -->
-  <xsl:template match="note[@type = 'apparatus']">
-    <a class="tx-a tx-a--app tx-nref tx-nref--app" id="r-{generate-id()}" href="#s-{generate-id()}" data-aside="{generate-id()}" title="variant readings"><xsl:number level="any" count="note[@type = 'apparatus']" from="div[not(@type = 'edition')][not(ancestor::div[not(@type = 'edition')])]" format="a"/></a>
-  </xsl:template>
-  <xsl:template match="note">
-    <a class="tx-a tx-a--note tx-nref" id="r-{generate-id()}" href="#s-{generate-id()}" data-aside="{generate-id()}"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></a>
+  <!-- note anchor: <a class="bt-ref" data-kind="note" id="r-ID" href="#e-ID">1</a>   entry: <aside class="bt-entry" id="e-ID" data-ref="r-ID"> -->
+  <xsl:template match="note[not(@type = 'apparatus')]">
+    <a class="bt-ref" data-kind="note" id="r-{generate-id()}" href="#e-{generate-id()}"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></a>
   </xsl:template>
 
-  <!-- the reading of the edition that an apparatus note is about -->
+  <!-- variants: the lemma in the text is the anchor, <span class="bt-ref" data-kind="app" id="r-ID" data-entry="e-ID">lemma</span>.
+       The note itself leaves nothing in the text, except when it has no lemma to hold it (an addition): an empty anchor. -->
+  <xsl:key name="app-note" match="note[@type = 'apparatus'][@target]" use="substring(@target, 2)"/>
+  <xsl:template match="note[@type = 'apparatus']">
+    <xsl:if test="not(@target)"><xsl:call-template name="app-ref"/></xsl:if>
+  </xsl:template>
+  <!-- letter of a variant: a, b, c ... z, aa, ab ... running on through the whole text, the same rank as data-n -->
+  <xsl:template name="app-letter">
+    <xsl:param name="note" select="."/>
+    <xsl:variable name="rank" select="count($note/preceding::note[@type = 'apparatus']) + 1"/>
+    <xsl:value-of select="if ($rank le 26) then codepoints-to-string(96 + $rank) else concat(codepoints-to-string(96 + ($rank - 1) idiv 26), codepoints-to-string(97 + ($rank - 1) mod 26))"/>
+  </xsl:template>
+  <xsl:template name="app-ref">
+    <xsl:param name="note" select="."/>
+    <xsl:param name="content" as="node()*"/>
+    <span class="bt-ref" data-kind="app" id="r-{generate-id($note)}" data-entry="e-{generate-id($note)}">
+      <xsl:attribute name="data-n" select="count($note/preceding::note[@type = 'apparatus']) + 1"/>
+      <xsl:attribute name="data-l"><xsl:call-template name="app-letter"><xsl:with-param name="note" select="$note"/></xsl:call-template></xsl:attribute>
+      <xsl:sequence select="$content"/>
+    </span>
+  </xsl:template>
   <xsl:template match="seg[@type = 'lemma']">
-    <span class="tx-lemma"><xsl:copy-of select="@xml:id"/><xsl:apply-templates/></span>
+    <xsl:variable name="n" select="key('app-note', string(@xml:id))[1]"/>
+    <xsl:choose>
+      <xsl:when test="$n"><xsl:call-template name="app-ref"><xsl:with-param name="note" select="$n"/><xsl:with-param name="content"><xsl:apply-templates/></xsl:with-param></xsl:call-template></xsl:when>
+      <xsl:otherwise><xsl:apply-templates/></xsl:otherwise>
+    </xsl:choose>
   </xsl:template>
 
   <!-- Leiden conventions, drawn by the stylesheet: [lost]  ⟨omitted⟩  {surplus}  ⟦erased⟧  \added/  (expanded)  dotted letters = unclear -->
@@ -292,49 +323,50 @@
   </xsl:template>
 
   <!-- ===================================================================== side notes (one per annotation) -->
-  <xsl:template name="aside-shell">
-    <xsl:param name="kind" select="local-name()"/>
-    <xsl:param name="label"/>
-    <xsl:param name="body" as="node()*"/>
-    <aside id="s-{generate-id()}" class="tx-aside tx-aside--{$kind}" data-for="{generate-id()}" data-kind="{$kind}">
-      <xsl:if test="$label != ''"><div class="tx-aside__k"><xsl:value-of select="$label"/></div></xsl:if>
-      <div class="tx-aside__b"><xsl:sequence select="$body"/></div>
-    </aside>
-  </xsl:template>
-
   <!-- sigla declared in the header (editorialDecl: "Variants: C1 = ... ; C2 = ...") -->
   <xsl:variable name="sigla" select="for $d in tokenize(substring-after(string-join(/TEI/teiHeader/encodingDesc/editorialDecl/p[starts-with(normalize-space(.), 'Variants:')], ' '), 'Variants:'), ' ; ') return normalize-space(substring-before($d, ' = '))"/>
 
-  <!-- an apparatus note is "lemma] reading sigla ; reading sigla": the lemma, then each reading with its sigla -->
-  <xsl:template match="note[@type = 'apparatus']" mode="aside">
-    <xsl:variable name="txt" select="normalize-space(.)"/>
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="kind" select="'app'"/>
-      <xsl:with-param name="label" select="''"/>
-      <xsl:with-param name="body">
-        <a class="tx-aside__n tx-aside__n--app" href="#r-{generate-id()}" title="Back to the text"><xsl:number level="any" count="note[@type = 'apparatus']" from="div[not(@type = 'edition')][not(ancestor::div[not(@type = 'edition')])]" format="a"/></a>
-        <span class="tx-app__lem"><xsl:value-of select="substring-before($txt, ']')"/></span><span class="tx-app__br">]</span>
-        <xsl:for-each select="tokenize(substring-after($txt, ']'), '\s;\s')">
-          <xsl:variable name="w" select="tokenize(normalize-space(.), '\s+')"/>
-          <xsl:variable name="ns" select="count($w[. = $sigla])"/>
-          <xsl:variable name="trail" select="if ($ns gt 0 and (every $x in subsequence($w, count($w) - $ns + 1) satisfies $x = $sigla)) then $ns else 0"/>
-          <xsl:if test="position() gt 1"><span class="tx-app__sep"> ; </span></xsl:if>
-          <xsl:text> </xsl:text>
-          <span class="tx-app__r"><xsl:value-of select="string-join(subsequence($w, 1, count($w) - $trail), ' ')"/></span>
-          <xsl:for-each select="subsequence($w, count($w) - $trail + 1)"><xsl:text> </xsl:text><span class="tx-app__w"><xsl:value-of select="."/></span></xsl:for-each>
-        </xsl:for-each>
-      </xsl:with-param>
-    </xsl:call-template>
+  <!-- citable reference of the place of a note: the numbers of the divisions that carry one, then the verse line (as in the citation structure) -->
+  <xsl:function name="bt:loc" as="xs:string">
+    <xsl:param name="n" as="element()"/>
+    <xsl:sequence select="string-join(($n/ancestor::div[not(@type = 'edition')]/@n[. != ''], $n/ancestor::l[1]/@n[. != '']), '.')"/>
+  </xsl:function>
+
+  <!-- <aside class="bt-entry" id="e-ID" data-ref="r-ID" data-n="1" data-type="..."><span class="bt-entry__n">1</span> content (markup kept)</aside> -->
+  <xsl:template match="note[not(@type = 'apparatus')]" mode="aside">
+    <aside class="bt-entry" id="e-{generate-id()}" data-ref="r-{generate-id()}" data-type="{@type}">
+      <xsl:attribute name="data-n"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></xsl:attribute>
+      <span class="bt-entry__n"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></span>
+      <xsl:text> </xsl:text>
+      <xsl:apply-templates select="node()"/>
+    </aside>
   </xsl:template>
 
-  <xsl:template match="note" mode="aside">
-    <xsl:call-template name="aside-shell">
-      <xsl:with-param name="label" select="''"/>
-      <xsl:with-param name="body">
-        <a class="tx-aside__n" href="#r-{generate-id()}" title="Back to the text"><xsl:number level="any" count="note[not(@type = 'apparatus')]" from="body"/></a>
-        <xsl:apply-templates select="node()"/>
-      </xsl:with-param>
-    </xsl:call-template>
+  <!-- an apparatus note reads "lemma sigla] reading sigla ; reading sigla":
+       <aside class="bt-entry" ...><span class="bt-lem">lemma <span class="bt-wit">A</span></span> <span class="bt-rdg">reading <span class="bt-wit">B C</span></span></aside> -->
+  <xsl:template match="note[@type = 'apparatus']" mode="aside">
+    <xsl:variable name="txt" select="normalize-space(.)"/>
+    <xsl:variable name="lw" select="tokenize(normalize-space(substring-before($txt, ']')), '\s+')"/>
+    <xsl:variable name="lns" select="count($lw[. = $sigla])"/>
+    <xsl:variable name="ltrail" select="if ($lns gt 0 and (every $x in subsequence($lw, count($lw) - $lns + 1) satisfies $x = $sigla)) then $lns else 0"/>
+    <aside class="bt-entry" id="e-{generate-id()}" data-ref="r-{generate-id()}" data-n="{count(preceding::note[@type = 'apparatus']) + 1}">
+      <xsl:attribute name="data-l"><xsl:call-template name="app-letter"/></xsl:attribute>
+      <xsl:if test="bt:loc(.) != ''"><xsl:attribute name="data-loc" select="bt:loc(.)"/></xsl:if>
+      <span class="bt-lem">
+        <xsl:value-of select="string-join(subsequence($lw, 1, count($lw) - $ltrail), ' ')"/>
+        <xsl:if test="$ltrail gt 0"><xsl:text> </xsl:text><span class="bt-wit"><xsl:value-of select="string-join(subsequence($lw, count($lw) - $ltrail + 1), ' ')"/></span></xsl:if>
+      </span>
+      <xsl:for-each select="tokenize(substring-after($txt, ']'), '\s;\s')">
+        <xsl:variable name="w" select="tokenize(normalize-space(.), '\s+')"/>
+        <xsl:variable name="ns" select="count($w[. = $sigla])"/>
+        <xsl:variable name="trail" select="if ($ns gt 0 and (every $x in subsequence($w, count($w) - $ns + 1) satisfies $x = $sigla)) then $ns else 0"/>
+        <xsl:text> </xsl:text>
+        <span class="bt-rdg">
+          <xsl:value-of select="string-join(subsequence($w, 1, count($w) - $trail), ' ')"/>
+          <xsl:if test="$trail gt 0"><xsl:text> </xsl:text><span class="bt-wit"><xsl:value-of select="string-join(subsequence($w, count($w) - $trail + 1), ' ')"/></span></xsl:if>
+        </span>
+      </xsl:for-each>
+    </aside>
   </xsl:template>
 
 </xsl:stylesheet>

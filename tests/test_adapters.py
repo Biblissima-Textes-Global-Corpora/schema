@@ -230,3 +230,15 @@ def test_pta_apparatus_usages(tmp_path):
     assert all(t[1:] in ids for t in tree.xpath("//t:note[@type='apparatus']/@target", namespaces=ns))
     lem = tree.xpath("//t:encodingDesc/t:editorialDecl/t:p", namespaces=ns)[0]
     assert "Pa = Parisinus gr. 759" in "".join(lem.itertext())                # the siglum is not repeated
+
+
+def test_first_language_is_the_one_of_the_text(tmp_path):
+    """A Greek edition with a German preface, or declared 'eng grc' in the header, is Greek: the first language is the one of the edition div."""
+    ns = {"t": TEI[1:-1]}
+    src = tmp_path / "in.xml"
+    src.write_text(f'''<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>t</title></titleStmt><publicationStmt><p>x</p></publicationStmt><sourceDesc><p>x</p></sourceDesc></fileDesc>
+      <profileDesc><langUsage><language ident="eng">English</language><language ident="grc">Greek</language></langUsage></profileDesc></teiHeader>
+      <text><body><div type="praefatio" xml:lang="deu"><p>Einleitung</p></div><div type="edition" xml:lang="grc" n="urn:x"><p>λόγος</p></div></body></text></TEI>''', encoding="utf-8")
+    tree = etree.parse(str(adapt.adapt("pta_data", src, tmp_path / "out.xml")))
+    langs = tree.xpath("//t:profileDesc/t:langUsage/t:language/@ident", namespaces=ns)
+    assert langs[0] == "grc" and set(langs) == {"grc", "en", "de"}

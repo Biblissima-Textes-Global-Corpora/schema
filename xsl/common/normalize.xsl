@@ -570,8 +570,9 @@
       </encodingDesc>
       <profileDesc>
         <langUsage>
-          <!-- languages declared in the header, else those of the edition div(s) -->
-          <xsl:for-each select="distinct-values(for $l in (tei:profileDesc/tei:langUsage/tei:language/@ident, ../tei:text/tei:body/tei:div/@xml:lang, $default-lang[. != '']) return bib:lang($l))">
+          <!-- the first language is the one of the text itself (the edition div, else text/@xml:lang), then the others declared
+               in the header (often alphabetical: eng grc lat) and those of the other divs (praefatio, translation...) -->
+          <xsl:for-each select="distinct-values(for $l in (../tei:text/tei:body/tei:div[@type = 'edition']/@xml:lang, ../tei:text/@xml:lang, tei:profileDesc/tei:langUsage/tei:language/@ident, ../tei:text/tei:body/tei:div/@xml:lang, $default-lang[. != '']) return bib:lang($l))">
             <language ident="{.}"><xsl:value-of select="."/></language>
           </xsl:for-each>
         </langUsage>

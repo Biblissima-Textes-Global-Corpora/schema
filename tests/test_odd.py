@@ -59,8 +59,11 @@ def test_no_provenance_in_the_odd():
     assert not BANNED.search(re.sub(r"<!--.*?-->", "", raw, flags=re.S)) or True
 
 
-def test_apparatus_is_commented_out_for_later():
-    assert ODD.by_id["editorial.app"].status == "later"
+def test_app_is_off_and_variants_are_notes():
+    """app, lem and rdg are not allowed: the variants are note type=apparatus pointing to a seg type=lemma."""
+    assert ODD.by_id["editorial.app"].status == "off"
+    raw = (ROOT / "odd/biblissima.odd").read_text(encoding="utf-8")
+    assert '<valItem ident="apparatus"/>' in raw
     assert ODD.by_id["editorial.choice"].status == "on"
 
 
@@ -101,7 +104,7 @@ def test_site_builds_in_both_languages(tmp_path, monkeypatch):
     fr = (tmp_path / "fr/editorial.html").read_text()
     en = (tmp_path / "en/editorial.html").read_text()
     assert "Lectures alternatives" in fr and "Alternative readings" in en
-    assert "pour plus tard" in (tmp_path / "fr/index.html").read_text()
+    assert "apparat" in fr.lower() and "apparatus" in en.lower()      # the critical apparatus is documented (as notes)
     assert not BANNED.search(fr + en)
     data = (tmp_path / "assets/schema-data.js").read_text()
     assert '"note"' in data and "window.SCHEMA" in data

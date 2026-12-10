@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?><TEI xmlns="http://www.tei-c.org/ns/1.0" n="3">
-  <teiHeader><fileDesc><titleStmt><title>Vie de saint Brice</title><author>Wauchier de Denain</author><editor>Ariane Pinche</editor><respStmt><resp key="edition">Edited by</resp><name type="person">Ariane Pinche</name></respStmt></titleStmt><publicationStmt><publisher>Ariane Pinche</publisher><idno type="other">jns.915.jns1743.ciham-fro1</idno><availability><licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence></availability></publicationStmt><sourceDesc><msDesc><msIdentifier><settlement>Paris</settlement><repository>Bibliothèque nationale de France</repository><idno type="shelfmark">fr. 00412</idno></msIdentifier></msDesc></sourceDesc></fileDesc><encodingDesc><refsDecl n="default"><citeStructure unit="chapter" match="/TEI/text/body/div[@type='chapter']" use="@n"><citeStructure unit="section" match="div[@type='section']" use="@n" delim="."/></citeStructure></refsDecl></encodingDesc><profileDesc><langUsage><language ident="fro">fro</language></langUsage></profileDesc><revisionDesc><change when="2026-10-27" who="#unknown">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change></revisionDesc></teiHeader>
+  <teiHeader><fileDesc><titleStmt><title>Vie de saint Brice</title><author>Wauchier de Denain</author><editor>Ariane Pinche</editor><respStmt><resp key="edition">Edited by</resp><name type="person">Ariane Pinche</name></respStmt></titleStmt><publicationStmt><publisher>Ariane Pinche</publisher><idno type="other">jns.915.jns1743.ciham-fro1</idno><availability><licence target="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/">creative commons CC BY-NC-SA 3.0 FR</licence></availability></publicationStmt><sourceDesc><msDesc><msIdentifier><settlement>Paris</settlement><repository>Bibliothèque nationale de France</repository><idno type="shelfmark">fr. 00412</idno></msIdentifier></msDesc></sourceDesc></fileDesc><encodingDesc><refsDecl n="default"><citeStructure unit="chapter" match="/TEI/text/body/div[@type='chapter']" use="@n"><citeStructure unit="section" match="div[@type='section']" use="@n" delim="."/></citeStructure></refsDecl><editorialDecl><p>Variants: C1 = Paris, manuscrit fr. 412, Bibliothèque nationale de France, 1285 ; C2 = Paris, manuscrit fr. 411, Bibliothèque nationale de France, 14e siècle ; C3 = London, manuscrit, Royal 20.D.VI, British Library, 13e siècle.</p></editorialDecl></encodingDesc><profileDesc><langUsage><language ident="fro">fro</language></langUsage></profileDesc><revisionDesc><change when="2026-10-27" who="#unknown">Structure de citation déclarée par refsDecl/citeStructure (Dapytains) ; entités du DTD développées ; en-tête normalisé.</change></revisionDesc></teiHeader>
   <text n="edition">
     <body>
       <div type="chapter" n="1">
         
-        <head>Ci <lb/><expan>con</expan>mence la <reg>v</reg>ie de mon signeur se<expan>in</expan>t <reg>B</reg>rice.</head>
+        <head>Ci <lb/><expan>con</expan>mence <seg type="lemma" xml:id="app1">la <reg>v</reg>ie de mon signeur</seg><note type="apparatus" target="#app1">la vie de mon signeur] de C3</note> se<expan>in</expan>t <reg>B</reg>rice.</head>
         <div type="section" n="1">
           <pb n="127" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f263"/>
           <cb n="b"/>
@@ -16,7 +16,7 @@
             <reg>v</reg>ie<reg>, </reg><expan>et </expan>li <reg>j</reg>o<reg>v</reg>enceaus a<reg>v</reg>oit
             le <lb/>cuer <reg>j</reg>o<reg>v</reg>ene<reg>, </reg>si ne li pleisoient mie les
             oe<lb/><reg>v</reg>res del seint home qi estoit
-            arche<reg>v</reg>esqes<reg>, </reg><lb/>car il <reg>v</reg>ousist bien q'il se meintenist de <lb/>dras <expan>et </expan>d'autres choses plus belement, si
+            arche<reg>v</reg>esqes<reg>, </reg><lb/>car il <seg type="lemma" xml:id="app2"><reg>v</reg>ousist</seg><note type="apparatus" target="#app2">vousist] seolsist C3</note> bien q'il se meintenist de <lb/>dras <expan>et </expan>d'autres choses plus belement, si
             c<expan>om</expan> <lb/>li pluiseur feroient encore<reg>, </reg>qe s'il <reg>v</reg>eoient <lb/>les e<reg>v</reg>esqes <expan>et </expan>les hautes
             persones dedui<lb/>re po<reg>v</reg>rement <expan>et </expan>en <reg>v</reg>ielz habiz
             <expan>et </expan>en granz <lb/>abstinences por l'amor nostre
@@ -24,8 +24,8 @@
             <expan>et </expan>diroient qe ce seroit <reg>y</reg>po<lb/>crisie<reg>, </reg></p><lg n="1">
               <l n="1">Por ce ne set l'en mes qe fere. </l>
               <l n="2">Nus <lb/>ne se set au quel chief trere. </l>
-              <l n="3">Beghins est qi <lb/><reg>v</reg>iut fere bien. </l>
-              <l n="4">Ne nus nul tient a crestien <lb/></l>
+              <l n="3"><seg type="lemma" xml:id="app3">Beghins</seg><note type="apparatus" target="#app3">Beghins] Benigus C2</note> est qi <lb/><reg>v</reg>iut fere bien. </l>
+              <l n="4">Ne nus <seg type="lemma" xml:id="app4">nul</seg><note type="apparatus" target="#app4">nul] nel C3</note> tient a crestien <lb/></l>
               <l n="5">Qi le mal fet apertement. </l>
               <l n="6">Qi se meinti<expan>en</expan>t <lb/>moienement. </l>
               <l n="7">L'on li met sus q'il est
@@ -44,32 +44,32 @@
             estoit <lb/>entrepris de grant enfermet<reg>é</reg><reg>, </reg>si aloit
             que<lb/>rant <name type="person">seint <reg>M</reg>artin</name> por a<reg>v</reg>oir
               sant<reg>é</reg> <expan>et </expan>a<reg>ï</reg>de, <lb/>car li seint
-            home <reg>v</reg>i<reg>v</reg>oi<corr>en</corr>t encore adonc<reg>. </reg><lb/><name type="person">Seinz
+            home <seg type="lemma" xml:id="app5"><reg>v</reg>i<reg>v</reg>oi<corr>en</corr>t</seg><note type="apparatus" target="#app5">vivoient] vivoient C1</note> encore adonc<reg>. </reg><lb/><name type="person">Seinz
               <reg>B</reg>rices</name> estoit lors d<reg>y</reg>acres. <expan>et </expan>si estoit <lb/>en la place ou cil demandoit
-            le seint arche<lb/><reg>v</reg>esqe. Qant <name type="person">seinz <reg>B</reg>rices</name> l'o<reg>ï</reg><reg>, </reg>il li dist : <quote type="direct"> Se <lb/>tu le <reg>v</reg>ius conoistre,
+            le seint <seg type="lemma" xml:id="app6">arche<lb/><reg>v</reg>esqe</seg><note type="apparatus" target="#app6">arche vesqe] evesqe C2</note>. Qant <name type="person">seinz <reg>B</reg>rices</name> l'o<reg>ï</reg><reg>, </reg>il li dist : <quote type="direct"> Se <lb/>tu le <reg>v</reg>ius conoistre,
               regarde de loing<reg>, </reg>car <lb/>il est
               der<reg>v</reg>ez<reg>, </reg>si le porras bien
-              reconoistre<reg>, </reg><lb/>car il est borgnes<reg>, </reg><expan>et </expan>aussi regarde il <reg>v</reg>ers <lb/>le ciel com s'il fust der<reg>v</reg>ez.</quote><note type="editorial">L'ajout de cette infirmité n'apparaît pas dans le <hi rend="italic">Vie de saint Brice</hi> de Grégoire de Tours.</note> Qant li po<reg>v</reg>res <lb/>hom
+              reconoistre<reg>, </reg><lb/>car il est <seg type="lemma" xml:id="app7">borgnes</seg><reg>, </reg><expan>et </expan>aussi regarde il <reg>v</reg>ers <lb/>le ciel com s'il fust der<reg>v</reg>ez.</quote><note type="apparatus" target="#app7">borgnes] besoignes C2</note><note type="editorial">L'ajout de cette infirmité n'apparaît pas dans le <hi rend="italic">Vie de saint Brice</hi> de Grégoire de Tours.</note> Qant li po<reg>v</reg>res <lb/>hom
             entendi ce<reg>, </reg>il ne l'en fu
             gueres<reg>, </reg>einz <lb/>ala tant qerant le seint home q'il l'ot tro<reg>v</reg><reg>é</reg><reg>, </reg><lb/>
             <pb n="127" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f264"/>
             <cb n="c"/>
             <reg>e</reg>t si fu touz gueriz de s'enfermet<reg>é</reg>.
               Et <name type="person">seinz <lb/><reg>M</reg>artins</name> <reg>v</reg>int
-              a <name type="person">seint <reg>B</reg>rice</name> qi diacres estoit <expan>et </expan> <lb/>parla en tel maniere<reg> : </reg><quote type="direct"><name type="person">Brices</name>, dont
+              a <name type="person">seint <reg>B</reg>rice</name> qi diacres estoit <seg type="lemma" xml:id="app8"><expan>et </expan></seg><note type="apparatus" target="#app8">et ] et si la C3</note> <lb/>parla en tel maniere<reg> : </reg><quote type="direct"><name type="person">Brices</name>, dont
               ne te sam<lb/>ble <reg>j</reg>e borgnes
               <expan>et </expan>der<reg>v</reg>ez<reg> ? </reg></quote> Qant il l'o<reg>ï</reg>, si en ot <lb/>grant
-            honte<reg>, </reg>si comen<reg>ç</reg>a a denoier a son pooir <lb/>ceste parole c'onqes ne l'a<reg>v</reg>oit dite. Dont li dist :<lb/>
+            honte<reg>, </reg>si comen<reg>ç</reg>a <seg type="lemma" xml:id="app9">a denoier a son pooir</seg><note type="apparatus" target="#app9">a denoier a son pooir] a son pooir a denoier C2</note> <lb/>ceste parole c'onqes ne l'a<reg>v</reg>oit dite. Dont li dist :<lb/>
             <name type="person">seinz <reg>M</reg>artins</name>
              : <quote type="direct"><reg>M</reg>es orelles estoient pres
               de ta <lb/>bouche dementieres qe tu le de<reg>ï</reg>s. Et
                 bien saces <lb/>q'a paines m'a
-              otroi<reg>é</reg> nostre <reg>S</reg>ires qe tu aies <lb/>apr<reg>é</reg>s moi l'e<reg>v</reg>eschi<reg>é</reg><reg>, </reg><reg>m</reg>es neqe dent tu l'a<lb/>uras<reg>, </reg>si en soufferras
+              otroi<reg>é</reg> nostre <reg>S</reg>ires qe tu aies <lb/>apr<reg>é</reg>s moi l'e<reg>v</reg>eschi<reg>é</reg><reg>, </reg><reg>m</reg>es <seg type="lemma" xml:id="app10">neqe dent</seg> tu l'a<lb/>uras<reg>, </reg>si en soufferras
               an<reg>ç</reg>ois molt d'a<reg>v</reg>er<lb/>sitez <expan>et </expan>molt
-              de persecutions.</quote> Qant <name type="person">seinz
+              de persecutions.</quote><note type="apparatus" target="#app10">neqe dent] neporqant C2</note> Qant <name type="person">seinz
               <reg>B</reg>ri<lb/>ces</name> l'o<reg>ï</reg><reg>, </reg>si l'en comen<reg>ç</reg>a
-            a degaber <expan>et </expan>a dire<reg> : </reg><quote type="direct">D<expan>on</expan>t <lb/>ne disoie <reg>j</reg>e bien qe cis disoit so<reg>v</reg>entes foiz der<lb/><reg>v</reg>ees
-              paroles<reg> ? </reg></quote> En tel maniere leidenga il so<lb/><reg>v</reg>ent
+            a degaber <expan>et </expan>a dire<reg> : </reg><quote type="direct">D<expan>on</expan>t <lb/>ne disoie <reg>j</reg>e <seg type="lemma" xml:id="app11">bien</seg> qe cis disoit so<reg>v</reg>entes foiz der<lb/><reg>v</reg>ees
+              paroles<reg> ? </reg></quote><note type="apparatus" target="#app11">bien] bien voir C3</note> En tel maniere leidenga il so<lb/><reg>v</reg>ent
             le seint home par paroles<reg>, </reg>tant q'il <lb/>fu
               morz, si com <reg>v</reg>os a<reg>v</reg>ez o<reg>ï</reg> conter
             arriere. <lb/></p>
@@ -80,7 +80,7 @@
           <p><hi rend="initial">Q</hi><reg>u</reg>ant la citez fu sanz pastor
             qi la <lb/>go<reg>v</reg>ernast<reg>, </reg>li citoien
               eslurent <lb/><name type="person">seint <reg>B</reg>rice</name>
-            a arce<reg>v</reg>esqe<reg>, </reg>car il estoit <lb/>de seinte <reg>v</reg>ie, encore fust il
+            a arce<reg>v</reg>esqe<reg>, </reg>car il estoit <lb/><seg type="lemma" xml:id="app12">de seinte <reg>v</reg>ie</seg><note type="apparatus" target="#app12">de seinte vie] molt nez et de seinte vie C3</note>, encore fust il
             orguilleus. Au <lb/>trentisme an apr<reg>é</reg>s ce q'il fu
             ordenez a arce<lb/><reg>v</reg>esqe <expan>et </expan>mis en la
             signorie<reg>, </reg>li <reg>v</reg>int uns g<expan>ran</expan>z <lb/>anuiz
@@ -95,7 +95,7 @@
               <expan>et </expan>si <lb/>disoient : <quote type="direct"><reg>L</reg>a piti<reg>é</reg> del seint
               home qi clers <lb/>tu fus a fet celer molt longement tes ma<lb/>les oe<reg>v</reg>res
               <expan>et </expan>ta grant luxure: <expan>et </expan><reg>D</reg>ex ne nos <lb/>lest mes baisier tiels
-              meins<reg>, </reg>car eles ne <lb/>sont mie dignes.</quote> <name type="person">Seinz <reg>B</reg>rices</name> respondoit <lb/>qanq'il pooit encontre <expan>et </expan>si disoit qe onqes <lb/>teil chose ne li estoit a<reg>v</reg>enue<reg>, </reg><reg>m</reg>es com <lb/>plus s'en escondissoit. <expan>et </expan>cil meins l'en cre<lb/>oient<reg>, </reg><reg>t</reg>ant qe <name type="person">seinz <reg>B</reg>rices</name>
+              meins<reg>, </reg>car eles ne <lb/>sont mie dignes.</quote> <name type="person">Seinz <reg>B</reg>rices</name> respondoit <lb/>qanq'il pooit encontre <expan>et </expan>si disoit qe onqes <lb/>teil chose <seg type="lemma" xml:id="app13">ne</seg><note type="apparatus" target="#app13">ne] ne ne C3</note> li estoit a<reg>v</reg>enue<reg>, </reg><reg>m</reg>es com <lb/>plus s'en escondissoit. <expan>et </expan>cil meins l'en cre<lb/>oient<reg>, </reg><reg>t</reg>ant qe <name type="person">seinz <reg>B</reg>rices</name>
             dist<reg>, </reg>qant il <reg>v</reg>it <lb/>q'il n'i porroit a eus durer en nule maniere<reg>, </reg><lb/>qe l'en li aportast l'enfant de<reg>v</reg>ant lui. Li
             en<lb/>fes fu aportez qi n'a<reg>v</reg>oit qe .<seg type="number">xxx</seg>. <reg>j</reg>orz. Q<expan>an</expan>t <lb/>
             <cb n="d"/> il fu mi<reg>s</reg> de<reg>v</reg>ant le pueple <reg>q</reg>i la estoit assam<lb/>blez <expan>et </expan>de<reg>v</reg>ant <name type="person">seint <reg>B</reg>rice</name><reg>, </reg><name type="person"><reg>s</reg>einz <reg>B</reg>rices</name> parla <lb/><reg>e</reg>t si dist : <lb/>
@@ -104,10 +104,10 @@
       </div>
       <div type="chapter" n="3">
         <div type="section" n="1">
-          <p><quote type="direct"> <hi rend="initial">E</hi><reg>n</reg>fes, <reg>j</reg>e te con<reg>j</reg>ur par nostre <reg>S</reg>ig<lb/>nor <name type="person" xml:id="jesus"><reg>J</reg>esu <reg>C</reg>rist</name> le fil <reg>D</reg>eu qi est puis<lb/>sanz seur
+          <p><quote type="direct"> <hi rend="initial">E</hi><reg>n</reg>fes, <reg>j</reg>e te con<reg>j</reg>ur <seg type="lemma" xml:id="app14">par</seg> nostre <reg>S</reg>ig<lb/>nor <name type="person" xml:id="jesus"><reg>J</reg>esu <reg>C</reg>rist</name> le fil <reg>D</reg>eu qi est puis<lb/>sanz seur
               tote creature. qe tu dies <lb/>de<reg>v</reg>ant
               toz ceus qi ci sont assamblez aperte<lb/>ment <expan>et </expan>sanz atar<reg>j</reg>ance
-              se <reg>j</reg>e t'engendrai.</quote><note type="person" target="#jesus">(1 – 30) Jésus-Christ, messie. Les chrétiens le reconnaissent comme le fils unique de Dieu.</note> <lb/>Tuit cil qi la estoient
+              se <reg>j</reg>e t'engendrai.</quote><note type="apparatus" target="#app14">par] de part C2</note><note type="person" target="#jesus">(1 – 30) Jésus-Christ, messie. Les chrétiens le reconnaissent comme le fils unique de Dieu.</note> <lb/>Tuit cil qi la estoient
             se teurent. <reg>e</reg>t li enfes<note type="editorial">Le texte latin spécifie que l'enfant n'a que trente jours.</note> <lb/>respondi par la <reg>v</reg>olent<reg>é</reg> nostre <reg>S</reg>ignor
               a <name type="person">se<expan>in</expan>t <lb/><reg>B</reg>rice</name> 
                 <expan>et </expan>si dist<reg> : </reg><quote type="direct">Tu n'ies mie mon pere.</quote> Dont <lb/><expan>con</expan>men<reg>ç</reg>a toz li
@@ -123,13 +123,13 @@
             seroit <lb/>lor pasteur ne lor e<reg>v</reg>esqe. <name type="person">Seinz
               <reg>B</reg>rices</name> qui <lb/>mout estoit en grant angoisse de ce
             que <lb/>li pueples le demenoit en tel maniere. <lb/>prist charbons toz ardanz de<reg>v</reg>ant lui en <lb/>sa
-            <reg>v</reg>este<reg>ü</reg>re<reg>, </reg>si les emporta tres<reg/>q'a la sepou<lb/>ture <name type="person">seint <reg>M</reg>artin</name>. de<reg>v</reg>ant lui bien estre<expan>in</expan>z <lb/><reg>e</reg>t qant il i par<reg>v</reg>int<reg>, </reg>il les geta <reg>j</reg>us ne onqes <lb/>sa
+            <reg>v</reg>este<reg>ü</reg>re<reg>, </reg>si les emporta tres<reg/>q'a <seg type="lemma" xml:id="app15">la sepou<lb/>ture <name type="person">seint <reg>M</reg>artin</name></seg><note type="apparatus" target="#app15">la sepou … Martin] la seint Martin sepouture C3</note>. de<reg>v</reg>ant lui bien estre<expan>in</expan>z <lb/><reg>e</reg>t qant il <seg type="lemma" xml:id="app16">i</seg><note type="apparatus" target="#app16">i] om. C2</note> par<reg>v</reg>int<reg>, </reg>il les geta <reg>j</reg>us ne onqes <lb/>sa
             <reg>v</reg>este<reg>ü</reg>re ne fu de noient brullee. Lors <lb/>parla li e<reg>v</reg>esqes
             au pueple <expan>et </expan>si lor dist<reg> : </reg><quote type="direct">
                 Bea<expan>us</expan> <lb/>signors, saciez qe noient
               plus qe cis dras <lb/>est empiriez ne maumis par le feu ne
-              <expan>par</expan> <lb/>la flambe qi a lui est a<reg>j</reg>ostee<reg>, </reg>si com <reg>v</reg>ous <lb/>a<reg>v</reg>ez
-              o<reg>ï</reg> <expan>et </expan><reg>v</reg>e<reg>ü</reg><reg>, </reg>noient plus n'est mon cors <lb/>conciez ne atouchiez par l'atochement de <lb/>ceste feme.</quote> Cil ne l'en
+              <expan>par</expan> <lb/>la flambe qi a lui <seg type="lemma" xml:id="app17">est</seg> a<reg>j</reg>ostee<reg>, </reg>si com <reg>v</reg>ous <lb/>a<reg>v</reg>ez
+              o<reg>ï</reg> <expan>et </expan><reg>v</reg>e<reg>ü</reg><reg>, </reg>noient plus n'est mon cors <lb/>conciez ne atouchiez par l'atochement de <lb/>ceste feme.</quote><note type="apparatus" target="#app17">est] a esté C3</note> Cil ne l'en
             <reg>v</reg>oudrent croire por <lb/>quanq'il a<reg>v</reg>oient
             <reg>v</reg>e<reg>ü</reg><reg>, </reg>einz le trestrent <expan>et </expan><lb/>geterent
             fors de la cit<reg>é</reg>. <lb/>
@@ -143,7 +143,7 @@
             <hi rend="initial">E</hi><reg>i</reg>nsint fu aemplie la parole <name type="person">seint <lb/><reg>M</reg>artin</name>: qi li dist q'il a<reg>v</reg>eroit
             <expan>mout</expan> <lb/>de paines <expan>et </expan>de ad<reg>v</reg>ersitez en l'e<reg>v</reg>es<lb/>chi<reg>é</reg> <expan>et </expan>en la
             signorie. Qant <name type="person">seinz <reg>B</reg>rices</name> fu <lb/>
-            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tours, ville du centre de la France.</note>. <expan>et </expan><corr>chaciez</corr>, li citoi<expan>en</expan> <lb/>firent
+            einsi getez de la cit<reg>é</reg> de <name type="place" xml:id="tours"><reg>T</reg>orz</name><note type="place" target="#tours">Tours, ville du centre de la France.</note>. <expan>et </expan><seg type="lemma" xml:id="app18"><corr>chaciez</corr></seg><note type="apparatus" target="#app18">chaciez] sachiez C1</note>, li citoi<expan>en</expan> <lb/>firent
             arce<reg>v</reg>esqe de <name type="person" xml:id="justien"><reg>J</reg>ustinien</name><note type="person" target="#justien">Évêque de Tours, successeur de saint Brice suite à son exil.</note>. <expan>et </expan><name type="person">seinz
               <reg>B</reg>rice</name>s <lb/>s'en ala a <name type="place" xml:id="rome"><reg>R</reg>ome</name><note type="place" target="#rome">Ville italienne, capitale de l'empire romain d'occident.</note> a l'apostole<reg>, </reg>si li conta tout <lb/>em plorant coment
               l'oe<reg>v</reg>re de lui estoit a<lb/>lee. <expan>et </expan>si li dist qe ce estoit a bon
@@ -152,15 +152,15 @@
             <pb n="128" facs="http://gallica.bnf.fr/ark:/12148/btv1b84259980/f265.item"/>
             <cb n="a"/>
             <reg>p</reg>echi<reg>é</reg> en<reg>v</reg>ers <name type="person">seint Martin</name> le
-            seint home <lb/>.<expan>et </expan>dites meintes
+            seint <seg type="lemma" xml:id="app19">home</seg><note type="apparatus" target="#app19">home] home home C1</note> <lb/>.<expan>et </expan>dites meintes
             paroles qi li gre<reg>v</reg>erent <lb/><expan>et </expan>la ou il a<reg>v</reg>oit
             <reg>v</reg>e<reg>ü</reg>es ses <reg>v</reg>ertuz<reg>, </reg>ne les a<reg>v</reg>oit <lb/>il mie
             cre<reg>ü</reg>es. Qant cil de <name type="place"><reg>T</reg>ors</name> sorent
             qe <name type="person">se<expan>in</expan>z <lb/><reg>B</reg>rices</name> estoit einsi
               a <name type="place"><reg>R</reg>ome</name> alez<reg>, </reg>il trestrent
-              a <lb/><name type="person"><reg>J</reg>ustien</name> lor arce<reg>v</reg>esqe. <expan>et </expan>si li distrent q'il s'en <lb/>alast apr<reg>é</reg>s <name type="person">seint
+              a <lb/><name type="person"><reg>J</reg>ustien</name><note type="apparatus" target="#app20">Justien] Justinien C2</note> lor arce<reg>v</reg>esqe. <expan>et </expan>si li distrent q'il s'en <lb/>alast apr<reg>é</reg>s <name type="person">seint
               <reg>B</reg>rice</name> a <name type="place"><reg>R</reg>ome</name><reg>, </reg>si fust
-            encon<lb/>tre lui del tout<reg>, </reg>si com por lui me<reg>ï</reg>smes. <expan>et </expan>s'il <lb/>ce ne fesoit<reg>, </reg>bien se<reg>ü</reg>st q'il le desposeroient. <lb/>Dont issi <name type="person"><reg>J</reg>ustiens</name> de la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name>. <expan>et </expan>ala tant <lb/>q'il <reg>v</reg>int
+            encon<lb/>tre lui del tout<reg>, </reg>si com por lui me<reg>ï</reg>smes. <expan>et </expan>s'il <lb/>ce ne fesoit<reg>, </reg>bien se<reg>ü</reg>st q'il le desposeroient. <lb/>Dont issi <name type="person"><reg>J</reg>ustiens</name><note type="apparatus" target="#app21">Justiens] Justinien C2</note> de la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name>. <expan>et </expan>ala tant <lb/>q'il <reg>v</reg>int
               a <name type="place" xml:id="vercelles"><reg>V</reg>erziaus</name><note type="place" target="#vercelles">Vercelles, ville de la Gaule Transpadane, située près du lac de Côme.</note> en <name type="place" xml:id="lombardie"><reg>L</reg>ombardie</name><note type="place" target="#lombardie">Région du Nord de l'Italie</note>: <expan>et </expan>la acou<lb/>cha il malades<reg>, </reg>si morut par
             la <reg>v</reg>olentet <lb/>nostre <reg>S</reg>ignor. <lb/>
           </p>
@@ -170,23 +170,23 @@
         <div type="section" n="1">
           <p>
             <hi rend="initial">Q</hi><reg>u</reg>ant cil de <name type="place"><reg>T</reg>ors</name> sorent
-            la no<reg>v</reg>ele <lb/>de <name type="person"><reg>J</reg>ustien</name> qi mors estoit<reg>, </reg>il ne <lb/>deguerpirent mie lor
+            la no<reg>v</reg>ele <lb/>de <name type="person"><reg>J</reg>ustien</name><note type="apparatus" target="#app22">Justien] Justinien C2 C3</note> qi mors estoit<reg>, </reg>il ne <lb/>deguerpirent mie lor
             grant <lb/>felonie<reg>, </reg>einz remistrent <name type="person" xml:id="armense"><reg>A</reg>rmense</name><note type="person" target="#armense">Évêque de Tours, successeur de Justinien et de saint Brice.</note> en la <lb/>chaere <expan>et </expan>en la signorie. Et
               <name type="person">seinz <reg>B</reg>rices</name> qi <lb/>en <name type="place"><reg>R</reg>ome</name> estoit chantoit messe en la cit<reg>é</reg>. <lb/><expan>et </expan>ploroit por les mesfez
               q'il a<reg>v</reg>oit fez en<reg>v</reg>ers <lb/><name type="person">seint <reg>M</reg>artin</name>. Qant <reg>v</reg>int
             au septieme an<reg>, </reg><lb/>il s'en repaira par la
-            <reg>v</reg>olent<reg>é</reg> de l'apostoile <expan>et </expan><lb/>par s'auctorit<reg>é</reg> a la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name> <expan>et </expan>ala tant q'il <lb/><reg>v</reg>int au chastel de <name type="place" xml:id="lodun"><reg>L</reg>odun</name><note type="place" target="#lodun">Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle ville de Montlouis-sur-Loire.</note><reg>, </reg>se s'i herberga une <lb/>nuit<reg>. </reg><reg>Et </reg>adonc estoit
-              <name type="person"><reg>A</reg>rmenses</name> molt mala<lb/>des de molt crueles fie<reg>v</reg>res<reg>, </reg>si q'il rendi l'ame <lb/>a mienuit. Et meintenant
+            <reg>v</reg>olent<reg>é</reg> de l'apostoile <expan>et </expan><lb/>par s'auctorit<reg>é</reg> a la cit<reg>é</reg> de <name type="place"><reg>T</reg>ors</name> <expan>et </expan>ala tant q'il <lb/><reg>v</reg>int au chastel de <name type="place" xml:id="lodun"><reg>L</reg>odun</name><note type="place" target="#lodun">Ancien vicus de Laudiacum, mentionné dans le texte de Grégoire de Tours, actuelle ville de Montlouis-sur-Loire.</note><reg>, </reg><seg type="lemma" xml:id="app23">se s'i</seg><note type="apparatus" target="#app23">se s'i] si se C2 C3</note> herberga une <lb/>nuit<reg>. </reg><reg>Et </reg>adonc estoit
+              <name type="person"><reg>A</reg>rmenses</name> <seg type="lemma" xml:id="app24">molt</seg><note type="apparatus" target="#app24">molt] om. C2 C3</note> mala<lb/>des de molt crueles fie<reg>v</reg>res<reg>, </reg>si q'il rendi l'ame <lb/>a mienuit. Et meintenant
               q'il fu morz,
             le <lb/>sot <name type="person">seinz <reg>B</reg>rices</name> par
             a<reg>v</reg>ision<reg>, </reg>si dist a ses com<lb/>paignons qi ensamble
             o lui estoient<reg> : </reg><quote type="direct"><reg>L</reg>e<reg>v</reg>ez <lb/>sus isnielement<reg>, </reg>si qe nos puissons
-              <reg>v</reg>enir <lb/>a tens a enfo<reg>ï</reg>r l'arce<reg>v</reg>esqe de <name type="place"><reg>T</reg>ors</name>.</quote> Lors s'es<lb/>murent <expan>et </expan>qant il <reg>v</reg>indrent a la porte
+              <reg>v</reg>enir <lb/>a tens a <seg type="lemma" xml:id="app25">enfo<reg>ï</reg>r</seg> <seg type="lemma" xml:id="app26">l'arce<reg>v</reg>esqe</seg> de <name type="place"><reg>T</reg>ors</name>.</quote><note type="apparatus" target="#app25">enfoïr] l'enfoïr C2 C3</note><note type="apparatus" target="#app26">l'arcevesqe] del arcevesqe C2</note> Lors s'es<lb/>murent <expan>et </expan>qant il <reg>v</reg>indrent a la porte
               de <lb/><name type="place"><reg>T</reg>ors</name><reg>, </reg>si entrerent
               dedenz: <expan>et </expan>a cele eure
             droit <lb/>emportoit l'en l'arce<reg>v</reg>esqe
             enfo<reg>ï</reg>r qi morz <lb/>estoit par l'autre porte
-              de la cit<reg>é</reg>. <expan>et </expan>mout <lb/>de clers <expan>et </expan>d'autres genz aloient apr<reg>é</reg>s por <lb/>l'enfo<reg>ï</reg>r. Et qant <name type="person"><reg>A</reg>rmenses</name> li arce<reg>v</reg>esqes <lb/>fu
+              de la cit<reg>é</reg>. <expan>et </expan>mout <lb/>de clers <expan>et </expan>d'autres genz aloient apr<reg>é</reg>s <seg type="lemma" xml:id="app27">por</seg><note type="apparatus" target="#app27">por] a C2 C3</note> <lb/>l'enfo<reg>ï</reg>r. Et qant <name type="person"><reg>A</reg>rmenses</name> li arce<reg>v</reg>esqes <lb/>fu
               enfo<reg>ï</reg>z<reg>, </reg><name type="person">seinz <reg>B</reg>rices</name> se
             rassist en sa cha<lb/>aire en pes<reg>, </reg>sanz ce qe nus
             li contrede<reg>ï</reg>st en <lb/>nule maniere. <lb/>
@@ -202,9 +202,9 @@
               <expan>et </expan>dites<reg>. </reg>Apri<reg>é</reg>s <lb/><cb n="b"/><name type="person"><reg>s</reg>eins <reg>B</reg>rices</name>, fu arce<reg>v</reg>esqe<reg>s</reg> de <name type="place"><reg>T</reg>ors</name>: <name type="person" xml:id="eustache">seinz <lb/><reg>E</reg>ustochies</name><note type="person" target="#eustache">Évêque de Tours, successeur de Brice.</note> qi mout fu preudom
               <expan>et </expan>de grant <lb/>seinte<reg>é</reg>: <expan>et </expan>maintint l'arce<reg>v</reg>esqi<reg>é</reg> <expan>et </expan>la seg<lb/>norie <expan>et </expan>son
             pueple bien <expan>et </expan>honestement
-              a <lb/>la lo<reg>y</reg> <expan>et </expan>a l'onor nostre <reg>S</reg>ignor <name type="person"><reg>J</reg>esu <reg>C</reg>rist</name>: <lb/>de la qui gloire nos puissons tuit
+              a <lb/>la lo<reg>y</reg> <expan>et </expan>a l'<seg type="lemma" xml:id="app28">onor</seg><note type="apparatus" target="#app28">onor] amor C2 C3</note> nostre <reg>S</reg>ignor <name type="person"><reg>J</reg>esu <reg>C</reg>rist</name>: <lb/>de la qui gloire nos puissons tuit
               estre <lb/>par<reg>ç</reg>onier, ce nos otroit
-            <reg>C</reg>il qi <reg>v</reg>it <expan>et </expan>reigne <lb/>par tout le siecle des siecles<reg> ! </reg> Ame<reg>n</reg> <lb/>
+            <reg>C</reg>il qi <reg>v</reg>it <expan>et </expan>reigne <lb/>par tout <seg type="lemma" xml:id="app29">le siecle</seg><note type="apparatus" target="#app29">le siecle] les siecles C2</note> des siecles<reg> ! </reg> Ame<reg>n</reg> <lb/>
           </p>
         </div>
       </div>

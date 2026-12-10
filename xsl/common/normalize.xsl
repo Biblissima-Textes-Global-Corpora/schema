@@ -55,7 +55,7 @@
     'kephalaion':'kephalaion','segmentation':'segmentation'}"/>
   <xsl:variable name="note-map" as="map(xs:string, xs:string)" select="map{
     'footnote':'footnote','foodnote':'footnote','footnote1':'footnote','marginal':'marginal','margin':'marginal','margial':'marginal',
-    'editorial':'editorial','witness':'witness','witnesses':'witness','reference':'reference','philologique':'philological',
+    'editorial':'editorial','witness':'witness','apparatus':'apparatus','witnesses':'witness','reference':'reference','philologique':'philological',
     'philological':'philological','person':'person','place':'place','org':'org'}"/>
   <xsl:variable name="reasons" select="tokenize('omitted lost illegible lacuna undefined')"/>
   <xsl:variable name="places" select="tokenize('above below margin inline overstrike')"/>
@@ -117,9 +117,65 @@
   <xsl:template match="processing-instruction() | comment()"/>
   <xsl:template match="tei:said"><quote type="direct"><xsl:apply-templates select="@xml:lang | node()"/></quote></xsl:template>
 
-  <!-- ================================================================ apparatus: main reading only -->
-  <xsl:template match="tei:app"><xsl:apply-templates select="tei:lem/node()"/></xsl:template>
-  <xsl:template match="tei:rdg | tei:rdgGrp | tei:witDetail"/>
+  <!-- ================================================================ critical apparatus -> lemma + note
+       The edition reading (lem) stays in the text inside seg[@type=lemma]; the variants (rdg) become one note
+       type=apparatus that points to it: "lemma] reading sigla ; reading sigla". Sigla are the ids in rdg/@wit.
+       An app without lem or without a variant keeps the main reading only. -->
+  <xsl:variable name="app-note-max-words" select="3"/>
+  <xsl:template match="tei:app">
+    <xsl:variable name="lem" select="tei:lem[1]"/>
+    <xsl:variable name="rdgs" select="tei:rdg[@wit or normalize-space(.) != '' or @cause]"/>
+    <xsl:choose>
+      <xsl:when test="empty($lem) or empty($rdgs)"><xsl:apply-templates select="$lem/node()"/></xsl:when>
+      <xsl:otherwise>
+        <xsl:variable name="id" select="concat('app', count(preceding::tei:app | ancestor::tei:app) + 1)"/>
+        <xsl:variable name="lt" select="bib:app-text($lem)"/>
+        <xsl:variable name="words" select="tokenize($lt, '\s+')[. != '']"/>
+        <xsl:variable name="short" select="if (count($words) gt $app-note-max-words) then concat($words[1], ' … ', $words[last()]) else string-join($words, ' ')"/>
+        <xsl:choose>
+          <xsl:when test="normalize-space($lt) = ''">
+            <!-- addition: nothing to wrap, the note follows the last word before it -->
+            <note type="apparatus"><xsl:value-of select="concat('add.] ', string-join($rdgs ! bib:app-rdg(.), ' ; '))"/></note>
+          </xsl:when>
+          <xsl:otherwise>
+            <seg type="lemma" xml:id="{$id}"><xsl:apply-templates select="$lem/node()"/></seg>
+            <note type="apparatus" target="#{$id}"><xsl:value-of select="concat($short, '] ', string-join($rdgs ! bib:app-rdg(.), ' ; '))"/></note>
+          </xsl:otherwise>
+        </xsl:choose>
+      </xsl:otherwise>
+    </xsl:choose>
+  </xsl:template>
+
+  <!-- the text of a reading as the edition reads it: reg, corr, expan of a choice; notes and variants left out -->
+  <xsl:function name="bib:app-text" as="xs:string">
+    <xsl:param name="e" as="node()*"/>
+    <xsl:sequence select="normalize-space(string-join(for $n in $e return bib:app-node($n), ''))"/>
+  </xsl:function>
+  <xsl:function name="bib:app-node" as="xs:string">
+    <xsl:param name="n" as="node()"/>
+    <xsl:choose>
+      <xsl:when test="$n instance of text()"><xsl:sequence select="string($n)"/></xsl:when>
+      <xsl:when test="$n/self::tei:note or $n/self::tei:rdg or $n/self::tei:del or $n/self::tei:surplus"><xsl:sequence select="''"/></xsl:when>
+      <xsl:when test="$n/self::tei:lb or $n/self::tei:pb or $n/self::tei:cb"><xsl:sequence select="' '"/></xsl:when>
+      <xsl:when test="$n/self::tei:app"><xsl:sequence select="bib:app-text($n/tei:lem/node())"/></xsl:when>
+      <xsl:when test="$n/self::tei:choice">
+        <xsl:sequence select="bib:app-text((($n/tei:corr, $n/tei:reg, $n/tei:expan)[1], $n/*[not(self::tei:sic or self::tei:orig or self::tei:abbr)][1], $n/*[1])[1]/node())"/>
+      </xsl:when>
+      <xsl:when test="$n instance of element()"><xsl:sequence select="string-join(for $c in $n/node() return bib:app-node($c), '')"/></xsl:when>
+      <xsl:otherwise><xsl:sequence select="''"/></xsl:otherwise>
+    </xsl:choose>
+  </xsl:function>
+  <!-- one variant: "reading (type) sigla"; an empty reading with a cause is "om." -->
+  <xsl:function name="bib:app-rdg" as="xs:string">
+    <xsl:param name="r" as="element(tei:rdg)"/>
+    <xsl:variable name="t" select="bib:app-text($r/node())"/>
+    <xsl:variable name="sigla" select="string-join(tokenize($r/@wit, '\s+')[. != ''] ! replace(., '^#', ''), ' ')"/>
+    <xsl:sequence select="normalize-space(string-join((
+        if ($t != '') then $t else (string($r/@cause), 'om.')[. != ''][1],
+        if ($t != '' and $r/@cause) then string($r/@cause) else (),
+        $sigla), ' '))"/>
+  </xsl:function>
+  <xsl:template match="tei:rdg | tei:rdgGrp | tei:witDetail"/>   <!-- outside an app: nothing -->
 
   <!-- ================================================================ choice -->
   <xsl:template match="tei:choice">
@@ -412,6 +468,10 @@
             <refsDecl><xsl:call-template name="cref-cite"><xsl:with-param name="levels" select="bib:struct-levels(../tei:text/tei:body)"/></xsl:call-template></refsDecl>
           </xsl:when>
         </xsl:choose>
+        <xsl:variable name="wits" select="tei:fileDesc/tei:sourceDesc//tei:listWit/tei:witness | tei:fileDesc//tei:listWit/tei:witness | //tei:teiHeader//tei:listWit/tei:witness"/>
+        <xsl:if test="exists(../tei:text//tei:app[tei:rdg]) and exists($wits)">
+          <editorialDecl><p>Variants: <xsl:value-of select="string-join(distinct-values(for $w in $wits return concat($w/@xml:id, ' = ', bib:norm($w))), ' ; ')"/>.</p></editorialDecl>
+        </xsl:if>
       </encodingDesc>
       <profileDesc>
         <langUsage>

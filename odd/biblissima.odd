@@ -31,7 +31,7 @@
         <p xml:lang="en" rend="lead">A single restrictive TEI schema for ancient and medieval texts: it tells you what you can, and cannot, put in a file.</p>
         <p xml:lang="en">The profile is one schema for every text, whatever its genre (prose, verse, theatre, scholia, manuscript transcription). It has a small, simplified header, a structure that fits all genres, and a closed list of encoding choices. Each <gi>choice</gi> below is documented: what is allowed, what is not, and why.</p>
         <p xml:lang="en">Genres are not separate schemas. They are recommendations about which choices to use for a given kind of text (see the genre section).</p>
-        <p xml:lang="en">The critical apparatus is deliberately left for later: only the main reading is kept, and variation is not rewritten as note or <gi>seg</gi>. The relevant part of this ODD is commented out until the decision is taken.</p>
+        <p xml:lang="en">The critical apparatus is not encoded with <gi>app</gi>: the main reading stays in the text, wrapped in <gi>seg</gi> type=lemma, and the variant readings are written as a <gi>note</gi> of type apparatus that points to it, with the manuscript sigla.</p>
         <p xml:lang="en" rend="principles-head">Principles</p>
         <list xml:lang="en" type="principles">
           <item>Restrictive: whatever is not declared is refused, attributes included. For instance @rend exists on hi only.</item>
@@ -44,7 +44,7 @@
         <p xml:lang="fr" rend="lead">Un schéma TEI restrictif et unique pour les textes anciens et médiévaux : il dit ce qu&#x27;on peut, et ce qu&#x27;on ne peut pas, mettre dans un fichier.</p>
         <p xml:lang="fr">Le profil est un seul schéma pour tous les textes, quel que soit leur genre (prose, vers, théâtre, scholies, transcription de manuscrit). Il a un en-tête petit et simplifié, une structure adaptée à tous les genres et une liste fermée de choix d&#x27;encodage. Chaque choix ci-dessous est documenté : ce qui est permis, ce qui ne l&#x27;est pas, et pourquoi.</p>
         <p xml:lang="fr">Les genres ne sont pas des schémas distincts. Ce sont des recommandations sur les choix à employer pour un type de texte donné (voir la section sur les genres).</p>
-        <p xml:lang="fr">L&#x27;apparat critique est volontairement laissé pour plus tard : seule la lecture principale est conservée, et la variation n&#x27;est pas réécrite en note ni en <gi>seg</gi>. La partie correspondante de cet ODD est mise en commentaire jusqu&#x27;à ce que la décision soit prise.</p>
+        <p xml:lang="fr">L&#x27;apparat critique n&#x27;est pas encodé avec <gi>app</gi> : la lecture principale reste dans le texte, enveloppée dans un <gi>seg</gi> type=lemma, et les variantes sont écrites dans une <gi>note</gi> de type apparatus qui y renvoie, avec les sigles des manuscrits.</p>
         <p xml:lang="fr" rend="principles-head">Principes</p>
         <list xml:lang="fr" type="principles">
           <item>Restrictif : tout ce qui n&#x27;est pas déclaré est refusé, attributs compris. Par exemple @rend n&#x27;existe que sur hi.</item>
@@ -2125,7 +2125,7 @@
       <!-- ============================================================ EDITORIAL -->
       <div xml:id="group.editorial" type="group">
         <head xml:lang="en">Editorial interventions</head><head xml:lang="fr">Interventions éditoriales</head>
-        <p xml:lang="en">Readings, lacunae and corrections. The critical apparatus is for later.</p><p xml:lang="fr">Lectures, lacunes et corrections. L&#x27;apparat critique est pour plus tard.</p>
+        <p xml:lang="en">Readings, lacunae and corrections. The critical apparatus is a note on the lemma.</p><p xml:lang="fr">Lectures, lacunes et corrections. L&#x27;apparat critique est une note sur le lemme.</p>
       <div xml:id="editorial.choice" type="choice">
         <head xml:lang="en">Alternative readings (choice)</head>
         <head xml:lang="fr">Lectures alternatives (choice)</head>
@@ -2582,12 +2582,11 @@
         </specGrp>
       </div>
       <div xml:id="editorial.app" type="choice">
-        <head xml:lang="en">Critical apparatus (for later)</head>
-        <head xml:lang="fr">Apparat critique (pour plus tard)</head>
-        <p xml:lang="en">Not allowed now. Only the main reading is kept in the text; <gi>app</gi>, <gi>lem</gi>, <gi>rdg</gi>, <gi>rdgGrp</gi>, <gi>witDetail</gi>, <gi>variantEncoding</gi> and the <gi>witness</gi> list are commented out in this ODD. Variation is not rewritten as note or <gi>seg</gi>.</p>
-        <p xml:lang="en">The options to decide later are: parallel segmentation (<gi>app</gi> with <gi>lem</gi> and <gi>rdg</gi> in the text), a location-referenced apparatus (<gi>app</gi> with <att>from</att> and <att>to</att>) or an external apparatus file. A bare <gi>lem</gi> is not valid <gi>TEI</gi>, so the profile does not invent one. To enable the apparatus, remove the comment around its specGrpRef in the schemaSpec.</p>
-        <p xml:lang="fr">Non permis pour le moment. Seule la lecture principale est conservée dans le texte ; <gi>app</gi>, <gi>lem</gi>, <gi>rdg</gi>, <gi>rdgGrp</gi>, <gi>witDetail</gi>, <gi>variantEncoding</gi> et la liste de témoins sont mis en commentaire dans cet ODD. La variation n&#x27;est pas réécrite en note ni en <gi>seg</gi>.</p>
-        <p xml:lang="fr">Les options à trancher plus tard sont : la segmentation parallèle (<gi>app</gi> avec <gi>lem</gi> et <gi>rdg</gi> dans le texte), un apparat référencé par position (<gi>app</gi> avec <att>from</att> et <att>to</att>) ou un fichier d&#x27;apparat externe. Un <gi>lem</gi> isolé n&#x27;est pas du <gi>TEI</gi> valide, le profil n&#x27;en invente donc pas. Pour activer l&#x27;apparat, retirez le commentaire autour de son specGrpRef dans le schemaSpec.</p>
+        <head xml:lang="en">Critical apparatus (as notes)</head>
+        <head xml:lang="fr">Apparat critique (en notes)</head>
+        <p xml:lang="en"><gi>app</gi>, <gi>lem</gi>, <gi>rdg</gi>, <gi>rdgGrp</gi>, <gi>witDetail</gi> and <gi>variantEncoding</gi> are not allowed. The reading of the edition (<gi>lem</gi>) stays in the text inside <gi>seg</gi> type=lemma, which carries an <att>xml:id</att>; the variants are one <gi>note</gi> with <att>type</att>=apparatus and <att>target</att> pointing to that <gi>seg</gi>. The note follows the usual layout of a printed apparatus, <q>lemma] reading sigla ; reading sigla</q>: a lemma of more than three words is shortened to its first and last word, an omission reads <q>om.</q>, and the sigla are the <att>xml:id</att> of the manuscripts, explained in a paragraph of <gi>editorialDecl</gi>. The text of an apparatus note is never part of the text of the edition.</p>
+        <p xml:lang="fr"><gi>app</gi>, <gi>lem</gi>, <gi>rdg</gi>, <gi>rdgGrp</gi>, <gi>witDetail</gi> et <gi>variantEncoding</gi> ne sont pas permis. La lecture de l&#x27;édition (<gi>lem</gi>) reste dans le texte, dans un <gi>seg</gi> type=lemma qui porte un <att>xml:id</att> ; les variantes forment une <gi>note</gi> avec <att>type</att>=apparatus et <att>target</att> qui désigne ce <gi>seg</gi>. La note suit la présentation d&#x27;un apparat imprimé, <q>lemme] leçon sigles ; leçon sigles</q> : un lemme de plus de trois mots est abrégé en son premier et son dernier mot, une omission s&#x27;écrit <q>om.</q>, et les sigles sont les <att>xml:id</att> des manuscrits, expliqués dans un paragraphe d&#x27;<gi>editorialDecl</gi>. Le texte d&#x27;une note d&#x27;apparat ne fait jamais partie du texte de l&#x27;édition.</p>
+        <p><egXML xmlns="http://www.tei-c.org/ns/Examples" valid="true"><p>... la <seg type="lemma" xml:id="app12">vie de mon signeur</seg><note type="apparatus" target="#app12">vie ... signeur] de C3</note> ...</p></egXML></p>
         <specGrp xml:id="spec.editorial.app">
           <elementRef key="app"/>
           <elementRef key="lem"/>
@@ -3075,8 +3074,8 @@
       <div xml:id="notes.note" type="choice">
         <head xml:lang="en">Notes</head>
         <head xml:lang="fr">Notes</head>
-        <p xml:lang="en">note holds a note. <att>type</att> is required and comes from a closed list (footnote, marginal, editorial, <gi>witness</gi>, reference, philological, person, place); <att>place</att> says where it sits (inline, margin, foot, end, above, below); <att>target</att> points to the passage it concerns. A note may sit in a paragraph, a line, a heading or a division, but never inside a phrase-level element, another note, a name or the header.</p>
-        <p xml:lang="fr">note contient une note. <att>type</att> est obligatoire et vient d&#x27;une liste fermée (footnote, marginal, editorial, <gi>witness</gi>, reference, philological, person, place) ; <att>place</att> dit où elle se trouve (inline, margin, foot, end, above, below) ; <att>target</att> désigne le passage concerné. Une note peut figurer dans un paragraphe, un vers, un titre ou une division, mais jamais dans un élément de niveau phrase, une autre note, un nom ou l&#x27;en-tête.</p>
+        <p xml:lang="en">note holds a note. <att>type</att> is required and comes from a closed list (footnote, marginal, editorial, <gi>witness</gi>, apparatus, reference, philological, person, place); <att>place</att> says where it sits (inline, margin, foot, end, above, below); <att>target</att> points to the passage it concerns. A note may sit in a paragraph, a line, a heading or a division, but never inside a phrase-level element, another note, a name or the header.</p>
+        <p xml:lang="fr">note contient une note. <att>type</att> est obligatoire et vient d&#x27;une liste fermée (footnote, marginal, editorial, <gi>witness</gi>, apparatus, reference, philological, person, place) ; <att>place</att> dit où elle se trouve (inline, margin, foot, end, above, below) ; <att>target</att> désigne le passage concerné. Une note peut figurer dans un paragraphe, un vers, un titre ou une division, mais jamais dans un élément de niveau phrase, une autre note, un nom ou l&#x27;en-tête.</p>
         <p><egXML xmlns="http://www.tei-c.org/ns/Examples" valid="false"><note type="margial">...</note></egXML></p>
         <p><egXML xmlns="http://www.tei-c.org/ns/Examples" valid="true"><note type="marginal" place="margin">...</note></egXML></p>
         <specGrp xml:id="spec.notes.note">
@@ -3140,6 +3139,7 @@
                   <valItem ident="marginal"/>
                   <valItem ident="editorial"/>
                   <valItem ident="witness"/>
+                  <valItem ident="apparatus"/>
                   <valItem ident="reference"/>
                   <valItem ident="philological"/>
                   <valItem ident="person"/>
@@ -3314,7 +3314,7 @@
         <specGrpRef target="#spec.editorial.corralone"/>
         <specGrpRef target="#spec.editorial.leiden"/>
         <specGrpRef target="#spec.editorial.deladd"/>
-        <!-- FOR LATER: <specGrpRef target="#spec.editorial.app"/> -->
+        <!-- OFF: <specGrpRef target="#spec.editorial.app"/> -->
         <specGrpRef target="#spec.editorial.segtypes"/>
 
         <!-- Inline semantics -->

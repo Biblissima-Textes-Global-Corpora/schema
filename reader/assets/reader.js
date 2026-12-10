@@ -21,7 +21,8 @@
   function hasRail() { return getComputedStyle(rail).display !== 'none'; }
   function showAsides() {
     asides.forEach(function (a) {
-      a.classList.add('is-shown');
+      if (a.dataset.kind === 'app' && !root.classList.contains('app-on') && a !== active) a.classList.remove('is-shown');
+      else a.classList.add('is-shown');
     });
   }
   function layout() {
@@ -85,11 +86,35 @@
     var a = e.target.closest('.tx-aside'), an = a && anchorOf(a);
     if (an) { an.scrollIntoView({ block: 'center', behavior: 'smooth' }); setActive(a); }
   });
+  /* the number in a note leads back to its place in the text, whichever way the notes are laid out */
+  function flash(el) {
+    [].forEach.call(document.querySelectorAll('.tx-hit'), function (x) { x.classList.remove('tx-hit'); });
+    void el.offsetWidth; el.classList.add('tx-hit');
+  }
+  function fromHash() {
+    var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id);
+    if (!el) return;
+    if (el.classList.contains('tx-nref')) { flash(el); var a = byFor[el.dataset.aside]; if (a) setActive(a); }
+    else if (el.classList.contains('tx-aside')) { el.classList.add('is-shown'); el.classList.add('is-active'); }
+  }
+  document.addEventListener('click', function (e) {
+    var back = e.target.closest('a.tx-aside__n');
+    if (!back) return;
+    var an = document.getElementById(back.getAttribute('href').slice(1));
+    if (!an) return;
+    e.preventDefault(); e.stopPropagation();
+    closePop();
+    history.replaceState(null, '', '#' + an.id);
+    an.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    flash(an);
+  }, true);
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closePop(); setActive(null); layout(); } });
 
   /* ---------------------------------------------------------------- legend: jump to the previous / next occurrence */
   var SELECT = {
-    note: '.tx-a--note', corr: '.tx-a--corr', reg: '.tx-a--reg', expan: '.tx-a--expan, .tx-a--abbr', supplied: '.tx-a--supplied',
+    note: '.tx-a--note', app: '.tx-a--app', corr: '.tx-a--corr', reg: '.tx-a--reg', expan: '.tx-a--expan, .tx-a--abbr', supplied: '.tx-a--supplied',
     gap: '.tx-a--gap', unclear: '.tx-a--unclear', add: '.tx-a--add', del: '.tx-a--del, .tx-a--surplus', stage: '.tx-a--stage',
     speaker: '.tx-sp__who', pb: '.tx-pb'
   };
@@ -139,6 +164,16 @@
     if (b.dataset.act === 'larger') setZoom(zoom + .1);
     if (b.dataset.act === 'lineno') { var on = root.classList.toggle('all-lineno'); b.setAttribute('aria-pressed', on); }
   });
+  /* the variant readings of the manuscripts: shown in the margin by default for a short apparatus, on demand otherwise */
+  var appCount = asides.filter(function (a) { return a.dataset.kind === 'app'; }).length;
+  var appBtn = document.getElementById('tx-app-btn');
+  if (appCount) {
+    var setApp = function (on) { root.classList.toggle('app-on', on); if (appBtn) appBtn.setAttribute('aria-pressed', on); layout(); };
+    if (appBtn) { appBtn.hidden = false; appBtn.addEventListener('click', function () { setApp(!root.classList.contains('app-on')); }); }
+    setApp(appCount <= 120);
+  } else {
+    [].forEach.call(document.querySelectorAll('.tx-legend__app'), function (e) { e.remove(); });
+  }
   var lb = document.getElementById('tx-lb');
   if (lb) {
     lb.checked = lb.dataset.lb === '1';

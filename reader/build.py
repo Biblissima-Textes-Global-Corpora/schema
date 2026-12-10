@@ -64,6 +64,8 @@ LEGEND = """<section><details open><summary>Conventions</summary><dl class="tx-l
 <dt><span class="tx-a tx-a--corr">abc</span></dt><dd>corrected by the editor</dd>
 <dt><span class="tx-a tx-a--reg">abc</span></dt><dd>spelling regularised</dd>
 <dt><span class="tx-nref">1</span></dt><dd>note in the margin (editorial, or about a person or place)</dd>
+<dt class="tx-legend__app"><span class="tx-nref tx-nref--app">1</span></dt><dd class="tx-legend__app">variant readings of the manuscripts (critical apparatus), with the sigla</dd>
+<dt class="tx-legend__app"><span class="tx-lemma">abc</span></dt><dd class="tx-legend__app">the reading of the edition the variants are about</dd>
 <dt><span class="tx-pb">p. 12</span></dt><dd>page or column of the source</dd>
 </dl></details></section>"""
 
@@ -126,6 +128,7 @@ def main():
       <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="larger" aria-label="Larger text">A+</button>
       <span class="bt-toolbar__sep" style="width:1px;align-self:stretch;background:var(--bt-border)"></span>
       <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" data-act="lineno" aria-pressed="false">All line numbers</button>
+      <button type="button" class="bt-btn bt-btn--ghost bt-btn--sm" id="tx-app-btn" aria-pressed="false" hidden>Variants in the margin</button>
       <span class="bt-muted bt-small" style="margin-inline-start:auto">Point at or click a marked word to see what was done to it · legend (left): ‹ › jump to the previous or next one.</span>
     </div>
     @@DOC@@

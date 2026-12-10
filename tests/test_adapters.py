@@ -86,10 +86,10 @@ def _remove_keep_tail(e):
 
 @pytest.mark.parametrize("f", FIXTURES, ids=_id)
 def test_no_text_lost(f, adapted):
-    """Adapters may drop apparatus readings and layout markers, never running text."""
+    """Adapters may turn apparatus readings into notes and drop layout markers, never running text."""
     src = etree.parse(str(f)); _drop_excluded(src); _drop_excluded_seg(src); dst = etree.parse(str(adapted[f]))
     a = _text(src, ["rdg", "rdgGrp", "witDetail"])
-    for n in dst.xpath("//t:note[(@type='person' or @type='place') and @target]", namespaces={"t": TEI[1:-1]}):
+    for n in dst.xpath("//t:note[(@type='person' or @type='place' or @type='apparatus') and @target] | //t:note[@type='apparatus']", namespaces={"t": TEI[1:-1]}):
         n.getparent().remove(n) if n.tail is None else _remove_keep_tail(n)   # notes generated from header lists add text on purpose
     b = _text(dst, [])
     assert b == a, "text changed: %d vs %d chars" % (len(a), len(b))
@@ -176,3 +176,20 @@ def test_cref_pattern_becomes_citestructure(tmp_path):
     cs = list(out.iter(TEI + "citeStructure"))
     assert cs and all(c.get("match") and c.get("use") for c in cs)
     assert not list(out.iter(TEI + "cRefPattern"))
+
+
+def test_variants_become_apparatus_notes():
+    """Wauchier's app/lem/rdg -> the lemma in seg type=lemma, one note type=apparatus 'lemma] reading sigla', sigla declared."""
+    ns = {"t": TEI[1:-1]}
+    src = next((ROOT / "tests/fixtures/EditionLiSeintConfessor").glob("*.xml"))
+    tree = etree.parse(str(adapt.adapt("EditionLiSeintConfessor", src, ROOT / "out/_apparatus.xml")))
+    assert not tree.xpath("//t:app | //t:lem | //t:rdg", namespaces=ns)
+    notes = tree.xpath("//t:note[@type='apparatus']", namespaces=ns)
+    assert notes
+    for n in notes:
+        text = " ".join("".join(n.itertext()).split())
+        assert "]" in text, text
+        if n.get("target"):
+            assert tree.xpath("count(//t:seg[@type='lemma'][@xml:id=$i])", i=n.get("target")[1:], namespaces=ns) == 1
+    decl = " ".join(tree.xpath("string(//t:editorialDecl)", namespaces=ns).split())
+    assert decl.startswith("Variants:") and "C3 =" in decl

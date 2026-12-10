@@ -133,6 +133,14 @@
   "src": "../EditionLiSeintConfessor/data/jns915.jns1743.ciham-fro1.xml",
   "genre": "prose",
   "lang": "fro",
-  "focus": "Critical edition (A. Pinche): the notes about people and places stand next to the first mention, like any other note"
+  "focus": "Critical edition (A. Pinche): variants of the manuscripts as notes of their own colour, and the notes about people and places next to the first mention"
+ },
+ {
+  "id": "wauchier-dialogues",
+  "corpus": "EditionLiSeintConfessor",
+  "src": "../EditionLiSeintConfessor/data/jns915.jns2117.ciham-fro1.xml",
+  "genre": "prose",
+  "lang": "fro",
+  "focus": "Critical edition with a long apparatus: the variants of the manuscripts C1, C2, C3 as notes of their own colour (off by default for a long text)"
  }
 ]

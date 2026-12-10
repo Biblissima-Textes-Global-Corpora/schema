@@ -14,6 +14,7 @@
   --tx-del: #b3261e;       --tx-del-bg: #f8e6e4;
   --tx-stage: #a4262c;     --tx-stage-bg: #f6e6e4;
   --tx-speaker: #17375e;
+  --tx-app: #a3336b;       --tx-app-bg: #f6e4ee;
   --tx-rail-w: 300px;
 }
 :root[data-theme="dark"] {
@@ -28,6 +29,7 @@
   --tx-del: #f0908a;       --tx-del-bg: #3a1917;
   --tx-stage: #e5908a;     --tx-stage-bg: #3a1c1b;
   --tx-speaker: #9fc1ea;
+  --tx-app: #e68fbd;       --tx-app-bg: #3a2030;
 }
 
 /* ------------------------------------------------------------------ page shell */
@@ -222,3 +224,20 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 
 /* a correction that removes something (empty corr) leaves a caret, so it can be found */
 .tx-a--corr:empty::before { content: '\2038'; font-style: normal; color: var(--tx-corr, currentColor); }
+
+/* the note number is a link back to the text */
+a.tx-aside__n { text-decoration: none; cursor: pointer; } a.tx-aside__n:hover { text-decoration: underline; }
+.tx-nref { scroll-margin-top: calc(var(--bt-header-h) + 90px); }
+
+/* critical apparatus: the variants of the manuscripts, a note of its own colour; the lemma it is about is dotted */
+.tx-a--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
+.tx-nref--app { background: var(--tx-app-bg); color: var(--tx-app); }
+.tx-lemma { text-decoration: underline dotted var(--tx-app); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.tx-aside--app { --k: var(--tx-app); --bg: var(--tx-app-bg); }
+.tx-aside--app .tx-aside__b { border-inline-start-color: var(--tx-app); }
+a.tx-aside__n--app { color: var(--tx-app); }
+.tx-app__lem { font-style: italic; } .tx-app__br { color: var(--tx-app); font-weight: 600; margin-inline: .1em; }
+.tx-app__r { font-style: italic; } .tx-app__sep { color: var(--bt-ink-faint); }
+.tx-app__w { font-family: var(--bt-font-ui); font-size: .85em; font-weight: 600; color: var(--tx-app); letter-spacing: .02em; }
+.tx-chip--app { --c: var(--tx-app); --c-bg: var(--tx-app-bg); } .tx-feat__item--app { --k: var(--tx-app); }
+html:not(.app-on) .tx-aside--app:not(.is-active):not(.tx-pop) { display: none; }

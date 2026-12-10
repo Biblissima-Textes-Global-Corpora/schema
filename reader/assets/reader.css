@@ -151,11 +151,11 @@ h2.tx-head { font-size: 1.5em; } h3.tx-head { font-size: 1.25em; } h4.tx-head, h
 .bt-entry .tx-p { font-family: var(--bt-font-text); font-size: 1.05em; margin: 0 0 .4em; max-width: none; line-height: 1.45; }
 .bt-entry__n { font-weight: 700; color: var(--tx-note); margin-inline-end: .3em; cursor: pointer; } .bt-entry__n:hover { text-decoration: underline; }
 /* variants: "lemma sigla] reading sigla" in a colour of their own; the lemma in the text is dotted, followed by a superscript letter */
-.bt-entries[data-kind="app"] .bt-entry { --k: var(--tx-app); --bg: var(--tx-app-bg); font-family: var(--bt-font-text); font-size: 1.02em; }
+.bt-entries[data-kind="app"] .bt-entry { --k: var(--tx-app); --bg: var(--tx-app-bg); font-size: 1.05em; }   /* same font and size as the text of the notes */
 .bt-entries[data-kind="app"] .bt-entry::before { content: attr(data-l); font-family: var(--bt-font-ui); font-weight: 700; font-size: .8em; color: var(--tx-app); margin-inline-end: .4em; cursor: pointer; }
 .bt-lem { font-style: italic; } .bt-lem::after { content: ']'; color: var(--tx-app); font-weight: 600; margin-inline: .1em .15em; font-style: normal; }
 .bt-rdg { font-style: italic; } .bt-rdg + .bt-rdg::before { content: '; '; color: var(--bt-ink-faint); font-style: normal; }
-.bt-wit { font-family: var(--bt-font-ui); font-style: normal; font-size: .82em; font-weight: 600; color: var(--tx-app); letter-spacing: .02em; }
+.bt-wit { font-style: normal; font-size: .9em; font-weight: 600; color: var(--tx-app); letter-spacing: .02em; }
 .bt-entry[data-loc]::after { content: attr(data-loc); float: inline-end; font-family: var(--bt-font-ui); font-size: .7em; color: var(--bt-ink-faint); margin-inline-start: .6em; }
 /* when the rail has no room (narrow screens), an aside is shown as a popover under the clicked word */
 .tx-pop { position: absolute; z-index: 50; inline-size: min(320px, 90vw); box-shadow: var(--bt-shadow-pop); }

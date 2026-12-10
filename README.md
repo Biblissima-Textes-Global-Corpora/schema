@@ -46,7 +46,7 @@ Check a corpus end to end (adapter, RNG, Schematron, HookTest equivalence; needs
 ## Reading view (proof of concept)
 
 `reader/` shows texts adapted to the profile with the poc-front design (`tokens.css`, `base.css`): one XSL
-(`reader/xsl/reader.xsl`), one stylesheet (`reader/assets/reader.css`) and a small script. 16 samples chosen from
+(`reader/xsl/reader.xsl`: the text and the entries of its notes, nothing else; `reader/xsl/reader-panels.xsl` adds the metadata, counts and outline of the demo pages), one stylesheet (`reader/assets/reader.css`) and a small script. 18 samples chosen from
 the repositories (Greek and Latin drama, verse and prose, medieval French and Iberian texts, manuscript
 transcriptions, fragments) are listed in `reader/samples.json`; their adapted TEI is in `reader/samples/`.
 Corrections, regularisations, abbreviations, supplied text, gaps, additions, deletions, stage directions and editorial

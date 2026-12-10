@@ -101,7 +101,7 @@ def main():
     cards = []
     with PySaxonProcessor(license=False) as proc:
         xslt = proc.new_xslt30_processor()
-        exe = xslt.compile_stylesheet(stylesheet_file=str(HERE / "xsl/reader.xsl"))
+        exe = xslt.compile_stylesheet(stylesheet_file=str(HERE / "xsl/reader-panels.xsl"))
         for s in samples:
             adapted = HERE / "samples" / (s["id"] + ".xml")
             if redo or not adapted.exists():

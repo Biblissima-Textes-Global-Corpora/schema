@@ -1,19 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Reading view of a text adapted to the Biblissima profile.
+  Reading view of a text adapted to the Biblissima profile: the TEXT only.
 
   Input : TEI conforming to out/biblissima.rng (so only the 76 allowed elements ever occur).
   Output: one HTML fragment <div class="tx-doc"> made of
-            .tx-meta  (description list from the header)
-            .tx-feat  (what the text contains, one toggle per kind of editorial intervention)
-            .tx-toc   (table of contents)
-            .tx-text  (the text itself, annotated inline)
-            .tx-rail  (side notes: one <aside> per annotation, placed in the margin by reader.js)
+            .tx-text  (the text itself, with its Leiden marks)
+            .tx-rail  (the entries of the notes: <section class="bt-entries" data-kind="note|app"> of <aside class="bt-entry">)
 
-  Every annotated element becomes <span class="tx-a tx-a-KIND" data-aside="ID"> in the text and an
-  <aside id="ID" class="tx-aside tx-aside-KIND"> in the rail, so the reader can show either.
-  Because the profile keeps one reading per duet (sic/corr, orig/reg, abbr/expan), the asides say
-  what was done to the text ("corrected", "expanded") but not what the source had.
+  Notes: a note is <a class="bt-ref" data-kind="note" id="r-ID" href="#e-ID">1</a> in the text and
+  <aside class="bt-entry" id="e-ID" data-ref="r-ID" data-n data-type> in its entries. A critical apparatus note is carried by its
+  lemma, <span class="bt-ref" data-kind="app" id="r-ID" data-entry="e-ID">lemma</span>, and its entry reads bt-lem / bt-rdg / bt-wit.
+  No metadata, counts of annotations or outline: see reader-panels.xsl, which imports this stylesheet and adds them.
+  Because the profile keeps one reading per duet (sic/corr, orig/reg, abbr/expan), the text says what was done to it
+  (Expansion, Correction, Normalisation, in the tooltip) but not what the source had.
 -->
 <xsl:stylesheet xmlns:bt="https://biblissima.fr/ns/reader" version="3.0"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -27,135 +26,38 @@
 
   <!-- 'manuscript' shows line breaks as lines by default -->
   <xsl:param name="genre" select="'prose'"/>
-  <xsl:param name="toc-max" select="600" as="xs:integer"/>
 
   <xsl:key name="by-id" match="*" use="generate-id()"/>
 
-  <!-- ===================================================================== document -->
+  <!-- ===================================================================== document
+       The output is the text and its entries, nothing else: no metadata, no counts, no outline (those are in reader-panels.xsl). -->
   <xsl:template match="/TEI">
     <div class="tx-doc" data-genre="{$genre}" data-lang="{(text/@xml:lang, //profileDesc//language/@ident, 'und')[1]}">
-      <xsl:call-template name="meta"/>
-      <xsl:call-template name="features"/>
-      <xsl:call-template name="toc"/>
-      <div class="tx-text" lang="{(text/@xml:lang, 'und')[1]}">
-        <xsl:apply-templates select="text/body"/>
-      </div>
-      <div class="tx-rail" aria-label="Notes">
-        <!-- what sits inside a note is shown inside that note, not as an entry of its own -->
-        <xsl:if test="text//note[not(ancestor::note)][not(@type = 'apparatus')]">
-          <section class="bt-entries" data-kind="note">
-            <xsl:apply-templates select="text//note[not(ancestor::note)][not(@type = 'apparatus')]" mode="aside"/>
-          </section>
-        </xsl:if>
-        <xsl:if test="text//note[not(ancestor::note)][@type = 'apparatus']">
-          <section class="bt-entries" data-kind="app">
-            <xsl:apply-templates select="text//note[not(ancestor::note)][@type = 'apparatus']" mode="aside"/>
-          </section>
-        </xsl:if>
-      </div>
+      <xsl:call-template name="text-block"/>
+      <xsl:call-template name="rail-block"/>
     </div>
   </xsl:template>
 
-  <!-- ===================================================================== header panels -->
-  <xsl:template name="meta">
-    <dl class="tx-meta bt-meta">
-      <xsl:for-each select="teiHeader/fileDesc/titleStmt/title[1]"><dt>Title</dt><dd><xsl:value-of select="normalize-space(.)"/></dd></xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/titleStmt/author[1]"><dt>Author</dt><dd><xsl:value-of select="normalize-space(.)"/></dd></xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/titleStmt/editor"><dt>Editor</dt><dd><xsl:value-of select="normalize-space(.)"/></dd></xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/titleStmt/respStmt">
-        <dt><xsl:value-of select="(resp/normalize-space(.), 'Contributor')[1]"/></dt><dd><xsl:value-of select="string-join(name/normalize-space(.), ', ')"/></dd>
-      </xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/publicationStmt/publisher[1]"><dt>Publisher</dt><dd><xsl:value-of select="normalize-space(.)"/></dd></xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/publicationStmt/availability/licence[1]">
-        <dt>Licence</dt>
-        <dd><xsl:choose>
-          <xsl:when test="@target"><a href="{@target}" rel="noopener"><xsl:value-of select="(normalize-space(.)[. != ''], @target)[1]"/></a></xsl:when>
-          <xsl:otherwise><xsl:value-of select="normalize-space(.)"/></xsl:otherwise>
-        </xsl:choose></dd>
-      </xsl:for-each>
-      <xsl:for-each select="teiHeader/fileDesc/sourceDesc/bibl[1]">
-        <dt>Source</dt><dd><xsl:value-of select="string-join(distinct-values(*[not(self::ref)]/normalize-space(.)[. != '']), ', ')"/></dd>
-      </xsl:for-each>
-      <xsl:for-each select="teiHeader/profileDesc/langUsage/language[1]"><dt>Language</dt><dd><xsl:value-of select="@ident"/></dd></xsl:for-each>
-      <xsl:for-each select="teiHeader/encodingDesc/editorialDecl/p[starts-with(normalize-space(.), 'Variants:')]">
-        <dt>Manuscripts</dt><dd><xsl:value-of select="replace(normalize-space(substring-after(., 'Variants:')), '\.$', '')"/></dd>
-      </xsl:for-each>
-      <xsl:if test="teiHeader/encodingDesc/refsDecl/citeStructure">
-        <dt>Cited by</dt>
-        <dd><xsl:value-of select="string-join(distinct-values(teiHeader/encodingDesc/refsDecl//citeStructure/@unit), ' · ')"/></dd>
-      </xsl:if>
-    </dl>
-  </xsl:template>
-
-  <xsl:template name="features">
-    <xsl:variable name="t" select="text"/>
-    <xsl:variable name="rows" as="element()*">
-      <f kind="note"     n="{count($t//note[not(@type = 'apparatus')])}" label="Editorial notes"/>
-      <f kind="app"      n="{count($t//note[@type = 'apparatus'])}"    label="Variant readings"/>
-      <f kind="corr"     n="{count($t//corr)}"                         label="Corrections"/>
-      <f kind="reg"      n="{count($t//reg)}"                          label="Normalisations"/>
-      <f kind="expan"    n="{count($t//expan) + count($t//abbr)}"      label="Abbreviations"/>
-      <f kind="supplied" n="{count($t//supplied)}"                     label="Supplied text"/>
-      <f kind="gap"      n="{count($t//gap)}"                          label="Gaps and lacunae"/>
-      <f kind="unclear"  n="{count($t//unclear)}"                      label="Unclear readings"/>
-      <f kind="add"      n="{count($t//add)}"                          label="Additions"/>
-      <f kind="del"      n="{count($t//del) + count($t//surplus)}"     label="Deletions"/>
-      <f kind="stage"    n="{count($t//stage)}"                        label="Stage directions"/>
-    </xsl:variable>
-    <div class="tx-feat" role="group" aria-label="Annotations in this text">
-      <xsl:for-each select="$rows[xs:integer(@n) gt 0]">
-        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="string(@kind)"/><xsl:with-param name="label" select="string(@label)"/><xsl:with-param name="n" select="xs:integer(@n)"/></xsl:call-template>
-      </xsl:for-each>
-      <xsl:variable name="speakers" select="count($t//speaker)"/>
-      <xsl:if test="$speakers gt 0">
-        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'speaker'"/>
-          <xsl:with-param name="label" select="concat('Speeches (', count(distinct-values($t//speaker/normalize-space(.))), ' speakers)')"/><xsl:with-param name="n" select="$speakers"/></xsl:call-template>
-      </xsl:if>
-      <xsl:if test="count($t//pb[@n] | $t//cb[@n]) gt 0">
-        <xsl:call-template name="feat-item"><xsl:with-param name="kind" select="'pb'"/><xsl:with-param name="label" select="'Pages and columns'"/><xsl:with-param name="n" select="count($t//pb[@n] | $t//cb[@n])"/></xsl:call-template>
-      </xsl:if>
-    </div>
-    <xsl:if test="count($t//lb) gt 0">
-      <label class="tx-lbswitch"><input type="checkbox" id="tx-lb" data-lb="{if ($genre = 'manuscript') then 1 else 0}"/> Break lines as in the source (<xsl:value-of select="format-number(count($t//lb), '#,##0')"/>)</label>
-    </xsl:if>
-  </xsl:template>
-
-  <xsl:template name="feat-item">
-    <xsl:param name="kind"/><xsl:param name="label"/><xsl:param name="n"/>
-    <div class="tx-feat__item tx-feat__item--{$kind}" data-kind="{$kind}" data-n="{$n}">
-      <span class="tx-sw"/><span class="tx-feat__l"><xsl:value-of select="$label"/></span>
-      <span class="tx-feat__pos" aria-live="polite"><xsl:value-of select="format-number($n, '#,##0')"/></span>
-      <button type="button" class="tx-feat__go" data-go="-1" aria-label="Previous: {$label}" title="Previous">‹</button>
-      <button type="button" class="tx-feat__go" data-go="1" aria-label="Next: {$label}" title="Next">›</button>
+  <xsl:template name="text-block">
+    <div class="tx-text" lang="{(text/@xml:lang, 'und')[1]}">
+      <xsl:apply-templates select="text/body"/>
     </div>
   </xsl:template>
 
-  <!-- table of contents: the divisions that have a heading or a label, three levels below the edition (the edition div is not a level) -->
-  <xsl:template name="toc">
-    <xsl:variable name="entries" select="text/body//div[not(@type = 'edition')][head or @n or @subtype][count(ancestor::div[not(@type = 'edition')]) le 2]"/>
-    <nav class="tx-toc" aria-label="Contents">
-      <xsl:if test="empty($entries)"><xsl:attribute name="hidden" select="'hidden'"/></xsl:if>
-      <ol>
-        <xsl:for-each select="subsequence($entries, 1, $toc-max)">
-          <li class="tx-toc__d{1 + count(ancestor::div[not(@type = 'edition')])}">
-            <a href="#d-{generate-id(.)}"><xsl:call-template name="toc-label"/></a>
-          </li>
-        </xsl:for-each>
-        <xsl:if test="count($entries) gt $toc-max"><li class="tx-toc__more">… <xsl:value-of select="count($entries) - $toc-max"/> more</li></xsl:if>
-      </ol>
-    </nav>
-  </xsl:template>
-
-  <!-- the same kind of label for every division: "type n", plus the heading when there is one -->
-  <xsl:template name="toc-label">
-    <xsl:variable name="kind" select="string-join((@subtype, @type)[. != '' and not(. = ('textpart', 'edition'))][1 to 1], '')"/>
-    <xsl:variable name="n" select="string(@n[not(. = ('text', 'body', 'main'))])"/>
-    <xsl:variable name="struct" select="if ($n != '' and $kind != '' and starts-with($n, $kind)) then $n else normalize-space(concat($kind, ' ', $n))"/>
-    <xsl:variable name="h" select="normalize-space(string-join(head[1]//text()[not(ancestor::note)], ''))"/>
-    <xsl:variable name="h-short" select="if (string-length($h) gt 48) then concat(substring($h, 1, 46), '…') else $h"/>
-    <xsl:value-of select="if ($h != '' and $struct != '' and $n != '') then concat($struct, ' · ', $h-short)
-                          else if ($h != '') then $h-short
-                          else $struct"/>
+  <xsl:template name="rail-block">
+    <div class="tx-rail" aria-label="Notes">
+      <!-- what sits inside a note is shown inside that note, not as an entry of its own -->
+      <xsl:if test="text//note[not(ancestor::note)][not(@type = 'apparatus')]">
+        <section class="bt-entries" data-kind="note">
+          <xsl:apply-templates select="text//note[not(ancestor::note)][not(@type = 'apparatus')]" mode="aside"/>
+        </section>
+      </xsl:if>
+      <xsl:if test="text//note[not(ancestor::note)][@type = 'apparatus']">
+        <section class="bt-entries" data-kind="app">
+          <xsl:apply-templates select="text//note[not(ancestor::note)][@type = 'apparatus']" mode="aside"/>
+        </section>
+      </xsl:if>
+    </div>
   </xsl:template>
 
   <xsl:template name="div-label">

@@ -56,3 +56,17 @@ def test_no_text_is_lost(f, render):
     from collections import Counter
     missing = Counter(want) - Counter(got)
     assert sum(missing.values()) == 0, list(missing.items())[:10]
+
+
+def test_reader_xsl_gives_the_text_only(render):
+    """reader.xsl: the text and the entries of the notes, no metadata, counts or outline (those are in reader-panels.xsl)."""
+    page = render(SAMPLES[0])
+    assert page.xpath("//div[contains(@class,'tx-text')]") and page.xpath("//div[contains(@class,'tx-rail')]")
+    assert not page.xpath("//*[contains(@class,'tx-meta') or contains(@class,'tx-feat') or contains(@class,'tx-toc')]")
+
+
+def test_panels_stylesheet_adds_them():
+    with PySaxonProcessor(license=False) as proc:
+        exe = proc.new_xslt30_processor().compile_stylesheet(stylesheet_file=str(ROOT / "reader/xsl/reader-panels.xsl"))
+        page = etree.fromstring(exe.transform_to_string(source_file=str(SAMPLES[0])).encode("utf-8"), etree.HTMLParser(encoding="utf-8"))
+    assert page.xpath("//*[contains(@class,'tx-meta')]") and page.xpath("//*[contains(@class,'tx-feat')]")

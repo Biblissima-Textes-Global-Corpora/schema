@@ -32,17 +32,17 @@
 
   <!-- entries of the header lists, by xml:id -->
   <xsl:key name="entry" match="tei:person[@xml:id] | tei:place[@xml:id] | tei:org[@xml:id]" use="@xml:id"/>
-  <!-- mentions of an entry in the running text (a mention inside a note never carries the note) -->
+  <!-- mentions of an entry in the running text (a mention inside a note or a title (head) never carries the note: the first mention in the running text does) -->
   <xsl:key name="mention"
-    match="tei:body//*[self::tei:persName or self::tei:placeName or self::tei:orgName][starts-with(@ref, '#')][not(ancestor::tei:note)]"
+    match="tei:body//*[self::tei:persName or self::tei:placeName or self::tei:orgName][starts-with(@ref, '#')][not(ancestor::tei:note)][not(ancestor::tei:head)]"
     use="substring(@ref, 2)"/>
 
   <!-- blocks that may hold a note -->
-  <xsl:variable name="note-hosts" select="('p', 'l', 'head', 'ab', 'trailer', 'stage')"/>
+  <xsl:variable name="note-hosts" select="('p', 'l', 'ab', 'trailer', 'stage')"/>
 
   <xsl:function name="lton:is-first" as="xs:boolean">
     <xsl:param name="n" as="element()"/>
-    <xsl:sequence select="exists($n[starts-with(@ref, '#')][not(ancestor::tei:note)]) and
+    <xsl:sequence select="exists($n[starts-with(@ref, '#')][not(ancestor::tei:note)][not(ancestor::tei:head)]) and
                           (key('mention', substring($n/@ref, 2), root($n))[1] is $n) and
                           exists(key('entry', substring($n/@ref, 2), root($n)))"/>
   </xsl:function>
